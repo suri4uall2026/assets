@@ -1,0 +1,43 @@
+name: indic-pii-guard
+
+on:
+  push:
+    branches: [main]
+    paths: ["indic-pii-guard/**", ".github/workflows/indic-pii-guard.yml"]
+  pull_request:
+    paths: ["indic-pii-guard/**", ".github/workflows/indic-pii-guard.yml"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: indic-pii-guard
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.9", "3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check . && ruff format --check .
+      - run: pytest -q
+      - name: Evals (rule layer)
+        run: python evals/score.py --markdown >> "$GITHUB_STEP_SUMMARY"
+
+  secret-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

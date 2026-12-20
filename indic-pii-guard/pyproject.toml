@@ -1,0 +1,47 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "indic-pii-guard"
+version = "0.1.0"
+description = "Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Suresh Grandhi" }]
+keywords = ["pii", "privacy", "llm", "openai", "aadhaar", "pan", "dpdp", "india", "redaction", "guardrails"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = []
+
+[project.optional-dependencies]
+llm = ["openai>=1.40"]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.scripts]
+indic-pii-guard = "indic_pii_guard.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/suri4uall2026/assets/tree/main/indic-pii-guard"
+Issues = "https://github.com/suri4uall2026/assets/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/indic_pii_guard"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B"]
