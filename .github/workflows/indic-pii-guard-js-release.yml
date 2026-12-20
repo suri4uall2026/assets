@@ -1,7 +1,6 @@
 # Publishes the JS package to npm when a tag like "indic-pii-guard-js-v0.1.0" is pushed.
-# Uses npm Trusted Publishing (OIDC). The very first publish needs a short-lived
-# NPM_TOKEN repository secret, because npm only allows trusted publishing for a
-# package that already exists. Delete that secret after the first release.
+# Uses npm Trusted Publishing (OIDC): no token is stored anywhere. The trusted
+# publisher is configured on npmjs.com for this repo, workflow and environment.
 name: indic-pii-guard-js release
 
 on:
@@ -24,8 +23,8 @@ jobs:
       run:
         working-directory: indic-pii-guard-js
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: "24"
           registry-url: "https://registry.npmjs.org"
@@ -39,5 +38,3 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm publish --access public --provenance
-        env:
-          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
