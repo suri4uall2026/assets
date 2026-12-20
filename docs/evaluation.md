@@ -62,3 +62,25 @@ Known gaps, kept in the benchmark on purpose:
 This set is small and was written by one person, so treat it as an honest
 sanity check, not a definitive accuracy figure. More samples are welcome in
 [issue #6](https://github.com/suri4uall2026/assets/issues/6).
+
+## Messy text benchmark (synthetic)
+
+Contributed by [@exitliqllm](https://github.com/exitliqllm) in
+[PR #7](https://github.com/suri4uall2026/assets/pull/7). It scores three groups
+separately, with templates written by hand and identifiers generated
+synthetically: support threads, mixed-script chats (Hindi, Telugu, Tamil) and
+simulated OCR forms.
+
+```bash
+cd indic-pii-guard
+out=$(mktemp -d)
+python evals/benchmark.py "$out" --seed 2026 --repeats 20
+for group in tickets chats ocr; do
+  python evals/score.py --data "$out/$group.jsonl" --markdown
+done
+```
+
+Its first run found phone numbers touching Telugu text and PIN codes in a Tamil
+chat that the rules missed. CI reruns it on every change and shows the current
+scores in each run's summary.
+
