@@ -1,0 +1,51 @@
+site_name: indic-pii-guard
+site_description: Mask Indian personal data (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after.
+site_url: https://suri4uall2026.github.io/assets/
+site_author: Suresh Grandhi
+repo_url: https://github.com/suri4uall2026/assets
+repo_name: suri4uall2026/assets
+edit_uri: edit/main/docs/
+copyright: MIT licensed. © 2026 Suresh Grandhi
+
+theme:
+  name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle: { icon: material/weather-night, name: Dark mode }
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle: { icon: material/weather-sunny, name: Light mode }
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc: { permalink: true }
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.tabbed: { alternate_style: true }
+
+nav:
+  - Home: index.md
+  - Getting started: getting-started.md
+  - Python:
+      - Masking basics: python/basics.md
+      - With OpenAI: python/openai.md
+      - Streaming: python/streaming.md
+      - Names and addresses (AI layer): python/ai-layer.md
+      - Proxy server: python/proxy.md
+      - LangChain: python/langchain.md
+      - LlamaIndex: python/llamaindex.md
+      - Command line: python/cli.md
+  - JavaScript / TypeScript: javascript.md
+  - What it detects: detectors.md
+  - Evaluation: evaluation.md
+  - Privacy and security: security.md
+  - Contributing: contributing.md

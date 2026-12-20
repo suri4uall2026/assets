@@ -2,7 +2,7 @@
 
 **Mask Indian personal data before it reaches an LLM, and restore it after.**
 
-[![npm](https://img.shields.io/npm/v/indic-pii-guard)](https://www.npmjs.com/package/indic-pii-guard) [![CI](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard-js.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard-js.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard-js/LICENSE)
+[![npm](https://img.shields.io/npm/v/indic-pii-guard)](https://www.npmjs.com/package/indic-pii-guard) [![CI](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard-js.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard-js.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue) [![Docs](https://img.shields.io/badge/docs-online-indigo)](https://suri4uall2026.github.io/assets/)](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard-js/LICENSE)
 
 The JS/TS port of [indic-pii-guard](https://github.com/suri4uall2026/assets/tree/main/indic-pii-guard).
 It catches Aadhaar, PAN, GSTIN, UPI IDs, Indian phone numbers and more with

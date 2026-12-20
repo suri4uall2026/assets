@@ -2,7 +2,7 @@
 
 **Mask Indian personal data before it reaches an LLM, and restore it after.**
 
-[![PyPI](https://img.shields.io/pypi/v/indic-pii-guard)](https://pypi.org/p/indic-pii-guard) [![CI](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/LICENSE)
+[![PyPI](https://img.shields.io/pypi/v/indic-pii-guard)](https://pypi.org/p/indic-pii-guard) [![CI](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue) [![Docs](https://img.shields.io/badge/docs-online-indigo)](https://suri4uall2026.github.io/assets/)](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/LICENSE)
 
 ![indic-pii-guard demo](https://raw.githubusercontent.com/suri4uall2026/assets/main/indic-pii-guard/docs/demo.gif)
 
