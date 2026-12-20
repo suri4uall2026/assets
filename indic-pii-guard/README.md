@@ -30,6 +30,7 @@ pip install indic-pii-guard            # rules only, zero dependencies
 pip install "indic-pii-guard[llm]"     # + optional LLM layer for names/addresses
 pip install "indic-pii-guard[proxy]"   # + drop-in proxy server
 pip install "indic-pii-guard[langchain]"  # + LangChain wrapper
+pip install "indic-pii-guard[llamaindex]" # + LlamaIndex wrapper
 ```
 
 ## Quick start
@@ -97,6 +98,19 @@ chain.invoke({"ticket": "Refund nahi aaya. PAN ABCPE1234F, call +91 98765 43210.
 
 `invoke`, `ainvoke`, `stream` and `astream` all work. Pass `vault=Vault()` to
 keep placeholders consistent across a conversation.
+
+### LlamaIndex
+
+```python
+from llama_index.llms.openai import OpenAI
+from indic_pii_guard.llamaindex import PIIGuardLLM
+
+llm = PIIGuardLLM(OpenAI(model="<your model>"))
+index.as_query_engine(llm=llm)  # or Settings.llm = llm
+```
+
+Prompts and chat messages are masked, replies unmasked. `complete`, `chat`,
+their streaming and async versions all work.
 
 ### Zero-code: run it as a proxy
 
@@ -246,7 +260,7 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 - [x] Proxy that guards any OpenAI-compatible endpoint (0.3.0)
 - [x] LangChain integration (0.4.0)
 - [x] JavaScript/TypeScript package (indic-pii-guard-js)
-- [ ] LlamaIndex integration
+- [x] LlamaIndex integration (0.5.0)
 
 ## Contributing
 

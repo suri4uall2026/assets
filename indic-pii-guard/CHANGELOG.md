@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.5.0 (2026-12-20)
+
+- LlamaIndex integration: `PIIGuardLLM(llm)` masks prompts and chat messages
+  and unmasks replies, including streaming and async. Works anywhere LlamaIndex
+  takes an LLM (query engines, `Settings.llm`). Install with
+  `pip install "indic-pii-guard[llamaindex]"`.
+
 ## 0.4.0 (2026-12-20)
 
 - LangChain integration: `with_pii_guard(model_or_chain)` masks inputs and
