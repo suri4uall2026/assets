@@ -235,3 +235,44 @@ def test_cli_scan_and_mask(tmp_path, capsys):
     assert json.loads(capsys.readouterr().out)[0]["type"] == "PAN"
     main(["mask", str(f)])
     assert capsys.readouterr().out == "PAN <PAN_1>"
+
+
+# -- issue #12: Indic-script neighbours, Tamil PIN context, noisy OCR labels --
+
+
+@pytest.mark.parametrize("seed", range(10))
+def test_phone_glued_to_indic_script(seed):
+    rng = random.Random(seed)
+    p = s.phone(rng)
+    text = f"[7:04 pm] అక్క: {p}కి కాల్ చేయి"
+    found = detect(text)
+    assert [(e.type, e.text) for e in found] == [("PHONE", p)]
+    assert [e.type for e in detect(f"फोन{p} पर कॉल करो")] == ["PHONE"]
+
+
+def test_digits_glued_to_latin_letters_still_rejected():
+    assert detect("ID9876543210 is a reference") == []
+    assert detect("ref 9876543210abc") == []
+
+
+def test_pin_code_with_native_script_context():
+    text = "10:12 A: பின் கோடு?\n10:13 B: 500081 தான்.. delivery உண்டா?"
+    assert [(e.type, e.text) for e in detect(text)] == [("PIN_CODE", "500081")]
+    assert types_in("पिन कोड 500081 है") == ["PIN_CODE"]
+    assert types_in("పిన్ కోడ్: 500081") == ["PIN_CODE"]
+    assert detect("பின் 500081 வந்தது") == []  # "பின்" alone also means "after"
+
+
+@pytest.mark.parametrize("seed", range(20))
+def test_noisy_ocr_account_label(seed):
+    rng = random.Random(seed)
+    b, i = s.bank_account(rng), s.ifsc(rng)
+    text = f"REFUND RE0UEST\nA / C  N0\n{b}\t| I F S C\n{i}\n--- fold here ---"
+    assert [(e.type, e.text) for e in detect(text)] == [("BANK_ACCOUNT", b), ("IFSC", i)]
+
+
+def test_noisy_ocr_passport_label():
+    rng = random.Random(3)
+    v, p = s.voter_id(rng), s.passport(rng)
+    text = f"[scan 02] पता प्रमाण / ID PR00F\nEPIC | {v}\nPassp0rt No.:{p} | exp: __/__/____"
+    assert [(e.type, e.text) for e in detect(text)] == [("VOTER_ID", v), ("PASSPORT", p)]

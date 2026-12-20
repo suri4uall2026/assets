@@ -40,8 +40,8 @@ _NB = r"(?<![\w])"  # no word char before
 _NA = r"(?![\w])"  # no word char after
 # Digit groups: also refuse a neighbouring group, so "4425 0839 5399 9955"
 # is never read as a 12-digit Aadhaar plus a stray "9955".
-_DB = r"(?<![\w+])(?<!\d[ .\-\n])"
-_DA = r"(?![\w])(?![ .\-\n]\d)"
+_DB = r"(?<![A-Za-z0-9_+])(?<!\d\d[ .\-\n])"
+_DA = r"(?![A-Za-z0-9_])(?![ .\-\n]\d\d)"
 _STRONG_PRIORITY = 1000
 
 RULES: tuple[Rule, ...] = (
@@ -88,7 +88,7 @@ RULES: tuple[Rule, ...] = (
     ),
     Rule(
         "PHONE",
-        re.compile(r"(?<![\w+(])(?:\(?\+91\)?[ -]?|91[ -]|0)?[6-9]\d{4}[ -]?\d{5}(?![\w])"),
+        re.compile(r"(?<![A-Za-z0-9_+(])(?:\(?\+91\)?[ -]?|91[ -]|0)?[6-9]\d{4}[ -]?\d{5}(?![A-Za-z0-9_])"),
         60,
         v.is_indian_mobile,
     ),
@@ -110,21 +110,28 @@ RULES: tuple[Rule, ...] = (
         "PASSPORT",
         re.compile(_NB + r"[A-PR-WY][1-9]\d ?\d{4}[1-9]" + _NA),
         40,
-        context=re.compile(r"passport", re.I),
+        context=re.compile(r"passp[o0]rt", re.I),
     ),
     Rule(
         "BANK_ACCOUNT",
         re.compile(_DB + r"\d(?: ?\d){8,17}" + _DA),
         35,
-        context=re.compile(r"(a/c|\bacc\b|acc(?:oun)?t|acct|bank)", re.I),
-        strong_context=re.compile(r"(a/c|\bacc|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$", re.I),
+        context=re.compile(r"(a\s*/\s*c|\bacc\b|acc(?:oun)?t|acct|bank)", re.I),
+        strong_context=re.compile(
+            r"(a\s*/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?\.?\s*[:#-]?\s*$", re.I
+        ),
     ),
     Rule(
         "PIN_CODE",
-        re.compile(r"(?<![\w])[1-9]\d{2} ?\d{3}(?![\w])"),
+        re.compile(r"(?<![A-Za-z0-9_])[1-9]\d{2} ?\d{3}(?![A-Za-z0-9_])"),
         30,
-        context=re.compile(r"(pin\s*(?:code)?|pincode|postal\s*code|zip)\W{0,5}$|[A-Za-z]{3,}\s*[-,]\s*$", re.I),
-        context_window=25,
+        context=re.compile(
+            r"(pin\s*(?:code)?|pincode|postal\s*code|zip)\W{0,5}$|[A-Za-z]{3,}\s*[-,]\s*$"
+            # native-script "PIN code" anywhere in the window (Hindi, Telugu, Tamil)
+            r"|पिन\s*(?:कोड)?|పిన్\s*(?:కోడ్)?|பின்\s*கோடு|பின்கோடு",
+            re.I,
+        ),
+        context_window=30,
     ),
 )
 

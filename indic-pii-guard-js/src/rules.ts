@@ -27,8 +27,8 @@ interface Rule {
 const W = "[\\p{L}\\p{N}_]"; // word character, as Python's \w
 const NB = `(?<!${W})`;
 const NA = `(?!${W})`;
-const DB = `(?<![\\p{L}\\p{N}_+])(?<!\\d[ .\\-\\n])`;
-const DA = `(?!${W})(?![ .\\-\\n]\\d)`;
+const DB = `(?<![A-Za-z0-9_+])(?<!\\d\\d[ .\\-\\n])`;
+const DA = `(?![A-Za-z0-9_])(?![ .\\-\\n]\\d\\d)`;
 const STRONG_PRIORITY = 1000;
 
 const re = (src: string, flags = "") => new RegExp(src, `gu${flags}`);
@@ -76,7 +76,7 @@ export const RULES: readonly Rule[] = [
   },
   {
     type: "PHONE",
-    pattern: re(`(?<![\\p{L}\\p{N}_+(])(?:\\(?\\+91\\)?[ -]?|91[ -]|0)?[6-9]\\d{4}[ -]?\\d{5}${NA}`),
+    pattern: re(`(?<![A-Za-z0-9_+(])(?:\\(?\\+91\\)?[ -]?|91[ -]|0)?[6-9]\\d{4}[ -]?\\d{5}(?![A-Za-z0-9_])`),
     priority: 60,
     validate: v.isIndianMobile,
   },
@@ -94,21 +94,23 @@ export const RULES: readonly Rule[] = [
     type: "PASSPORT",
     pattern: re(`${NB}[A-PR-WY][1-9]\\d ?\\d{4}[1-9]${NA}`),
     priority: 40,
-    context: /passport/iu,
+    context: /passp[o0]rt/iu,
   },
   {
     type: "BANK_ACCOUNT",
     pattern: re(`${DB}\\d(?: ?\\d){8,17}${DA}`),
     priority: 35,
-    context: /(a\/c|\bacc\b|acc(?:oun)?t|acct|bank)/iu,
-    strongContext: /(a\/c|\bacc|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$/iu,
+    context: /(a\s*\/\s*c|\bacc\b|acc(?:oun)?t|acct|bank)/iu,
+    strongContext: /(a\s*\/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?\.?\s*[:#-]?\s*$/iu,
   },
   {
     type: "PIN_CODE",
-    pattern: re(`${NB}[1-9]\\d{2} ?\\d{3}${NA}`),
+    pattern: re(`(?<![A-Za-z0-9_])[1-9]\\d{2} ?\\d{3}(?![A-Za-z0-9_])`),
     priority: 30,
-    context: /(pin\s*(?:code)?|pincode|postal\s*code|zip)[^\p{L}\p{N}_]{0,5}$|[A-Za-z]{3,}\s*[-,]\s*$/iu,
-    contextWindow: 25,
+    // Native-script "PIN code" (Hindi, Telugu, Tamil) counts anywhere in the window.
+    context:
+      /(pin\s*(?:code)?|pincode|postal\s*code|zip)[^\p{L}\p{N}_]{0,5}$|[A-Za-z]{3,}\s*[-,]\s*$|पिन\s*(?:कोड)?|పిన్\s*(?:కోడ్)?|பின்\s*கோடு|பின்கோடு/iu,
+    contextWindow: 30,
   },
 ];
 
