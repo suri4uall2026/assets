@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 (2026-12-20)
 
 - Rule layer for 13 entity types: Aadhaar (Verhoeff), PAN, GSTIN (checksum),
   payment card (Luhn), phone, email, UPI ID, IFSC, bank account, vehicle
