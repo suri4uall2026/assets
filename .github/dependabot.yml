@@ -8,6 +8,10 @@ updates:
     directory: /indic-pii-guard-js
     schedule: { interval: weekly }
     open-pull-requests-limit: 5
+    ignore:
+      # TypeScript 7 is a major rewrite; revisit once the toolchain supports it.
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
   - package-ecosystem: github-actions
     directory: /
     schedule: { interval: weekly }
