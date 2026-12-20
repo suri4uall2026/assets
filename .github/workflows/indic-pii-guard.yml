@@ -31,6 +31,15 @@ jobs:
       - run: pytest -q
       - name: Evals (rule layer)
         run: python evals/score.py --markdown >> "$GITHUB_STEP_SUMMARY"
+      - name: Real-world and messy-text benchmarks
+        run: |
+          python evals/realworld/score.py --markdown >> "$GITHUB_STEP_SUMMARY"
+          out=$(mktemp -d)
+          python evals/benchmark.py "$out" --seed 2026 --repeats 20
+          for group in tickets chats ocr; do
+            echo -e "\n#### Messy text benchmark: $group\n" >> "$GITHUB_STEP_SUMMARY"
+            python evals/score.py --data "$out/$group.jsonl" --markdown >> "$GITHUB_STEP_SUMMARY"
+          done
 
   secret-scan:
     runs-on: ubuntu-latest
