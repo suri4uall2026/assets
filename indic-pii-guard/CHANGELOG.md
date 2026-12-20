@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0 (2026-12-20)
+
+- Drop-in proxy: `indic-pii-guard serve` runs an OpenAI-compatible server that
+  masks chat requests and unmasks replies, including streaming and tool-call
+  arguments. Pass-through auth, no stored credentials, no content logging.
+  Install with `pip install "indic-pii-guard[proxy]"`.
+
 ## 0.2.0 (2026-12-20)
 
 - Streaming support: `StreamUnmasker` and `guarded_chat_stream()` restore

@@ -26,6 +26,7 @@ Protection (DPDP) Act, 2023.
 ```bash
 pip install indic-pii-guard            # rules only, zero dependencies
 pip install "indic-pii-guard[llm]"     # + optional LLM layer for names/addresses
+pip install "indic-pii-guard[proxy]"   # + drop-in proxy server
 ```
 
 ## Quick start
@@ -76,6 +77,31 @@ For other streaming APIs, use `StreamUnmasker(vault).feed(chunk)` directly.
 Reuse one `Vault` across a conversation so the same person or number always
 maps to the same placeholder, even when it is written differently
 (`9876543210` and `+91 98765 43210` both become `<PHONE_1>`).
+
+### Zero-code: run it as a proxy
+
+Already have an app that calls OpenAI? Run the proxy and change one line:
+
+```bash
+pip install "indic-pii-guard[proxy]"
+indic-pii-guard serve --port 8787
+```
+
+```python
+client = OpenAI(base_url="http://localhost:8787/v1")  # everything else stays the same
+```
+
+Every chat request is masked before it leaves, and every reply (streamed or
+not, including tool-call arguments) is unmasked on the way back. It works with
+any OpenAI-compatible SDK or language.
+
+- **No stored credentials.** Your app's own API key is passed through to the
+  upstream; the proxy keeps nothing.
+- **Nothing retained.** Each request gets a fresh vault, and request and reply
+  text is never logged.
+- **Any upstream.** `--upstream https://your-azure-or-vllm-endpoint/v1`.
+- The response header `x-pii-guard-masked` tells you how many values were masked.
+- It binds to `127.0.0.1` by default. Keep it on a private network.
 
 ### Command line
 
@@ -197,7 +223,7 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 - [ ] PHP / Laravel package with the same API
 - [ ] More IDs: ABHA, UAN, driving licence, ration card
 - [x] Streaming unmask for token-by-token responses (0.2.0)
-- [ ] FastAPI proxy that guards any OpenAI-compatible endpoint
+- [x] Proxy that guards any OpenAI-compatible endpoint (0.3.0)
 
 ## Contributing
 

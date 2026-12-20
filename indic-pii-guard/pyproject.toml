@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "indic-pii-guard"
-version = "0.2.0"
+version = "0.3.0"
 description = "Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -23,7 +23,8 @@ dependencies = []
 
 [project.optional-dependencies]
 llm = ["openai>=1.40"]
-dev = ["pytest>=8", "ruff==0.16.9"]
+proxy = ["fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29"]
+dev = ["pytest>=8", "ruff==0.16.9", "fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29"]
 
 [project.scripts]
 indic-pii-guard = "indic_pii_guard.cli:main"
