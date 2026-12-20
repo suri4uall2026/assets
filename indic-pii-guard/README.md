@@ -297,7 +297,10 @@ field labels. Repeats vary identifiers, not wording. OCR noise affects headings
 and layout, not identifier characters. These are stress tests, not estimates
 of production accuracy. New, independently written contexts are welcome.
 
-These numbers were measured before the 0.6.0 detection fixes. CI reruns this
+Rechecked after the 0.6.0 detection fixes: the scores are unchanged, because
+these misses are different (numbers touching Indic script, PIN codes in Tamil
+chats, noisy OCR labels like `A / C  N0` and `Passp0rt`). They are tracked in
+[issue #12](https://github.com/suri4uall2026/assets/issues/12). CI reruns this
 benchmark on every change and shows the current scores in each run's summary.
 
 ### Real-world style benchmark
