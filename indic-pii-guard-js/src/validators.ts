@@ -127,3 +127,27 @@ export function isVehicleReg(value: string): boolean {
   const m = /^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{4})$/.exec(v);
   return !!m && VEHICLE_STATE_CODES.has(m[1]) && m[4] !== "0000";
 }
+
+/** ABHA (Ayushman Bharat Health Account) number: 14 digits, no public checksum. */
+export function isAbha(value: string): boolean {
+  return digits(value).length === 14;
+}
+
+/** The hyphenated `91-XXXX-XXXX-XXXX` layout printed on ABHA cards. */
+export function isAbhaFormatted(value: string): boolean {
+  return /^91-\d{4}-\d{4}-\d{4}$/.test(value);
+}
+
+/** EPFO Universal Account Number: 12 digits (no public checksum). */
+export function isUan(value: string): boolean {
+  return digits(value).length === 12;
+}
+
+/** State code + 2-digit RTO + issue year (1950 to this year) + 7-digit serial. */
+export function isDrivingLicence(value: string): boolean {
+  const v = value.toUpperCase().replace(/[\s-]/g, "");
+  const m = /^([A-Z]{2})(\d{2})(\d{4})(\d{7})$/.exec(v);
+  if (!m || !VEHICLE_STATE_CODES.has(m[1])) return false;
+  const year = Number(m[3]);
+  return year >= 1950 && year <= new Date().getFullYear() && m[4] !== "0000000";
+}

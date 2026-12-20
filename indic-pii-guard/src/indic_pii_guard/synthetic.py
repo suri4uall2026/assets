@@ -101,3 +101,25 @@ def bank_account(rng: random.Random) -> str:
 
 def pin_code(rng: random.Random) -> str:
     return str(rng.randint(1, 8)) + "".join(rng.choice(string.digits) for _ in range(5))
+
+
+def abha(rng: random.Random) -> str:
+    d = "91" + "".join(rng.choice(string.digits) for _ in range(12))
+    return f"{d[:2]}-{d[2:6]}-{d[6:10]}-{d[10:]}"
+
+
+def uan(rng: random.Random) -> str:
+    return "10" + "".join(rng.choice(string.digits) for _ in range(10))
+
+
+def driving_licence(rng: random.Random) -> str:
+    st = rng.choice(sorted(VEHICLE_STATE_CODES))
+    rto = f"{rng.randint(1, 99):02d}"
+    year = str(rng.randint(1990, 2024))
+    serial = f"{rng.randint(1, 9999999):07d}"
+    style = rng.randint(0, 2)
+    if style == 0:
+        return st + rto + year + serial
+    if style == 1:
+        return f"{st}-{rto}{year}{serial}"
+    return f"{st}{rto} {year}{serial}"

@@ -1,4 +1,4 @@
-"""Build a synthetic, labelled eval set (English + Hinglish, with hard negatives).
+"""Build a synthetic, labelled eval set (English, Hinglish, Hindi and Telugu, with hard negatives).
 
     python evals/generate.py            # writes evals/dataset.jsonl
     python evals/generate.py --n 2000 --seed 1
@@ -42,6 +42,27 @@ TEMPLATES = [
     "Reference {NEG_TICKET} raised by support.",
     "Version 2.14.0 released on 12-03-2025 with 300 fixes.",
     "PAN {PAN}, Aadhaar {AADHAAR}, mobile {PHONE}, UPI {UPI_ID}.",
+    "ABHA number: {ABHA}, please link it to the hospital record.",
+    "Mera ABHA {ABHA} hai, report upload kar do.",
+    "UAN {UAN} for PF withdrawal is not activated.",
+    "PF UAN number {UAN} KYC pending hai.",
+    "DL no {DRIVING_LICENCE} expired last month.",
+    "Driving licence {DRIVING_LICENCE} renewal ke liye apply kiya.",
+    # Hindi (Devanagari)
+    "मेरा आधार नंबर {AADHAAR} है।",
+    "मेरा मोबाइल नंबर {PHONE} है, शाम को कॉल करें।",
+    "पैन कार्ड {PAN} और पिन कोड {PIN_CODE} है।",
+    "UPI {UPI_ID} पर पैसे भेज दो।",
+    "मेरा खाता नंबर {BANK_ACCOUNT} है, IFSC {IFSC}।",
+    "आभा नंबर {ABHA} अस्पताल में जमा करें।",
+    "ऑर्डर {NEG_ORDER} अभी तक नहीं आया।",
+    # Telugu
+    "నా ఆధార్ నంబర్ {AADHAAR}.",
+    "నా ఫోన్ నంబర్ {PHONE}, సాయంత్రం కాల్ చేయండి.",
+    "పాన్ {PAN}, పిన్ కోడ్ {PIN_CODE}.",
+    "నా బ్యాంక్ ఖాతా నంబర్ {BANK_ACCOUNT}, IFSC {IFSC}.",
+    "UPI {UPI_ID} కి డబ్బులు పంపండి.",
+    "ఆర్డర్ {NEG_ORDER} ఇంకా రాలేదు.",
 ]
 
 GEN = {
@@ -58,6 +79,9 @@ GEN = {
     "VOTER_ID": s.voter_id,
     "PASSPORT": s.passport,
     "PIN_CODE": s.pin_code,
+    "ABHA": s.abha,
+    "UAN": s.uan,
+    "DRIVING_LICENCE": s.driving_licence,
     "NEG_ORDER": s.invalid_aadhaar,  # 12 digits, bad checksum
     "NEG_TICKET": lambda r: str(r.randint(1, 5)) + "".join(str(r.randint(0, 9)) for _ in range(9)),
     "NEG_INVOICE": lambda r: f"INV{r.randint(10000, 99999)}",

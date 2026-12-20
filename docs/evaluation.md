@@ -2,8 +2,8 @@
 
 ## Synthetic regression set
 
-The repository includes a synthetic, labelled eval set (English and Hinglish
-templates, with hard negatives such as order and ticket numbers) and a scorer.
+The repository includes a synthetic, labelled eval set (English, Hinglish,
+Hindi and Telugu templates, with hard negatives such as order and ticket numbers) and a scorer.
 
 ```bash
 cd indic-pii-guard
@@ -11,7 +11,7 @@ python evals/generate.py && python evals/score.py --markdown
 ```
 
 On the current set, the rule layer scores 1.000 precision and recall across all
-13 types (1,372 labelled entities in 1,200 samples).
+16 types (1,311 labelled entities in 1,200 samples).
 
 !!! warning "Read this honestly"
     The templates were written alongside the rules, so this is a regression test,

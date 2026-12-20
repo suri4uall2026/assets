@@ -7,8 +7,8 @@ Thanks for helping make LLMs safer to use with Indian data.
 Look for issues tagged
 [good first issue](https://github.com/suri4uall2026/assets/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22):
 
-- New detectors: ABHA health ID, EPFO UAN, driving licence
-- Hindi and Telugu script templates for the eval set
+- New detectors: ration card, landline numbers
+- Tamil and Kannada script templates for the eval set; Devanagari digits
 - Hard negatives: real-world look-alikes the detectors wrongly flag
 
 Bigger items: the [PHP/Laravel port](https://github.com/suri4uall2026/assets/issues/5)

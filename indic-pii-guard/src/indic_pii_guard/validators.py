@@ -9,6 +9,7 @@ about 90% of the time.
 from __future__ import annotations
 
 import re
+from datetime import date
 
 # ---------------------------------------------------------------------------
 # Verhoeff (Aadhaar)
@@ -158,3 +159,42 @@ def is_vehicle_reg(value: str) -> bool:
         return True
     m = re.match(r"^([A-Z]{2})(\d{1,2})([A-Z]{1,3})(\d{4})$", v)
     return bool(m) and m.group(1) in VEHICLE_STATE_CODES and m.group(4) != "0000"
+
+
+# ---------------------------------------------------------------------------
+# ABHA, UAN, driving licence
+# ---------------------------------------------------------------------------
+
+
+def is_abha(value: str) -> bool:
+    """ABHA (Ayushman Bharat Health Account) number: 14 digits.
+
+    No checksum is publicly documented, so rules pair this with a context word
+    or the distinctive ``91-XXXX-XXXX-XXXX`` layout.
+    """
+    return len(_digits(value)) == 14
+
+
+_ABHA_FORMATTED_RE = re.compile(r"^91-\d{4}-\d{4}-\d{4}$")
+
+
+def is_abha_formatted(value: str) -> bool:
+    """The hyphenated ``91-XXXX-XXXX-XXXX`` layout printed on ABHA cards."""
+    return bool(_ABHA_FORMATTED_RE.match(value))
+
+
+def is_uan(value: str) -> bool:
+    """EPFO Universal Account Number: 12 digits (no public checksum)."""
+    return len(_digits(value)) == 12
+
+
+def is_driving_licence(value: str) -> bool:
+    """State code + 2-digit RTO + issue year + 7-digit serial (15 characters).
+
+    The state code must be a known one and the year plausible (1950 to this year).
+    """
+    v = re.sub(r"[\s-]", "", value.upper())
+    m = re.match(r"^([A-Z]{2})(\d{2})(\d{4})(\d{7})$", v)
+    if not m or m.group(1) not in VEHICLE_STATE_CODES:
+        return False
+    return 1950 <= int(m.group(3)) <= date.today().year and m.group(4) != "0000000"

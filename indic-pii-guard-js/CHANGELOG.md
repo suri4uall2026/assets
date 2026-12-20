@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.4.0 (2026-12-20)
+
+Same detection changes as the Python package 0.8.0, with parity checked on
+1,417 samples:
+
+- New detectors: `ABHA` (health ID), `UAN` (EPFO), `DRIVING_LICENCE`.
+- Bank accounts near खाता / ఖాతా.
+- Parity fixtures are now rebuilt by `scripts/make_fixtures.py`.
+
 ## 0.3.0 (2026-12-20)
 
 Same detection changes as the Python package 0.7.0, with parity checked on

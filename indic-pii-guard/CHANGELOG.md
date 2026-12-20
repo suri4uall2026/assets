@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.8.0 (2026-12-20)
+
+- New detectors (#1, #2, #3):
+  - `ABHA` health ID: the printed `91-XXXX-XXXX-XXXX` layout on its own, other
+    spacing near "ABHA", "health ID", आभा or ఆభా.
+  - `UAN` (EPFO): 12 digits near "UAN", "PF", "EPF" or "universal account".
+    `UAN: ...` outranks the Aadhaar checksum, like `A/c no` does.
+  - `DRIVING_LICENCE`: state code, RTO, plausible issue year and 7-digit serial.
+- Bank accounts near खाता / ఖాతా (Hindi and Telugu for "account").
+- Eval set now includes Devanagari and Telugu script templates (#4).
+
 ## 0.7.0 (2026-12-20)
 
 - Phone numbers glued to Indic script are detected (`9876543210కి`,

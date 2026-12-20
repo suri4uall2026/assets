@@ -44,6 +44,9 @@ _DB = r"(?<![A-Za-z0-9_+])(?<!\d\d[ .\-\n])"
 _DA = r"(?![A-Za-z0-9_])(?![ .\-\n]\d\d)"
 _STRONG_PRIORITY = 1000
 
+_ABHA_CONTEXT = re.compile(r"\babha\b|health\s*(?:id|account)|आभा|ఆభా", re.I)
+_UAN_CONTEXT = re.compile(r"\buan\b|\bepfo?\b|\bpf\b|provident\s+fund|universal\s+account", re.I)
+
 RULES: tuple[Rule, ...] = (
     Rule(
         "EMAIL",
@@ -61,6 +64,37 @@ RULES: tuple[Rule, ...] = (
         re.compile(_DB + r"[2-9]\d{3}(?:[ .\-]|\r?\n)?\d{4}(?:[ .\-]|\r?\n)?\d{4}" + _DA),
         90,
         v.is_aadhaar,
+    ),
+    Rule(
+        "DRIVING_LICENCE",
+        re.compile(_NB + r"[A-Z]{2}[ -]?\d{2}[ -]?\d{4}[ -]?\d{7}" + _NA, re.I),
+        87,
+        v.is_driving_licence,
+    ),
+    Rule(
+        "ABHA",
+        # The printed card layout is distinctive enough on its own.
+        re.compile(_DB + r"91-\d{4}-\d{4}-\d{4}" + _DA),
+        88,
+        v.is_abha_formatted,
+    ),
+    Rule(
+        "ABHA",
+        re.compile(_DB + r"\d{2}[ -]?\d{4}[ -]?\d{4}[ -]?\d{4}" + _DA),
+        88,
+        v.is_abha,
+        context=_ABHA_CONTEXT,
+        strong_context=re.compile("(?:" + _ABHA_CONTEXT.pattern + r")\s*(?:n[o0]|number|num|नंबर|నంబర్)?\W{0,5}$", re.I),
+    ),
+    Rule(
+        "UAN",
+        re.compile(_DB + r"\d{4}[ -]?\d{4}[ -]?\d{4}" + _DA),
+        55,
+        v.is_uan,
+        context=_UAN_CONTEXT,
+        strong_context=re.compile(
+            r"(\buan|\bepfo?|\bpf|universal\s+account)\s*(n[o0]|number|num|नंबर|నంబర్)?\.?\s*[:#-]?\s*$", re.I
+        ),
     ),
     Rule(
         "CARD",
@@ -116,9 +150,11 @@ RULES: tuple[Rule, ...] = (
         "BANK_ACCOUNT",
         re.compile(_DB + r"\d(?: ?\d){8,17}" + _DA),
         35,
-        context=re.compile(r"(a\s*/\s*c|\bacc\b|acc(?:oun)?t|acct|bank)", re.I),
+        context=re.compile(r"(a\s*/\s*c|\bacc\b|acc(?:oun)?t|acct|bank|खाता|ఖాతా)", re.I),
         strong_context=re.compile(
-            r"(a\s*/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?\.?\s*[:#-]?\s*$", re.I
+            r"((?<!universal\s)(a\s*/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?"
+            r"|(खाता|ఖాతా)\s*(संख्या|नंबर|సంఖ్య|నంబర్)?)\.?\s*[:#-]?\s*$",
+            re.I,
         ),
     ),
     Rule(
@@ -135,7 +171,7 @@ RULES: tuple[Rule, ...] = (
     ),
 )
 
-ALL_TYPES: tuple[str, ...] = tuple(r.type for r in RULES)
+ALL_TYPES: tuple[str, ...] = tuple(dict.fromkeys(r.type for r in RULES))
 
 
 def _candidates(text: str, rules: Iterable[Rule]) -> list[tuple[int, Entity]]:

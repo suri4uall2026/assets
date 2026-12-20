@@ -33,6 +33,10 @@ const STRONG_PRIORITY = 1000;
 
 const re = (src: string, flags = "") => new RegExp(src, `gu${flags}`);
 
+// \b in JS is ASCII-only; these words are ASCII, so it matches Python here.
+const ABHA_CONTEXT = String.raw`\babha\b|health\s*(?:id|account)|आभा|ఆభా`;
+const UAN_CONTEXT = String.raw`\buan\b|\bepfo?\b|\bpf\b|provident\s+fund|universal\s+account`;
+
 export const RULES: readonly Rule[] = [
   {
     type: "EMAIL",
@@ -50,6 +54,35 @@ export const RULES: readonly Rule[] = [
     pattern: re(`${DB}[2-9]\\d{3}(?:[ .\\-]|\\r?\\n)?\\d{4}(?:[ .\\-]|\\r?\\n)?\\d{4}${DA}`),
     priority: 90,
     validate: v.isAadhaar,
+  },
+  {
+    type: "DRIVING_LICENCE",
+    pattern: re(`${NB}[A-Z]{2}[ -]?\\d{2}[ -]?\\d{4}[ -]?\\d{7}${NA}`, "i"),
+    priority: 87,
+    validate: v.isDrivingLicence,
+  },
+  {
+    // The printed card layout is distinctive enough on its own.
+    type: "ABHA",
+    pattern: re(`${DB}91-\\d{4}-\\d{4}-\\d{4}${DA}`),
+    priority: 88,
+    validate: v.isAbhaFormatted,
+  },
+  {
+    type: "ABHA",
+    pattern: re(`${DB}\\d{2}[ -]?\\d{4}[ -]?\\d{4}[ -]?\\d{4}${DA}`),
+    priority: 88,
+    validate: v.isAbha,
+    context: new RegExp(ABHA_CONTEXT, "iu"),
+    strongContext: new RegExp(`(?:${ABHA_CONTEXT})\\s*(?:n[o0]|number|num|नंबर|నంబర్)?[^\\p{L}\\p{N}_]{0,5}$`, "iu"),
+  },
+  {
+    type: "UAN",
+    pattern: re(`${DB}\\d{4}[ -]?\\d{4}[ -]?\\d{4}${DA}`),
+    priority: 55,
+    validate: v.isUan,
+    context: new RegExp(UAN_CONTEXT, "iu"),
+    strongContext: /(\buan|\bepfo?|\bpf|universal\s+account)\s*(n[o0]|number|num|नंबर|నంబర్)?\.?\s*[:#-]?\s*$/iu,
   },
   {
     type: "CARD",
@@ -100,8 +133,9 @@ export const RULES: readonly Rule[] = [
     type: "BANK_ACCOUNT",
     pattern: re(`${DB}\\d(?: ?\\d){8,17}${DA}`),
     priority: 35,
-    context: /(a\s*\/\s*c|\bacc\b|acc(?:oun)?t|acct|bank)/iu,
-    strongContext: /(a\s*\/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?\.?\s*[:#-]?\s*$/iu,
+    context: /(a\s*\/\s*c|\bacc\b|acc(?:oun)?t|acct|bank|खाता|ఖాతా)/iu,
+    strongContext:
+      /((?<!universal\s)(a\s*\/\s*c|\bacc|acc(?:oun)?t|acct)\.?\s*(n[o0]|number|num)?|(खाता|ఖాతా)\s*(संख्या|नंबर|సంఖ్య|నంబర్)?)\.?\s*[:#-]?\s*$/iu,
   },
   {
     type: "PIN_CODE",
@@ -114,7 +148,7 @@ export const RULES: readonly Rule[] = [
   },
 ];
 
-export const ALL_TYPES: readonly string[] = RULES.map((r) => r.type);
+export const ALL_TYPES: readonly string[] = [...new Set(RULES.map((r) => r.type))];
 
 type Candidate = [priority: number, entity: Entity];
 

@@ -34,6 +34,9 @@ def test_detects_each_type():
         "PASSPORT": f"passport no {s.passport(RNG)}",
         "BANK_ACCOUNT": f"A/c number 0{s.bank_account(RNG)}",
         "PIN_CODE": "Kukatpally, Hyderabad - 500072",
+        "ABHA": f"ABHA {s.abha(RNG)}",
+        "UAN": f"UAN: {s.uan(RNG)}",
+        "DRIVING_LICENCE": f"DL no {s.driving_licence(RNG)}",
     }
     for expected, text in cases.items():
         assert types_in(text) == [expected], (expected, text)
@@ -276,3 +279,53 @@ def test_noisy_ocr_passport_label():
     v, p = s.voter_id(rng), s.passport(rng)
     text = f"[scan 02] पता प्रमाण / ID PR00F\nEPIC | {v}\nPassp0rt No.:{p} | exp: __/__/____"
     assert [(e.type, e.text) for e in detect(text)] == [("VOTER_ID", v), ("PASSPORT", p)]
+
+
+# -- ABHA, UAN, driving licence (#1, #2, #3) --------------------------------
+
+
+def test_abha_card_layout_needs_no_context():
+    a = s.abha(RNG)
+    assert [(e.type, e.text) for e in detect(f"id {a} attached")] == [("ABHA", a)]
+
+
+@pytest.mark.parametrize("ctx", ["ABHA number:", "Health ID", "आभा नंबर", "ఆభా నంబర్"])
+def test_abha_other_layouts_need_context(ctx):
+    digits = s.abha(RNG).replace("-", "")
+    spaced = f"{digits[:2]} {digits[2:6]} {digits[6:10]} {digits[10:]}"
+    assert types_in(f"{ctx} {spaced}") == ["ABHA"]
+    assert types_in(f"ref {spaced}") == []
+
+
+def test_uan_context_beats_aadhaar_checksum():
+    a = s.aadhaar(RNG)  # Verhoeff-valid, would be AADHAAR on its own
+    assert types_in(f"aadhaar {a}") == ["AADHAAR"]
+    assert types_in(f"UAN: {a}") == ["UAN"]
+    assert types_in(f"PF number {a}") == ["UAN"]
+    assert types_in(f"Universal Account Number: {a}") == ["UAN"]
+
+
+def test_uan_needs_context():
+    assert types_in(f"order {s.uan(RNG)} shipped") == []
+
+
+@pytest.mark.parametrize(
+    "value",
+    ["MH1420110062821", "MH-1420110062821", "MH14 20110062821", "TS09-2015-0012345", "ka 05 2019 1234567"],
+)
+def test_driving_licence_layouts(value):
+    assert [(e.type, e.text) for e in detect(f"licence {value} valid")] == [("DRIVING_LICENCE", value)]
+
+
+@pytest.mark.parametrize(
+    "value",
+    ["XX1420110062821", "MH1418990062821", "MH1420990062821", "MH1420110000000"],
+)
+def test_driving_licence_rejects_bad_state_year_serial(value):
+    assert "DRIVING_LICENCE" not in types_in(f"code {value}")
+
+
+def test_native_script_bank_account_context():
+    acct = "0" + s.bank_account(RNG)
+    assert types_in(f"मेरा खाता नंबर {acct} है") == ["BANK_ACCOUNT"]
+    assert types_in(f"నా బ్యాంక్ ఖాతా నంబర్ {acct}") == ["BANK_ACCOUNT"]

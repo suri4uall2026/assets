@@ -11,5 +11,7 @@ Public, open-source tools by Suresh Grandhi.
 
 Documentation: https://suri4uall2026.github.io/assets/
 
+Write-up: [Your LLM prompts are leaking Aadhaar numbers. Here's a 3-line fix.](https://dev.to/suri4uall/your-llm-prompts-are-leaking-aadhaar-numbers-heres-a-3-line-fix-1010)
+
 Everything here is MIT-licensed. No credentials or real personal data are
 stored in this repository.

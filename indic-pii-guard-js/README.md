@@ -58,7 +58,8 @@ consistent across a conversation. For any other streaming API, use
 
 `AADHAAR` (Verhoeff checksum), `PAN`, `GSTIN` (mod-36 checksum), `CARD` (Luhn),
 `PHONE`, `EMAIL`, `UPI_ID`, `IFSC`, `BANK_ACCOUNT` (near "A/c"), `VEHICLE_REG`,
-`VOTER_ID`, `PASSPORT` (near "passport"), `PIN_CODE` (after "PIN" or a place name).
+`VOTER_ID`, `PASSPORT` (near "passport"), `PIN_CODE` (after "PIN" or a place name),
+`ABHA` (health ID), `UAN` (near "UAN"/"PF"), `DRIVING_LICENCE`.
 
 ```ts
 new PIIGuard({ types: ["AADHAAR", "PAN"] });   // only some types

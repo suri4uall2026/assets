@@ -15,7 +15,7 @@ ruff check . && ruff format --check .
 
 ## Good first contributions
 
-- A new identifier (ABHA health ID, UAN, driving licence, ration card): add a
+- A new identifier (ration card, landline numbers, ...): add a
   validator in `validators.py`, a `Rule` in `rules.py`, a generator in
   `synthetic.py`, and tests.
 - Hard negatives: real-world look-alikes (order IDs, invoice numbers) that the

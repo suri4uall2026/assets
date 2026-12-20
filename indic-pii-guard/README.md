@@ -184,11 +184,14 @@ indic-pii-guard check $(git ls-files)       # exit 1 if any file contains PII
 | `PHONE` | Indian mobile, with or without +91 / 0, spaced or not, even glued to Indic script |
 | `EMAIL`, `UPI_ID` | UPI handles are told apart from emails (`name@okicici` vs `name@mail.com`) |
 | `IFSC` | Bank code + `0` + branch code |
-| `BANK_ACCOUNT` | 9 to 18 digits **near "A/c", "account"** |
+| `BANK_ACCOUNT` | 9 to 18 digits **near "A/c", "account" (also खाता, ఖాతా)** |
 | `VEHICLE_REG` | Valid state/UT code, plus BH series |
 | `VOTER_ID` | EPIC format |
 | `PASSPORT` | Indian format **near "passport"** |
 | `PIN_CODE` | 6 digits **after "PIN" (also पिन कोड, పిన్ కోడ్, பின் கோடு) or a place name** (`Hyderabad - 500072`) |
+| `ABHA` | 14-digit health ID: the printed `91-XXXX-XXXX-XXXX` layout, or any spacing **near "ABHA" / "health ID" / आभा** |
+| `UAN` | 12-digit EPFO number **near "UAN", "PF", "EPF"**; `UAN: ...` outranks the Aadhaar checksum |
+| `DRIVING_LICENCE` | State code + RTO + issue year (1950 to now) + 7-digit serial, e.g. `MH-1420110062821` |
 | `PERSON`, `ADDRESS`, `DATE_OF_BIRTH` | Optional LLM layer (below) |
 
 Checksums keep false positives low. A random 12-digit order number fails the
@@ -232,7 +235,8 @@ in [`llm.py`](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/
 
 ## Evaluation
 
-`evals/` holds a synthetic, labelled set (English and Hinglish templates, with
+`evals/` holds a synthetic, labelled set (English, Hinglish, Hindi and Telugu
+templates, with
 hard negatives such as order and ticket numbers) and a scorer.
 
 ```bash
@@ -243,20 +247,23 @@ Rule layer on 1200 synthetic samples (exact span and type match):
 
 | Entity | Support | Precision | Recall | F1 |
 |---|---:|---:|---:|---:|
-| AADHAAR | 139 | 1.000 | 1.000 | 1.000 |
-| BANK_ACCOUNT | 106 | 1.000 | 1.000 | 1.000 |
-| CARD | 57 | 1.000 | 1.000 | 1.000 |
-| EMAIL | 125 | 1.000 | 1.000 | 1.000 |
-| GSTIN | 115 | 1.000 | 1.000 | 1.000 |
-| IFSC | 106 | 1.000 | 1.000 | 1.000 |
-| PAN | 90 | 1.000 | 1.000 | 1.000 |
-| PASSPORT | 47 | 1.000 | 1.000 | 1.000 |
-| PHONE | 208 | 1.000 | 1.000 | 1.000 |
-| PIN_CODE | 91 | 1.000 | 1.000 | 1.000 |
-| UPI_ID | 141 | 1.000 | 1.000 | 1.000 |
-| VEHICLE_REG | 103 | 1.000 | 1.000 | 1.000 |
-| VOTER_ID | 44 | 1.000 | 1.000 | 1.000 |
-| **Overall** | 1372 | 1.000 | 1.000 | 1.000 |
+| AADHAAR | 100 | 1.000 | 1.000 | 1.000 |
+| ABHA | 109 | 1.000 | 1.000 | 1.000 |
+| BANK_ACCOUNT | 110 | 1.000 | 1.000 | 1.000 |
+| CARD | 30 | 1.000 | 1.000 | 1.000 |
+| DRIVING_LICENCE | 50 | 1.000 | 1.000 | 1.000 |
+| EMAIL | 67 | 1.000 | 1.000 | 1.000 |
+| GSTIN | 67 | 1.000 | 1.000 | 1.000 |
+| IFSC | 110 | 1.000 | 1.000 | 1.000 |
+| PAN | 99 | 1.000 | 1.000 | 1.000 |
+| PASSPORT | 27 | 1.000 | 1.000 | 1.000 |
+| PHONE | 180 | 1.000 | 1.000 | 1.000 |
+| PIN_CODE | 109 | 1.000 | 1.000 | 1.000 |
+| UAN | 54 | 1.000 | 1.000 | 1.000 |
+| UPI_ID | 116 | 1.000 | 1.000 | 1.000 |
+| VEHICLE_REG | 55 | 1.000 | 1.000 | 1.000 |
+| VOTER_ID | 28 | 1.000 | 1.000 | 1.000 |
+| **Overall** | 1311 | 1.000 | 1.000 | 1.000 |
 
 **Read this honestly:** the templates were written alongside the rules, so
 this is a regression test, not a real-world accuracy figure. The first run
