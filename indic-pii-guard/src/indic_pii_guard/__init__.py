@@ -1,6 +1,6 @@
 """indic-pii-guard: mask Indian PII before it reaches an LLM."""
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
 from .chat import guarded_chat
 from .guard import MaskResult, PIIGuard, Vault

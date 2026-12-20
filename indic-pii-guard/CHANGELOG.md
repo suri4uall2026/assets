@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0 (2026-12-20)
+
+- LangChain integration: `with_pii_guard(model_or_chain)` masks inputs and
+  unmasks outputs, tool-call arguments and streamed chunks. Supports `invoke`,
+  `ainvoke`, `stream`, `astream`. Install with `pip install "indic-pii-guard[langchain]"`.
+
 ## 0.3.0 (2026-12-20)
 
 - Drop-in proxy: `indic-pii-guard serve` runs an OpenAI-compatible server that

@@ -27,6 +27,7 @@ Protection (DPDP) Act, 2023.
 pip install indic-pii-guard            # rules only, zero dependencies
 pip install "indic-pii-guard[llm]"     # + optional LLM layer for names/addresses
 pip install "indic-pii-guard[proxy]"   # + drop-in proxy server
+pip install "indic-pii-guard[langchain]"  # + LangChain wrapper
 ```
 
 ## Quick start
@@ -77,6 +78,23 @@ For other streaming APIs, use `StreamUnmasker(vault).feed(chunk)` directly.
 Reuse one `Vault` across a conversation so the same person or number always
 maps to the same placeholder, even when it is written differently
 (`9876543210` and `+91 98765 43210` both become `<PHONE_1>`).
+
+### LangChain
+
+Wrap any chat model or chain. Inputs are masked (strings, messages, prompt
+values, or a dict of chain inputs) and outputs are unmasked, including
+tool-call arguments and streamed chunks:
+
+```python
+from langchain_openai import ChatOpenAI
+from indic_pii_guard.langchain import with_pii_guard
+
+chain = with_pii_guard(prompt | ChatOpenAI(model="<your model>") | StrOutputParser())
+chain.invoke({"ticket": "Refund nahi aaya. PAN ABCPE1234F, call +91 98765 43210."})
+```
+
+`invoke`, `ainvoke`, `stream` and `astream` all work. Pass `vault=Vault()` to
+keep placeholders consistent across a conversation.
 
 ### Zero-code: run it as a proxy
 
@@ -224,6 +242,9 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 - [ ] More IDs: ABHA, UAN, driving licence, ration card
 - [x] Streaming unmask for token-by-token responses (0.2.0)
 - [x] Proxy that guards any OpenAI-compatible endpoint (0.3.0)
+- [x] LangChain integration (0.4.0)
+- [ ] JavaScript/TypeScript package on npm
+- [ ] LlamaIndex integration
 
 ## Contributing
 
