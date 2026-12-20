@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.6.1 (2026-12-20)
+
+- Fix: on Python 3.9 to 3.11, options placed between file names
+  (`indic-pii-guard check --types PAN file.txt`) were rejected. Found by CI.
+
 ## 0.6.0 (2026-12-20)
 
 - `indic-pii-guard check FILE...`: fail if files contain Indian PII, for

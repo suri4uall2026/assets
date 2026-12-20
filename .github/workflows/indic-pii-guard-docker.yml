@@ -43,6 +43,6 @@ jobs:
             ghcr.io/suri4uall2026/indic-pii-guard:latest
       - name: Smoke test
         run: |
-          docker run -d --name p -p 8787:8787 ghcr.io/suri4uall2026/indic-pii-guard:${{ steps.v.outputs.version }}
+          docker run -d --name proxy-smoke -p 8787:8787 ghcr.io/suri4uall2026/indic-pii-guard:${{ steps.v.outputs.version }}
           for i in $(seq 1 20); do curl -fs localhost:8787/healthz && exit 0; sleep 1; done
-          docker logs p; exit 1
+          docker logs proxy-smoke; exit 1
