@@ -1,0 +1,30 @@
+name: indic-pii-guard-js
+
+on:
+  push:
+    branches: [main]
+    paths: ["indic-pii-guard-js/**", ".github/workflows/indic-pii-guard-js.yml"]
+  pull_request:
+    paths: ["indic-pii-guard-js/**", ".github/workflows/indic-pii-guard-js.yml"]
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: indic-pii-guard-js
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        node-version: ["20", "22", "24"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node-version }}
+      - run: npm ci
+      - run: npm test

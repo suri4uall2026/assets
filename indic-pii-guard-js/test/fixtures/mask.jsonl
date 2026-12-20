@@ -1,0 +1,317 @@
+{"text": "Bhai mera number 88813 99869 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Order 930911417076 is delayed, ticket 2645568151.", "masked": "Order 930911417076 is delayed, ticket 2645568151."}
+{"text": "Email a.sharma37@mail.example.in or ring 79405 57616.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Bhai mera number 9897684697 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Order 520819672736 is delayed, ticket 4784864887.", "masked": "Order 520819672736 is delayed, ticket 4784864887."}
+{"text": "Gaadi number OR 26 JI 0152 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Mera aadhaar 9875 3477 8764 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Email ravi.kumar38@mail.example.in or ring +91-91784-72671.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 613627.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "My Aadhaar number is 2798 1933 1904 and PAN is YRIHE0599Y.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 383792.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Tracking id 616229486622 not updating since 2 days.", "masked": "Tracking id 616229486622 not updating since 2 days."}
+{"text": "Invoice for GSTIN 25ADMPB5500Q8Z9, contact a.sharma88@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Passport No: L2779923, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Order 569579318603 is delayed, ticket 2080737028.", "masked": "Order 569579318603 is delayed, ticket 2080737028."}
+{"text": "Invoice for GSTIN 34EFVCM4686C7ZI, contact a.sharma24@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "UPI anil_99476@paytm pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Voter ID JOF5877188 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Card ending issue: full number 4194 8939 4948 2141, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Voter ID FDV0521854 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Order 345244106469 is delayed, ticket 1130411895.", "masked": "Order 345244106469 is delayed, ticket 1130411895."}
+{"text": "Account number 890659397615846 hai aur IFSC code JLBX01BSVSH.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Bank details: A/c no 7908538012911, IFSC BEQL0TB1IW0.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Gaadi number MZ 31 YN 3598 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Send the refund to priya.k556@okhdfcbank please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Reference 5864230048 raised by support.", "masked": "Reference 5864230048 raised by support."}
+{"text": "Flat 302, Madhapur, Hyderabad - 745291.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "UPI kumar202439@axl pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Pincode 558500 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Invoice INV41825 amount Rs 4,500 for 12 items.", "masked": "Invoice INV41825 amount Rs 4,500 for 12 items."}
+{"text": "Flat 302, Madhapur, Hyderabad - 138265.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Our GST no. is 36IKGHL7787Z5ZO.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Invoice for GSTIN 11UNEFA5860U3ZP, contact ravi.kumar39@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Email a.sharma18@test.org or ring +91 6083949066.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Pincode 212658 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Card ending issue: full number 4543 8299 3215 7116, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Card ending issue: full number 4046 0288 3755 5597, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Card ending issue: full number 4298 2229 0044 2248, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Vehicle DL 59 FF 0879 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "UPI lakshmi158@paytm pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Invoice INV91631 amount Rs 4,500 for 12 items.", "masked": "Invoice INV91631 amount Rs 4,500 for 12 items."}
+{"text": "Flat 302, Madhapur, Hyderabad - 143858.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Call me on 9625280700 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Vehicle WB 91 WI 5387 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "My Aadhaar number is 5166 3233 7357 and PAN is FRNFO5347R.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Tracking id 913311592122 not updating since 2 days.", "masked": "Tracking id 913311592122 not updating since 2 days."}
+{"text": "Invoice INV66831 amount Rs 4,500 for 12 items.", "masked": "Invoice INV66831 amount Rs 4,500 for 12 items."}
+{"text": "Invoice for GSTIN 28AREHJ5607Q8ZJ, contact a.sharma46@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Send the refund to ravi813@okicici please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Email priya46@mail.example.in or ring +91-99908-54177.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Email ravi.kumar36@mail.example.in or ring 61901 87916.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Tracking id 980252016120 not updating since 2 days.", "masked": "Tracking id 980252016120 not updating since 2 days."}
+{"text": "Card ending issue: full number 4019 8152 4735 7363, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Pincode 660739 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "UPI sita.r194@okhdfcbank pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Order 996780736081 is delayed, ticket 2438546905.", "masked": "Order 996780736081 is delayed, ticket 2438546905."}
+{"text": "Tracking id 481953918278 not updating since 2 days.", "masked": "Tracking id 481953918278 not updating since 2 days."}
+{"text": "Bhai mera number +91-66603-30428 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Vehicle CG 33 FB 3581 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Invoice INV83707 amount Rs 4,500 for 12 items.", "masked": "Invoice INV83707 amount Rs 4,500 for 12 items."}
+{"text": "Bhai mera number +91-98057-80370 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Call me on 7143049074 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "PAN RFRTS8370R, Aadhaar 586713006683, mobile +91-67922-32838, UPI sita.r286@axl.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Invoice INV32140 amount Rs 4,500 for 12 items.", "masked": "Invoice INV32140 amount Rs 4,500 for 12 items."}
+{"text": "Passport No: C1512984, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Flat 302, Madhapur, Hyderabad - 352781.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Send the refund to ravi834@paytm please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Call me on +91 9695851904 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Bhai mera number 9349992480 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Account number 3791372987112098 hai aur IFSC code JENI0B2SJYA.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Passport No: V2135717, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Card ending issue: full number 4156 4644 0330 1320, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Vehicle TS 59 DV 8791 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Pincode 142163 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Bhai mera number +91-61196-02780 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Voter ID LRV7306424 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Invoice INV80278 amount Rs 4,500 for 12 items.", "masked": "Invoice INV80278 amount Rs 4,500 for 12 items."}
+{"text": "UPI kumar2024407@axl pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Mera aadhaar 9967 7204 1260 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Invoice for GSTIN 18XOQTE3524A2ZE, contact priya60@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Call me on +91 8610591483 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Account number 54881813785 hai aur IFSC code ZZEF0JM9QHY.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Card ending issue: full number 4051 4786 5893 0597, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Reference 4605538488 raised by support.", "masked": "Reference 4605538488 raised by support."}
+{"text": "Vehicle NL 69 YC 0341 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Voter ID OVB9072761 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Invoice INV56652 amount Rs 4,500 for 12 items.", "masked": "Invoice INV56652 amount Rs 4,500 for 12 items."}
+{"text": "Bhai mera number 8136334370 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Mera aadhaar 9526-2394-2469 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Bank details: A/c no 78631665398997, IFSC IYKW0PV9FMR.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "UPI ravi472@okicici pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Our GST no. is 15JTNFO0441U1ZC.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Card ending issue: full number 4100 0520 0700 9170, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Invoice for GSTIN 10PGHPL7030J9Z2, contact venkat9958@test.org.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Pincode 266114 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Gaadi number JK 46 CC 0083 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "UPI ravi252@oksbi pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Our GST no. is 03BJACA0426G8ZR.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Call me on +91 9715529301 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Voter ID OBQ1297705 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Flat 302, Madhapur, Hyderabad - 399239.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Pincode 233702 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Flat 302, Madhapur, Hyderabad - 286158.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Bhai mera number +91-79991-47067 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Account number 550663516768259 hai aur IFSC code OGIR0FIRH3K.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Gaadi number KA 29 XN 6481 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Send the refund to kumar2024832@okicici please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Order 292082422045 is delayed, ticket 4283709506.", "masked": "Order 292082422045 is delayed, ticket 4283709506."}
+{"text": "Mera aadhaar 3889-8704-1516 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Passport No: U1133253, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Gaadi number WB 47 XN 3189 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Invoice INV71683 amount Rs 4,500 for 12 items.", "masked": "Invoice INV71683 amount Rs 4,500 for 12 items."}
+{"text": "Pincode 376082 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Bhai mera number 9121385607 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "My Aadhaar number is 4386 9695 3439 and PAN is EPJFK5013X.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Vehicle DD 07 XW 0866 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Voter ID GXP1711243 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Our GST no. is 24CNKTL0986R1ZX.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Bhai mera number +91 8431610302 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Vehicle AN 21 DL 2595 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "My Aadhaar number is 314829418349 and PAN is DSATE3861H.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Vehicle DL 94 DX 2143 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "UPI priya.k965@okicici pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Pincode 737877 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Gaadi number AR 38 WA 5892 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Bank details: A/c no 3685424276412, IFSC TZUP0TQ2ZZC.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Card ending issue: full number 5695 3971 1009 8976, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Reference 1028220701 raised by support.", "masked": "Reference 1028220701 raised by support."}
+{"text": "Invoice INV65619 amount Rs 4,500 for 12 items.", "masked": "Invoice INV65619 amount Rs 4,500 for 12 items."}
+{"text": "Tracking id 498442782065 not updating since 2 days.", "masked": "Tracking id 498442782065 not updating since 2 days."}
+{"text": "Card ending issue: full number 4763 4526 0645 0114, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Vehicle LA 53 BS 7048 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Vehicle TS 37 KX 0754 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "My Aadhaar number is 685148101338 and PAN is CZZHN0408W.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Invoice for GSTIN 30QXCTK9610C1ZF, contact ravi.kumar74@test.org.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Account number 5461515753921 hai aur IFSC code BVFL0SCKE96.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Tracking id 249953142374 not updating since 2 days.", "masked": "Tracking id 249953142374 not updating since 2 days."}
+{"text": "Invoice for GSTIN 25USYFS5168K5ZL, contact priya35@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Bank details: A/c no 5805949806558562, IFSC YKFR0RU1E70.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Invoice for GSTIN 17AULFC3575A7ZB, contact a.sharma21@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Invoice INV60564 amount Rs 4,500 for 12 items.", "masked": "Invoice INV60564 amount Rs 4,500 for 12 items."}
+{"text": "Invoice INV91441 amount Rs 4,500 for 12 items.", "masked": "Invoice INV91441 amount Rs 4,500 for 12 items."}
+{"text": "Email ravi.kumar83@mail.example.in or ring +91-73179-14307.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Passport No: R8638862, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Email ravi.kumar40@test.org or ring +91-81861-34069.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Voter ID HDI3954618 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Mera aadhaar 9567-8172-4661 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Bank details: A/c no 220284852580, IFSC ZFVL0328E5Y.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Pincode 884999 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Gaadi number DD 63 TO 8864 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Invoice INV55218 amount Rs 4,500 for 12 items.", "masked": "Invoice INV55218 amount Rs 4,500 for 12 items."}
+{"text": "Account number 8660554836708 hai aur IFSC code RXPQ0VMEZLQ.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Bank details: A/c no 91774836403201, IFSC SCOF0IDNU3V.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Mera aadhaar 277785457915 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "My Aadhaar number is 8992 9383 2711 and PAN is PIKPX4351D.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Account number 48736674714732 hai aur IFSC code HCFY0RXI954.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Bhai mera number 72744 04309 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Card ending issue: full number 5957 4415 8662 7125, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Send the refund to ravi826@axl please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Bank details: A/c no 35116269583590, IFSC FPZC0DXJ8ZW.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "PAN SJNPK5183B, Aadhaar 2714 6555 7224, mobile +91-74888-30226, UPI anil_99628@okhdfcbank.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Pincode 333843 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "My Aadhaar number is 261922755354 and PAN is JRHHJ7445C.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Tracking id 759392981707 not updating since 2 days.", "masked": "Tracking id 759392981707 not updating since 2 days."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Voter ID CUG8730375 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Send the refund to sita.r523@okhdfcbank please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Account number 860518376125398 hai aur IFSC code ZWFZ0V4UP3C.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "PAN XPGPQ0908M, Aadhaar 9732 6445 2744, mobile 76804 31041, UPI priya.k416@okhdfcbank.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Card ending issue: full number 5547 4154 7733 3743, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Voter ID VMV3044618 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Call me on +91-68331-78205 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "My Aadhaar number is 6915-3216-8705 and PAN is OQWHI3173N.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 612725.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Vehicle MH 93 VN 5334 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Bhai mera number +91 9472600120 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Gaadi number MZ 24 OT 7574 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Invoice for GSTIN 27OVNFN9716S8ZC, contact priya10@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Card ending issue: full number 4434 3817 2168 3995, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Gaadi number TN 13 YW 7135 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "UPI ravi935@okhdfcbank pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Card ending issue: full number 5842 0340 7641 5249, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Flat 302, Madhapur, Hyderabad - 805336.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Account number 700110875307 hai aur IFSC code AYWZ0AHWN5G.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "My Aadhaar number is 9271 7224 5995 and PAN is JSYPI5293U.", "masked": "My Aadhaar number is <AADHAAR_1> and PAN is <PAN_1>."}
+{"text": "Call me on 7139002644 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Invoice INV83604 amount Rs 4,500 for 12 items.", "masked": "Invoice INV83604 amount Rs 4,500 for 12 items."}
+{"text": "Bhai mera number +91 9953606613 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Card ending issue: full number 5567 9951 7946 4321, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "PAN BPOCW5755V, Aadhaar 2083 0345 4939, mobile +91-82975-07773, UPI anil_99817@okhdfcbank.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Vehicle DD 39 XG 8402 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Bhai mera number +91-89641-03407 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Bhai mera number 72808 56903 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Our GST no. is 19LJNCV6857E2ZT.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Invoice for GSTIN 04LDNPN7650K3ZR, contact venkat9943@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "PAN OBHCU6996L, Aadhaar 8482 3768 5838, mobile 82755 60349, UPI lakshmi38@okicici.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Invoice for GSTIN 32EXWTM1317R6ZD, contact venkat9910@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Card ending issue: full number 5813 2785 3812 9634, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Passport No: N9604015, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Pincode 712415 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Passport No: J4890328, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Mera aadhaar 541903271921 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Flat 302, Madhapur, Hyderabad - 343298.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Tracking id 886703642707 not updating since 2 days.", "masked": "Tracking id 886703642707 not updating since 2 days."}
+{"text": "Flat 302, Madhapur, Hyderabad - 654081.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Tracking id 707392923919 not updating since 2 days.", "masked": "Tracking id 707392923919 not updating since 2 days."}
+{"text": "Invoice for GSTIN 05PBYTB5747D7ZR, contact venkat9971@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Bhai mera number 8985093423 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Bank details: A/c no 1418735928463, IFSC CFCZ0J24L1L.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 111774.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Card ending issue: full number 4448 8102 3935 1863, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Vehicle LD 37 NI 4594 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Invoice for GSTIN 13FSJCX0304S5ZT, contact ravi.kumar99@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Our GST no. is 23PUVCA7101U4ZD.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Gaadi number GA 63 AG 0625 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Bank details: A/c no 78669415536, IFSC ZXGK0TL1TC7.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Email venkat9922@example.com or ring +91 8477127462.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Bhai mera number +91-62298-58889 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Call me on +91 6882832594 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "Reference 3491465258 raised by support.", "masked": "Reference 3491465258 raised by support."}
+{"text": "Invoice for GSTIN 12IYHFH1847Z7ZU, contact a.sharma22@mail.example.in.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Order 358818190636 is delayed, ticket 4117294256.", "masked": "Order 358818190636 is delayed, ticket 4117294256."}
+{"text": "Card ending issue: full number 5672 1878 7012 5029, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Order 535177687452 is delayed, ticket 3001853976.", "masked": "Order 535177687452 is delayed, ticket 3001853976."}
+{"text": "Tracking id 319112799319 not updating since 2 days.", "masked": "Tracking id 319112799319 not updating since 2 days."}
+{"text": "Our GST no. is 07YDGPL7178N6Z1.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Invoice INV62103 amount Rs 4,500 for 12 items.", "masked": "Invoice INV62103 amount Rs 4,500 for 12 items."}
+{"text": "Bhai mera number 6066233455 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "UPI lakshmi464@okicici pe paise bhej do.", "masked": "UPI <UPI_ID_1> pe paise bhej do."}
+{"text": "Mera aadhaar 2232 5708 7401 hai, please KYC update kar do.", "masked": "Mera aadhaar <AADHAAR_1> hai, please KYC update kar do."}
+{"text": "Flat 302, Madhapur, Hyderabad - 507872.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Pincode 385723 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Order 933121960132 is delayed, ticket 1457656885.", "masked": "Order 933121960132 is delayed, ticket 1457656885."}
+{"text": "Card ending issue: full number 5763 4060 1648 7287, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Tracking id 205925657086 not updating since 2 days.", "masked": "Tracking id 205925657086 not updating since 2 days."}
+{"text": "Send the refund to kumar2024338@axl please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Bank details: A/c no 2537418371023932, IFSC APDD01ZQQ3L.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Voter ID NAG9406080 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Card ending issue: full number 5256 7769 5935 0351, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Gaadi number CH 94 AX 8428 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Order 787811585606 is delayed, ticket 2252704026.", "masked": "Order 787811585606 is delayed, ticket 2252704026."}
+{"text": "Reference 3495414950 raised by support.", "masked": "Reference 3495414950 raised by support."}
+{"text": "Account number 530330328326697 hai aur IFSC code LOTP0P3HHIN.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "PAN LEDFB6564J, Aadhaar 6915-8691-5892, mobile +91-77567-82247, UPI ravi481@okhdfcbank.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Pincode 111208 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Our GST no. is 08DJVPJ2361U7ZW.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Bank details: A/c no 51532327947445, IFSC PQNW0DQZK3K.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Bhai mera number 83861 50861 hai, wahan whatsapp karo.", "masked": "Bhai mera number <PHONE_1> hai, wahan whatsapp karo."}
+{"text": "Send the refund to ravi291@axl please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Order 854079211259 is delayed, ticket 2890012583.", "masked": "Order 854079211259 is delayed, ticket 2890012583."}
+{"text": "Bank details: A/c no 951085629957021, IFSC CSPU0R1OUWX.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Gaadi number ML 72 JZ 6289 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Bank details: A/c no 155486925245, IFSC PHFD0Q5VWPG.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Our GST no. is 03RSZTS8612C2ZP.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Invoice for GSTIN 08NDLTN9981G9Z0, contact venkat9974@test.org.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Card ending issue: full number 4544 1663 8099 1251, please block it.", "masked": "Card ending issue: full number <CARD_1>, please block it."}
+{"text": "Call me on 92351 67799 after 6pm.", "masked": "Call me on <PHONE_1> after 6pm."}
+{"text": "PAN SHGFK0613F, Aadhaar 9641 7383 1543, mobile +91-92374-67651, UPI priya.k704@okicici.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 405882.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Order 896663646903 is delayed, ticket 1487418350.", "masked": "Order 896663646903 is delayed, ticket 1487418350."}
+{"text": "Pincode 297026 me delivery hoti hai kya?", "masked": "Pincode <PIN_CODE_1> me delivery hoti hai kya?"}
+{"text": "Send the refund to lakshmi904@paytm please.", "masked": "Send the refund to <UPI_ID_1> please."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "PAN FYOHX5048L, Aadhaar 709645990384, mobile 8258495423, UPI anil_99153@okicici.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Voter ID QGV2051975 attached for address proof.", "masked": "Voter ID <VOTER_ID_1> attached for address proof."}
+{"text": "Vehicle GJ 90 FF 0343 was parked outside.", "masked": "Vehicle <VEHICLE_REG_1> was parked outside."}
+{"text": "Bank details: A/c no 662083041277, IFSC HAOG0U24HVY.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Gaadi number GA 33 VQ 6177 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Invoice for GSTIN 15ZVVPF2087U5ZQ, contact venkat997@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Tracking id 993199607944 not updating since 2 days.", "masked": "Tracking id 993199607944 not updating since 2 days."}
+{"text": "Passport No: L7250652, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Invoice INV24051 amount Rs 4,500 for 12 items.", "masked": "Invoice INV24051 amount Rs 4,500 for 12 items."}
+{"text": "Invoice for GSTIN 23ZEYTQ2618T1ZJ, contact venkat9935@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Flat 302, Madhapur, Hyderabad - 456283.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Account number 4250176572315725 hai aur IFSC code LEID09WVV83.", "masked": "Account number <BANK_ACCOUNT_1> hai aur IFSC code <IFSC_1>."}
+{"text": "Bank details: A/c no 311974242558, IFSC LHUO0TC2F7B.", "masked": "Bank details: A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>."}
+{"text": "Reference 1620553485 raised by support.", "masked": "Reference 1620553485 raised by support."}
+{"text": "Our GST no. is 36ZWVHV6349H9Z3.", "masked": "Our GST no. is <GSTIN_1>."}
+{"text": "Email venkat9922@mail.example.in or ring 80351 08645.", "masked": "Email <EMAIL_1> or ring <PHONE_1>."}
+{"text": "Invoice for GSTIN 15QNITA0639D6ZT, contact a.sharma15@example.com.", "masked": "Invoice for GSTIN <GSTIN_1>, contact <EMAIL_1>."}
+{"text": "Flat 302, Madhapur, Hyderabad - 576929.", "masked": "Flat 302, Madhapur, Hyderabad - <PIN_CODE_1>."}
+{"text": "Passport No: A6555865, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Gaadi number AS 92 KH 3351 ka challan aaya.", "masked": "Gaadi number <VEHICLE_REG_1> ka challan aaya."}
+{"text": "Invoice INV18536 amount Rs 4,500 for 12 items.", "masked": "Invoice INV18536 amount Rs 4,500 for 12 items."}
+{"text": "Passport No: J2181133, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "Passport No: E9949939, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
+{"text": "PAN CPUPD8714Z, Aadhaar 4786-6385-1330, mobile +91 8537674078, UPI priya.k917@okicici.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Order 1234 5678 9012 is out for delivery", "masked": "Order 1234 5678 9012 is out for delivery"}
+{"text": "Invoice number 500072 dated today", "masked": "Invoice number 500072 dated today"}
+{"text": "Ticket 5876543210 closed", "masked": "Ticket 5876543210 closed"}
+{"text": "card 5533 3147 8932 8804 block it", "masked": "card <CARD_1> block it"}
+{"text": "A/c no 272386255113, IFSC RYIR04NOMEF", "masked": "A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>"}
+{"text": "Account number: 587981135119", "masked": "Account number: <BANK_ACCOUNT_1>"}
+{"text": "write to ravi@example.com.", "masked": "write to <EMAIL_1>."}
+{"text": "send it to ravi@okhdfcbank.", "masked": "send it to <UPI_ID_1>."}
+{"text": "ref 99181478158039", "masked": "ref 99181478158039"}
+{"text": "मेरा आधार 8998 3397 6269 है और फोन 60070 56148", "masked": "मेरा आधार <AADHAAR_1> है और फोन <PHONE_1>"}
+{"text": "PAN: abcpe1234f lowercase", "masked": "PAN: <PAN_1> lowercase"}
+{"text": "22 BH 1234 AA ka challan", "masked": "<VEHICLE_REG_1> ka challan"}
+{"text": "Kukatpally, Hyderabad - 500072", "masked": "Kukatpally, Hyderabad - <PIN_CODE_1>"}
+{"text": "Model XX 09 EA 1234 is not a plate", "masked": "Model XX 09 EA 1234 is not a plate"}
+{"text": "passport no B8124811", "masked": "passport no <PASSPORT_1>"}
+{"text": "call +91-98765-43210 or 098765 43210", "masked": "call <PHONE_1> or <PHONE_1>"}
+{"text": "GST 32LYNTA0720W1ZN and PAN HCVFD6712H", "masked": "GST <GSTIN_1> and PAN <PAN_1>"}

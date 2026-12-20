@@ -1,0 +1,43 @@
+# Publishes the JS package to npm when a tag like "indic-pii-guard-js-v0.1.0" is pushed.
+# Uses npm Trusted Publishing (OIDC). The very first publish needs a short-lived
+# NPM_TOKEN repository secret, because npm only allows trusted publishing for a
+# package that already exists. Delete that secret after the first release.
+name: indic-pii-guard-js release
+
+on:
+  push:
+    tags: ["indic-pii-guard-js-v*"]
+
+permissions:
+  contents: read
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: npm
+      url: https://www.npmjs.com/package/indic-pii-guard
+    permissions:
+      contents: read
+      id-token: write
+    defaults:
+      run:
+        working-directory: indic-pii-guard-js
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+          registry-url: "https://registry.npmjs.org"
+      - run: npm install -g npm@latest
+      - name: Check tag matches package version
+        run: |
+          TAG_VERSION="${GITHUB_REF_NAME#indic-pii-guard-js-v}"
+          PKG_VERSION=$(node -p "require('./package.json').version")
+          echo "tag=$TAG_VERSION package=$PKG_VERSION"
+          test "$TAG_VERSION" = "$PKG_VERSION"
+      - run: npm ci
+      - run: npm test
+      - run: npm publish --access public --provenance
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}

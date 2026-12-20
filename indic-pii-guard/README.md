@@ -18,6 +18,8 @@ Sent  : Mera PAN <PAN_1> hai, call <PHONE_1> or pay <UPI_ID_1>.
 Reply : Done, I noted <PAN_1> ...   ->   Done, I noted ABCPE1234F ...
 ```
 
+Also available for JavaScript/TypeScript: [indic-pii-guard-js](https://github.com/suri4uall2026/assets/tree/main/indic-pii-guard-js).
+
 Built for teams in India adopting LLMs under the Digital Personal Data
 Protection (DPDP) Act, 2023.
 
@@ -243,7 +245,7 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 - [x] Streaming unmask for token-by-token responses (0.2.0)
 - [x] Proxy that guards any OpenAI-compatible endpoint (0.3.0)
 - [x] LangChain integration (0.4.0)
-- [ ] JavaScript/TypeScript package on npm
+- [x] JavaScript/TypeScript package (indic-pii-guard-js)
 - [ ] LlamaIndex integration
 
 ## Contributing

@@ -4,7 +4,8 @@ Public, open-source tools by Suresh Grandhi.
 
 | Project | What it does |
 |---|---|
-| [indic-pii-guard](indic-pii-guard/) | Mask Indian personal data (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after. |
+| [indic-pii-guard](indic-pii-guard/) | Python: mask Indian personal data (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after. Includes a drop-in proxy and LangChain integration. |
+| [indic-pii-guard-js](indic-pii-guard-js/) | JavaScript/TypeScript port, with detection parity to the Python package. |
 
 Everything here is MIT-licensed. No credentials or real personal data are
 stored in this repository.
