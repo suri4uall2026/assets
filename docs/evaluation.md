@@ -80,7 +80,11 @@ for group in tickets chats ocr; do
 done
 ```
 
-Its first run found phone numbers touching Telugu text and PIN codes in a Tamil
-chat that the rules missed. CI reruns it on every change and shows the current
-scores in each run's summary.
+Its first run found phone numbers touching Telugu text, PIN codes in a Tamil chat
+and noisy OCR labels (`A / C  N0`, `Passp0rt`) that the rules missed: chats scored
+0.600 recall and OCR 0.714. The fixes in 0.7.0
+([issue #12](https://github.com/suri4uall2026/assets/issues/12)) bring all three
+groups to 1.000. They were written against these templates, so read that as "the
+known cases are handled", not as production accuracy. CI reruns it on every change
+and shows the current scores in each run's summary.
 

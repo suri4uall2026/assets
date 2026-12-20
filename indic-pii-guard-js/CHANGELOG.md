@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.0 (2026-12-20)
+
+Same detection changes as the Python package 0.7.0, with parity checked on
+1,394 samples:
+
+- Phone numbers glued to Indic script are detected (`9876543210కి`,
+  `फोन9876543210`); digits glued to Latin letters (`ID9876543210`) still are not.
+- PIN codes with a native-script "PIN code" nearby (पिन कोड, పిన్ కోడ్, பின் கோடு).
+- Noisy OCR labels: `A / C  N0` for accounts, `Passp0rt` for passports.
+- Found by the messy-text benchmark contributed in #7; closes #12.
+
 ## 0.2.0 (2026-12-20)
 
 - Same detection improvements as the Python package 0.6.0: Aadhaar with dots or

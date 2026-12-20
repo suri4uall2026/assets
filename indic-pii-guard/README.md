@@ -157,7 +157,7 @@ repos:
         name: Block Indian PII (Aadhaar, PAN, UPI, ...)
         entry: indic-pii-guard check
         language: python
-        additional_dependencies: ["indic-pii-guard==0.6.1"]
+        additional_dependencies: ["indic-pii-guard==0.7.0"]
         types: [text]
 ```
 
@@ -181,14 +181,14 @@ indic-pii-guard check $(git ls-files)       # exit 1 if any file contains PII
 | `PAN` | Format plus holder-type character (P, C, H, F, T, ...) |
 | `GSTIN` | State code, embedded PAN, **mod-36 checksum** |
 | `CARD` | 13 to 19 digits, **Luhn checksum** |
-| `PHONE` | Indian mobile, with or without +91 / 0, spaced or not |
+| `PHONE` | Indian mobile, with or without +91 / 0, spaced or not, even glued to Indic script |
 | `EMAIL`, `UPI_ID` | UPI handles are told apart from emails (`name@okicici` vs `name@mail.com`) |
 | `IFSC` | Bank code + `0` + branch code |
 | `BANK_ACCOUNT` | 9 to 18 digits **near "A/c", "account"** |
 | `VEHICLE_REG` | Valid state/UT code, plus BH series |
 | `VOTER_ID` | EPIC format |
 | `PASSPORT` | Indian format **near "passport"** |
-| `PIN_CODE` | 6 digits **after "PIN" or a place name** (`Hyderabad - 500072`) |
+| `PIN_CODE` | 6 digits **after "PIN" (also पिन कोड, పిన్ కోడ్, பின் கோடு) or a place name** (`Hyderabad - 500072`) |
 | `PERSON`, `ADDRESS`, `DATE_OF_BIRTH` | Optional LLM layer (below) |
 
 Checksums keep false positives low. A random 12-digit order number fails the
@@ -297,11 +297,12 @@ field labels. Repeats vary identifiers, not wording. OCR noise affects headings
 and layout, not identifier characters. These are stress tests, not estimates
 of production accuracy. New, independently written contexts are welcome.
 
-Rechecked after the 0.6.0 detection fixes: the scores are unchanged, because
-these misses are different (numbers touching Indic script, PIN codes in Tamil
-chats, noisy OCR labels like `A / C  N0` and `Passp0rt`). They are tracked in
-[issue #12](https://github.com/suri4uall2026/assets/issues/12). CI reruns this
-benchmark on every change and shows the current scores in each run's summary.
+**Update (0.7.0):** the fixes for these misses, tracked in
+[issue #12](https://github.com/suri4uall2026/assets/issues/12), bring all three
+groups to 1.000 (chats from 0.600, OCR from 0.714). Those fixes were written
+against these templates, so treat 1.000 as "the known cases are handled", not
+as production accuracy. CI reruns this benchmark on every change and shows the
+current scores in each run's summary.
 
 ### Real-world style benchmark
 

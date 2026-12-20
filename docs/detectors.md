@@ -6,15 +6,15 @@
 | `PAN` | `ABCPE1234F` | Format plus the holder-type character (P, C, H, F, T, ...). Any case, OCR spaces allowed. |
 | `GSTIN` | `07KAAPU8063N1ZT` | State code, embedded PAN, **mod-36 checksum** |
 | `CARD` | `4111 1111 1111 1111` | 13 to 19 digits, **Luhn checksum** |
-| `PHONE` | `+91 98765 43210` | Indian mobile, with or without +91, (+91) or 0, spaced or not. Landlines not yet. |
+| `PHONE` | `+91 98765 43210` | Indian mobile, with or without +91, (+91) or 0, spaced or not, even glued to Indic script (`9876543210కి`). Landlines not yet. |
 | `EMAIL` | `ravi@example.com` | Standard email |
 | `UPI_ID` | `ravi@okicici` | Told apart from email: the handle has no dot |
 | `IFSC` | `HDFC0001234` | Bank code + `0` + branch code |
-| `BANK_ACCOUNT` | `50100012345678` | 9 to 18 digits (grouped or not), **only near "A/c", "acc no.", "account"** |
+| `BANK_ACCOUNT` | `50100012345678` | 9 to 18 digits (grouped or not), **only near "A/c" (also OCR'd as `A / C  N0`), "acc no.", "account"** |
 | `VEHICLE_REG` | `TS 09 EA 1234` | Valid state/UT code, plus BH series, any case |
 | `VOTER_ID` | `ABC1234567` | EPIC format |
-| `PASSPORT` | `R6771047` | Indian format, **only near "passport"** |
-| `PIN_CODE` | `500072` | 6 digits, **only after "PIN" or a place name** |
+| `PASSPORT` | `R6771047` | Indian format, **only near "passport"** (also `Passp0rt`) |
+| `PIN_CODE` | `500072` | 6 digits, **only after "PIN" (also पिन कोड, పిన్ కోడ్, பின் கோடு) or a place name** |
 | `PERSON`, `ADDRESS`, `DATE_OF_BIRTH` | | Optional [AI layer](python/ai-layer.md) |
 
 ## How overlaps are decided
