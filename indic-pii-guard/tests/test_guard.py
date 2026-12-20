@@ -1,0 +1,211 @@
+import json
+import random
+from types import SimpleNamespace
+
+import pytest
+
+from indic_pii_guard import PIIGuard, Vault, detect, guarded_chat
+from indic_pii_guard import synthetic as s
+from indic_pii_guard.cli import main
+from indic_pii_guard.llm import LLMDetector
+
+RNG = random.Random(7)
+
+
+def types_in(text):
+    return [e.type for e in detect(text)]
+
+
+# -- rule detection ---------------------------------------------------------
+
+
+def test_detects_each_type():
+    cases = {
+        "AADHAAR": f"aadhaar {s.aadhaar(RNG)} ok",
+        "PAN": f"PAN: {s.pan(RNG)}",
+        "GSTIN": f"GST {s.gstin(RNG)}",
+        "PHONE": f"call {s.phone(RNG)}",
+        "EMAIL": f"mail {s.email(RNG)}",
+        "UPI_ID": f"pay {s.upi(RNG)} now",
+        "CARD": f"card {s.card(RNG)}",
+        "IFSC": f"IFSC {s.ifsc(RNG)}",
+        "VEHICLE_REG": f"car {s.vehicle(RNG)}",
+        "VOTER_ID": f"EPIC {s.voter_id(RNG)}",
+        "PASSPORT": f"passport no {s.passport(RNG)}",
+        "BANK_ACCOUNT": f"A/c number 0{s.bank_account(RNG)}",
+        "PIN_CODE": "Kukatpally, Hyderabad - 500072",
+    }
+    for expected, text in cases.items():
+        assert types_in(text) == [expected], (expected, text)
+
+
+def test_gstin_wins_over_embedded_pan():
+    assert types_in(f"GSTIN {s.gstin(RNG)}") == ["GSTIN"]
+
+
+def test_email_is_not_upi():
+    assert types_in("write to ravi@example.com.") == ["EMAIL"]
+
+
+def test_upi_at_sentence_end():
+    assert types_in("send it to ravi@okhdfcbank.") == ["UPI_ID"]
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Order 1234 5678 9012 is out for delivery",  # Verhoeff fails
+        "Invoice number 500072 dated today",  # no PIN context
+        "The year 2024 had 365 days",
+        "Ticket 5876543210 closed",  # 10 digits, but mobiles start with 6-9
+        "Model XX 09 EA 1234 is not a plate",  # XX is not a state code
+        "Account manager will call",  # context word, no number
+    ],
+)
+def test_negatives(text):
+    assert detect(text) == []
+
+
+def test_aadhaar_digits_inside_longer_number_ignored():
+    a = s.aadhaar(RNG, sep="")
+    assert types_in(f"ref 9{a}9") != ["AADHAAR"]
+
+
+def test_card_not_split_into_aadhaar():
+    for _ in range(30):
+        c = s.card(RNG)
+        assert types_in(f"card {c} block it") == ["CARD"], c
+
+
+def test_account_context_beats_checksums():
+    a = s.aadhaar(RNG, sep="")  # passes Verhoeff, but it is labelled as an account
+    assert types_in(f"A/c no {a}, IFSC {s.ifsc(RNG)}") == ["BANK_ACCOUNT", "IFSC"]
+    assert types_in(f"Account number: {a}") == ["BANK_ACCOUNT"]
+
+
+def test_type_filter():
+    text = f"PAN {s.pan(RNG)} phone {s.phone(RNG)}"
+    assert [e.type for e in PIIGuard(types=["PAN"]).detect(text)] == ["PAN"]
+    with pytest.raises(ValueError):
+        PIIGuard(types=["NOPE"])
+
+
+# -- masking ----------------------------------------------------------------
+
+
+def test_round_trip():
+    text = f"Aadhaar {s.aadhaar(RNG)}, PAN {s.pan(RNG)}, phone {s.phone(RNG)}"
+    g = PIIGuard()
+    m = g.mask(text)
+    assert "<AADHAAR_1>" in m.text and "<PAN_1>" in m.text and "<PHONE_1>" in m.text
+    assert g.unmask(m.text, m.vault) == text
+
+
+def test_same_value_same_placeholder_across_formats():
+    num = "9876543210"
+    g = PIIGuard()
+    vault = Vault()
+    a = g.mask(f"call {num}", vault=vault).text
+    b = g.mask("or +91 98765 43210", vault=vault).text
+    assert a == "call <PHONE_1>" and b == "or <PHONE_1>"
+
+
+def test_unmask_tolerates_spacing():
+    g = PIIGuard()
+    m = g.mask(f"PAN {s.pan(RNG)}")
+    original = m.vault.original("<PAN_1>")
+    assert g.unmask("Your PAN is < PAN_1 >", m.vault) == f"Your PAN is {original}"
+
+
+def test_unknown_placeholder_left_alone():
+    assert PIIGuard.unmask("hello <PAN_9>", Vault()) == "hello <PAN_9>"
+
+
+def test_redact_mode():
+    m = PIIGuard(mode="redact").mask(f"PAN {s.pan(RNG)}")
+    assert m.text == "PAN [PAN]"
+
+
+# -- LLM layer (fake client, no network) ------------------------------------
+
+
+class FakeClient:
+    """Mimics openai.OpenAI().chat.completions.create."""
+
+    def __init__(self, reply):
+        self.reply = reply
+        self.calls = []
+        self.chat = SimpleNamespace(completions=SimpleNamespace(create=self._create))
+
+    def _create(self, **kwargs):
+        self.calls.append(kwargs)
+        content = self.reply(kwargs) if callable(self.reply) else self.reply
+        return SimpleNamespace(choices=[SimpleNamespace(message=SimpleNamespace(content=content))])
+
+
+def test_llm_layer_masks_names_and_never_sees_aadhaar():
+    a = s.aadhaar(RNG)
+    reply = json.dumps(
+        {
+            "entities": [
+                {"text": "Ravi Kumar", "type": "PERSON"},
+                {"text": "Plot 12, Kukatpally", "type": "ADDRESS"},
+                {"text": "not in text", "type": "PERSON"},  # hallucination: dropped
+                {"text": "x", "type": "SALARY"},  # unknown type: dropped
+            ]
+        }
+    )
+    client = FakeClient(reply)
+    g = PIIGuard(llm=LLMDetector(client=client, model="test-model"))
+    text = f"Ravi Kumar lives at Plot 12, Kukatpally. Aadhaar {a}. Ravi Kumar paid."
+    m = g.mask(text)
+
+    sent = client.calls[0]["messages"][1]["content"]
+    assert a not in sent and "<AADHAAR_1>" in sent
+    assert m.text == "<PERSON_1> lives at <ADDRESS_1>. Aadhaar <AADHAAR_1>. <PERSON_1> paid."
+    assert g.unmask(m.text, m.vault) == text
+
+
+def test_llm_bad_json_is_ignored():
+    g = PIIGuard(llm=LLMDetector(client=FakeClient("not json"), model="m"))
+    assert g.mask("Ravi").text == "Ravi"
+
+
+def test_llm_requires_model(monkeypatch):
+    monkeypatch.delenv("INDIC_PII_GUARD_MODEL", raising=False)
+    with pytest.raises(ValueError):
+        LLMDetector(client=FakeClient("{}"))
+
+
+# -- guarded_chat -------------------------------------------------------------
+
+
+def test_guarded_chat_round_trip():
+    p = s.pan(RNG)
+
+    def echo(kwargs):
+        user = kwargs["messages"][-1]["content"]
+        assert p not in user
+        return f"Noted, your PAN is {user.split()[-1]}"
+
+    client = FakeClient(echo)
+    reply, vault, raw = guarded_chat(
+        client,
+        PIIGuard(),
+        [{"role": "system", "content": "Be brief."}, {"role": "user", "content": f"my PAN {p}"}],
+        model="m",
+    )
+    assert reply == f"Noted, your PAN is {p}"
+    assert "<PAN_1>" in raw.choices[0].message.content  # raw stays safe to log
+
+
+# -- CLI ----------------------------------------------------------------------
+
+
+def test_cli_scan_and_mask(tmp_path, capsys):
+    f = tmp_path / "in.txt"
+    f.write_text(f"PAN {s.pan(RNG)}", encoding="utf-8")
+    main(["scan", str(f)])
+    assert json.loads(capsys.readouterr().out)[0]["type"] == "PAN"
+    main(["mask", str(f)])
+    assert capsys.readouterr().out == "PAN <PAN_1>"
