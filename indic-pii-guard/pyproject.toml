@@ -26,7 +26,7 @@ llm = ["openai>=1.40"]
 proxy = ["fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29"]
 langchain = ["langchain-core>=0.3"]
 llamaindex = ["llama-index-core>=0.12"]
-dev = ["pytest>=8", "ruff==0.16.9", "fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29", "langchain-core>=0.3", "llama-index-core>=0.12"]
+dev = ["pytest>=8", "ruff==0.17.7", "fastapi>=0.110", "httpx>=0.27", "uvicorn>=0.29", "langchain-core>=0.3", "llama-index-core>=0.12"]
 
 [project.scripts]
 indic-pii-guard = "indic_pii_guard.cli:main"
