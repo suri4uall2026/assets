@@ -12,7 +12,7 @@ app puts it back in the reply.
 
 - Zero dependencies, ESM and CommonJS, full TypeScript types
 - Same detection as the Python package: the test suite checks both give
-  identical results on 1,200+ samples
+  identical results on 1,250+ samples
 
 ```bash
 npm install indic-pii-guard

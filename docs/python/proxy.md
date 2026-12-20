@@ -14,6 +14,20 @@ client = OpenAI(base_url="http://localhost:8787/v1")  # everything else stays th
 
 It works with any OpenAI-compatible SDK in any language: Python, Node, Go, curl.
 
+## With Docker
+
+No Python needed:
+
+```bash
+docker run --rm -p 127.0.0.1:8787:8787 ghcr.io/suri4uall2026/indic-pii-guard
+# with another upstream:
+docker run --rm -p 127.0.0.1:8787:8787 -e INDIC_PII_GUARD_UPSTREAM=https://your-endpoint/v1 \
+  ghcr.io/suri4uall2026/indic-pii-guard
+```
+
+The image runs as a non-root user and has a health check on `/healthz`. Images
+are tagged with each release version and `latest`, for `amd64` and `arm64`.
+
 ## What it does
 
 - Masks every chat request before it leaves: plain text and the text parts of

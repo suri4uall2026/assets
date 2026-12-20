@@ -27,8 +27,8 @@ interface Rule {
 const W = "[\\p{L}\\p{N}_]"; // word character, as Python's \w
 const NB = `(?<!${W})`;
 const NA = `(?!${W})`;
-const DB = `(?<![\\p{L}\\p{N}_+])(?<!\\d[ -])`;
-const DA = `(?!${W})(?![ -]\\d)`;
+const DB = `(?<![\\p{L}\\p{N}_+])(?<!\\d[ .\\-\\n])`;
+const DA = `(?!${W})(?![ .\\-\\n]\\d)`;
 const STRONG_PRIORITY = 1000;
 
 const re = (src: string, flags = "") => new RegExp(src, `gu${flags}`);
@@ -47,7 +47,7 @@ export const RULES: readonly Rule[] = [
   },
   {
     type: "AADHAAR",
-    pattern: re(`${DB}[2-9]\\d{3}[ -]?\\d{4}[ -]?\\d{4}${DA}`),
+    pattern: re(`${DB}[2-9]\\d{3}(?:[ .\\-]|\\r?\\n)?\\d{4}(?:[ .\\-]|\\r?\\n)?\\d{4}${DA}`),
     priority: 90,
     validate: v.isAadhaar,
   },
@@ -59,7 +59,7 @@ export const RULES: readonly Rule[] = [
   },
   {
     type: "PAN",
-    pattern: re(`${NB}[A-Z]{3}[ABCFGHJLPT][A-Z]\\d{4}[A-Z]${NA}`, "i"),
+    pattern: re(`${NB}[A-Z]{3}[ABCFGHJLPT][A-Z] ?\\d{4} ?[A-Z]${NA}`, "i"),
     priority: 80,
     validate: v.isPan,
   },
@@ -76,7 +76,7 @@ export const RULES: readonly Rule[] = [
   },
   {
     type: "PHONE",
-    pattern: re(`(?<![\\p{L}\\p{N}_+])(?:\\+91[ -]?|91[ -]|0)?[6-9]\\d{4}[ -]?\\d{5}${NA}`),
+    pattern: re(`(?<![\\p{L}\\p{N}_+(])(?:\\(?\\+91\\)?[ -]?|91[ -]|0)?[6-9]\\d{4}[ -]?\\d{5}${NA}`),
     priority: 60,
     validate: v.isIndianMobile,
   },
@@ -84,6 +84,7 @@ export const RULES: readonly Rule[] = [
     type: "VEHICLE_REG",
     pattern: re(
       `${NB}(?:[A-Z]{2}[ -]?\\d{1,2}[ -]?[A-Z]{1,3}[ -]?\\d{4}|\\d{2}[ -]?BH[ -]?\\d{4}[ -]?[A-Z]{1,2})${NA}`,
+      "i",
     ),
     priority: 50,
     validate: v.isVehicleReg,
@@ -97,10 +98,10 @@ export const RULES: readonly Rule[] = [
   },
   {
     type: "BANK_ACCOUNT",
-    pattern: re(`${NB}\\d{9,18}${NA}`),
+    pattern: re(`${DB}\\d(?: ?\\d){8,17}${DA}`),
     priority: 35,
-    context: /(a\/c|acc(?:oun)?t|acct|bank)/iu,
-    strongContext: /(a\/c|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$/iu,
+    context: /(a\/c|\bacc\b|acc(?:oun)?t|acct|bank)/iu,
+    strongContext: /(a\/c|\bacc|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$/iu,
   },
   {
     type: "PIN_CODE",

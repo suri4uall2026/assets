@@ -137,12 +137,40 @@ any OpenAI-compatible SDK or language.
 - The response header `x-pii-guard-masked` tells you how many values were masked.
 - It binds to `127.0.0.1` by default. Keep it on a private network.
 
+Or run it with Docker, no Python needed:
+
+```bash
+docker run --rm -p 127.0.0.1:8787:8787 ghcr.io/suri4uall2026/indic-pii-guard
+```
+
+### Block PII in commits and CI
+
+`indic-pii-guard check` fails if files contain Indian PII. Output shows only the
+type, location and last 4 characters, so CI logs don't leak what they report.
+
+```yaml
+# .pre-commit-config.yaml
+repos:
+  - repo: local
+    hooks:
+      - id: indic-pii-guard
+        name: Block Indian PII (Aadhaar, PAN, UPI, ...)
+        entry: indic-pii-guard check
+        language: python
+        additional_dependencies: ["indic-pii-guard==0.6.0"]
+        types: [text]
+```
+
+Add `pii-guard: ignore` to a line to allow it on purpose. Emails are skipped by
+default because they are everywhere in code; pass `--types` to choose types.
+
 ### Command line
 
 ```bash
 cat ticket.txt | indic-pii-guard mask
 indic-pii-guard scan ticket.txt            # JSON list of entities
 indic-pii-guard mask --redact --types AADHAAR,PAN ticket.txt
+indic-pii-guard check $(git ls-files)       # exit 1 if any file contains PII
 ```
 
 ## What it detects
@@ -237,6 +265,50 @@ account numbers that pass checksums); both are fixed and covered by tests.
 A benchmark on messy real-world text (support tickets, chats, OCR) is the
 top item on the roadmap, and contributions are welcome.
 
+### Real-world style benchmark
+
+`evals/realworld/` holds 34 hand-written samples that look like real support
+tickets, WhatsApp chats, OCR'd forms, call transcripts, logs and config files,
+including formats the rules were not originally designed for. All identifier
+values are still randomly generated.
+
+```bash
+python evals/realworld/build.py && python evals/realworld/score.py --markdown --details
+```
+
+| Entity | Gold | Caught | Missed | Partial leaks | False positives |
+|---|---:|---:|---:|---:|---:|
+| AADHAAR | 6 | 6 | 0 | 0 | 0 |
+| BANK_ACCOUNT | 2 | 2 | 0 | 0 | 0 |
+| CARD | 2 | 2 | 0 | 0 | 0 |
+| EMAIL | 2 | 2 | 0 | 0 | 0 |
+| GSTIN | 1 | 1 | 0 | 0 | 0 |
+| IFSC | 1 | 1 | 0 | 0 | 0 |
+| PAN | 5 | 5 | 0 | 0 | 1 |
+| PASSPORT | 1 | 1 | 0 | 0 | 0 |
+| PHONE | 9 | 8 | 1 | 0 | 0 |
+| PIN_CODE | 2 | 1 | 1 | 0 | 0 |
+| UPI_ID | 3 | 3 | 0 | 0 | 0 |
+| VEHICLE_REG | 1 | 1 | 0 | 0 | 0 |
+| VOTER_ID | 1 | 1 | 0 | 0 | 0 |
+| **Total** | 36 | 34 | 2 | 0 | 1 |
+
+**Recall 94%, precision 97%, no partial leaks.** The first run scored 81% recall
+and led to support for dotted and line-broken Aadhaar numbers (OCR), spaced PAN,
+`(+91)` phone numbers, lowercase number plates and space-grouped account numbers.
+
+Known gaps, kept in the benchmark on purpose:
+
+- **Landline numbers** (`040-2345 6789`) are not detected yet.
+- **PIN codes without a separator** (`Hyderabad 500081`) are not detected, to
+  avoid flagging every 6-digit number.
+- **PAN-shaped product codes** (`XYZTP4567K`) are flagged as PAN. PAN has no checksum.
+- **Devanagari digits** (`९८७६५४३२१०`) are not detected yet.
+
+This set is small and was written by one person, so treat it as an honest
+sanity check, not a definitive accuracy figure. More samples are welcome in
+[issue #6](https://github.com/suri4uall2026/assets/issues/6).
+
 ## Privacy and security
 
 - **No credentials in this repo.** Keys go in a local `.env` (see
@@ -252,7 +324,8 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 
 ## Roadmap
 
-- [ ] Real-world benchmark set (tickets, WhatsApp-style chats, OCR text)
+- [x] Real-world style benchmark v1 (0.6.0); more samples welcome
+- [ ] Landline numbers and Devanagari digits
 - [ ] LLM-layer evals in Hindi, Telugu, Tamil scripts
 - [ ] PHP / Laravel package with the same API
 - [ ] More IDs: ABHA, UAN, driving licence, ration card

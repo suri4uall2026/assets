@@ -55,7 +55,7 @@ export function isAadhaar(value: string): boolean {
 
 const PAN_RE = /^[A-Z]{3}[ABCFGHJLPT][A-Z][0-9]{4}[A-Z]$/;
 export function isPan(value: string): boolean {
-  return PAN_RE.test(value.toUpperCase());
+  return PAN_RE.test(value.toUpperCase().replace(/ /g, ""));
 }
 
 const B36 = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ";

@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "indic-pii-guard"
-version = "0.5.0"
+version = "0.6.0"
 description = "Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, names) before prompts reach an LLM, and restore it after."
 readme = "README.md"
 requires-python = ">=3.9"

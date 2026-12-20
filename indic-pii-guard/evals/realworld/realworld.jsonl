@@ -1,0 +1,34 @@
+{"text": "Subject: Refund not received\n\nHi team,\nMy order was paid via UPI (ravi.k21@okhdfcbank) but the refund has not come. Order ID 4823901177. Please call me at +91-98490-12345.\nRegards,\nRavi", "labels": [{"type": "UPI_ID", "start": 66, "end": 85}, {"type": "PHONE", "start": 155, "end": 170}]}
+{"text": "Dear Support, KYC failed again. Aadhaar: 3814 6843 9596, PAN: EQLFR2518F. Kindly update ASAP.", "labels": [{"type": "AADHAAR", "start": 41, "end": 55}, {"type": "PAN", "start": 62, "end": 72}]}
+{"text": "Please update my bank details. Account No. 419393716297413 IFSC KIXJ03FAG5H. Old account to be closed.", "labels": [{"type": "BANK_ACCOUNT", "start": 43, "end": 58}, {"type": "IFSC", "start": 64, "end": 75}]}
+{"text": "Invoice #INV-2026-00812 for GSTIN 02EODTF8414O4ZK shows wrong amount (Rs 98,765.43). Ticket ref 5512983340.", "labels": [{"type": "GSTIN", "start": 34, "end": 49}]}
+{"text": "Hello, I paid twice. Card used: 4645 3760 9605 5444. Txn ids 202612201130 and 202612201131.", "labels": [{"type": "CARD", "start": 32, "end": 51}]}
+{"text": "My son's passport number is F7287725, please add it to the booking for 12/01/2027.", "labels": [{"type": "PASSPORT", "start": 28, "end": 36}]}
+{"text": "Reply to priya.sharma@example.in please, not my old ID <old.priya@example.com>.", "labels": [{"type": "EMAIL", "start": 9, "end": 32}, {"type": "EMAIL", "start": 56, "end": 77}]}
+{"text": "Customer says acc no. 8941 5595 2852 is wrong, please re-verify with branch.", "labels": [{"type": "BANK_ACCOUNT", "start": 22, "end": 36}]}
+{"text": "bhai mera pan eqlfr2518f hai, form me daal do pls", "labels": [{"type": "PAN", "start": 14, "end": 24}]}
+{"text": "Sir payment kar diya SURESH.G@OKICICI pe, screenshot bhej raha hu", "labels": [{"type": "UPI_ID", "start": 21, "end": 37}]}
+{"text": "ok call me on 9876501234 after 7, or whatsapp 91 9988776655", "labels": [{"type": "PHONE", "start": 14, "end": 24}, {"type": "PHONE", "start": 46, "end": 59}]}
+{"text": "Aadhaar no 292804327847 hai, OTP nahi aa raha", "labels": [{"type": "AADHAAR", "start": 11, "end": 23}]}
+{"text": "gaadi no pb29je9699 ka challan check karo", "labels": [{"type": "VEHICLE_REG", "start": 9, "end": 19}]}
+{"text": "Landline pe call karo 040-2345 6789, mobile band hai", "labels": [{"type": "PHONE", "start": 22, "end": 35}]}
+{"text": "Mera number ९८७६५४३२१० hai", "labels": []}
+{"text": "Haan voter id LTE8393884 hai mere paas, address proof ke liye", "labels": [{"type": "VOTER_ID", "start": 14, "end": 24}]}
+{"text": "APPLICATION FORM\nName: R. KUMAR\nAadhaar No: 5527 0887\n3718\nMobile: (+91) 98765 43210", "labels": [{"type": "AADHAAR", "start": 44, "end": 58}, {"type": "PHONE", "start": 67, "end": 84}]}
+{"text": "PERMANENT ACCOUNT NUMBER\nLSEPX 2330 L\nINCOME TAX DEPARTMENT", "labels": [{"type": "PAN", "start": 25, "end": 37}]}
+{"text": "Aadhaar: 2471.3024.0546   DOB: 01/01/1990", "labels": [{"type": "AADHAAR", "start": 9, "end": 23}]}
+{"text": "Address: Flat 302, Madhapur, Hyderabad 500081\nPh: +91 9849012345", "labels": [{"type": "PIN_CODE", "start": 39, "end": 45}, {"type": "PHONE", "start": 50, "end": 64}]}
+{"text": "Pin: 500 072  State: Telangana", "labels": [{"type": "PIN_CODE", "start": 5, "end": 12}]}
+{"text": "Your Aadhaar ends with XXXX XXXX 0366", "labels": []}
+{"text": "Agent: Can I have your registered mobile? Customer: yes it's 98480 22334. Agent: and PAN? Customer: EQLFR2518F.", "labels": [{"type": "PHONE", "start": 61, "end": 72}, {"type": "PAN", "start": 100, "end": 110}]}
+{"text": "Customer: my aadhaar is 5271-3183-3208, Agent: thank you, verifying now.", "labels": [{"type": "AADHAAR", "start": 24, "end": 38}]}
+{"text": "2026-12-20T11:30:02Z INFO payment ok user=anil99@ybl amount=4500 card=5169224898149762", "labels": [{"type": "UPI_ID", "start": 42, "end": 52}, {"type": "CARD", "start": 70, "end": 86}]}
+{"text": "name,phone,pan\nRavi,9876512345,LSEPX2330L", "labels": [{"type": "PHONE", "start": 20, "end": 30}, {"type": "PAN", "start": 31, "end": 41}]}
+{"text": "TEST_USER = {\"aadhaar\": \"292804327847\", \"mobile\": \"+919812345678\"}", "labels": [{"type": "AADHAAR", "start": 25, "end": 37}, {"type": "PHONE", "start": 51, "end": 64}]}
+{"text": "export DB_HOST=10.0.0.12 PORT=5432 RETRIES=3", "labels": []}
+{"text": "Tracking id 763414839607 not updating since 2 days.", "labels": []}
+{"text": "SKU XYZTP4567K is out of stock", "labels": []}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "labels": []}
+{"text": "Order total Rs 1,23,456 paid in 12 EMIs", "labels": []}
+{"text": "Call center hours: 9876 to 1234? No, 9 am to 6 pm.", "labels": []}
+{"text": "Meeting room 5000 72 seats booked", "labels": []}

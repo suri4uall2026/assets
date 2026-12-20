@@ -43,6 +43,7 @@ nav:
       - Proxy server: python/proxy.md
       - LangChain: python/langchain.md
       - LlamaIndex: python/llamaindex.md
+      - Block PII in commits and CI: python/check.md
       - Command line: python/cli.md
   - JavaScript / TypeScript: javascript.md
   - What it detects: detectors.md

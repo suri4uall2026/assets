@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.6.0 (2026-12-20)
+
+- `indic-pii-guard check FILE...`: fail if files contain Indian PII, for
+  pre-commit hooks and CI. Reports type, location and last 4 characters only.
+  `pii-guard: ignore` silences a line.
+- Docker image for the proxy: `ghcr.io/suri4uall2026/indic-pii-guard`.
+- Real-world style benchmark (`evals/realworld/`): 34 hand-written samples.
+- Better detection of messy formats found by the benchmark: Aadhaar with dots or
+  an OCR line break, PAN with OCR spaces, `(+91)` phone numbers, lowercase number
+  plates, space-grouped account numbers, and "acc no." as account context.
+  Real-world recall went from 81% to 94%.
+
 ## 0.5.0 (2026-12-20)
 
 - LlamaIndex integration: `PIIGuardLLM(llm)` masks prompts and chat messages

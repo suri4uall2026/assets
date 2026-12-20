@@ -1,6 +1,6 @@
 {
   "name": "indic-pii-guard",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone) before prompts reach an LLM, and restore it after.",
   "keywords": [
     "pii",

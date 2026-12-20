@@ -1,5 +1,7 @@
 # Evaluation
 
+## Synthetic regression set
+
 The repository includes a synthetic, labelled eval set (English and Hinglish
 templates, with hard negatives such as order and ticket numbers) and a scorer.
 
@@ -17,6 +19,46 @@ On the current set, the rule layer scores 1.000 precision and recall across all
     real bugs (a card number read as Aadhaar, and account numbers that pass
     checksums). Both are fixed and covered by tests.
 
-A benchmark on messy real-world text (support tickets, chats, OCR) is the top item
-on the roadmap. Help is welcome on
+## Real-world style benchmark
+
+`evals/realworld/` holds 34 hand-written samples that look like real support
+tickets, WhatsApp chats, OCR'd forms, call transcripts, logs and config files,
+including formats the rules were not originally designed for. All identifier
+values are still randomly generated.
+
+```bash
+python evals/realworld/build.py && python evals/realworld/score.py --markdown --details
+```
+
+| Entity | Gold | Caught | Missed | Partial leaks | False positives |
+|---|---:|---:|---:|---:|---:|
+| AADHAAR | 6 | 6 | 0 | 0 | 0 |
+| BANK_ACCOUNT | 2 | 2 | 0 | 0 | 0 |
+| CARD | 2 | 2 | 0 | 0 | 0 |
+| EMAIL | 2 | 2 | 0 | 0 | 0 |
+| GSTIN | 1 | 1 | 0 | 0 | 0 |
+| IFSC | 1 | 1 | 0 | 0 | 0 |
+| PAN | 5 | 5 | 0 | 0 | 1 |
+| PASSPORT | 1 | 1 | 0 | 0 | 0 |
+| PHONE | 9 | 8 | 1 | 0 | 0 |
+| PIN_CODE | 2 | 1 | 1 | 0 | 0 |
+| UPI_ID | 3 | 3 | 0 | 0 | 0 |
+| VEHICLE_REG | 1 | 1 | 0 | 0 | 0 |
+| VOTER_ID | 1 | 1 | 0 | 0 | 0 |
+| **Total** | 36 | 34 | 2 | 0 | 1 |
+
+**Recall 94%, precision 97%, no partial leaks.** The first run scored 81% recall
+and led to support for dotted and line-broken Aadhaar numbers (OCR), spaced PAN,
+`(+91)` phone numbers, lowercase number plates and space-grouped account numbers.
+
+Known gaps, kept in the benchmark on purpose:
+
+- **Landline numbers** (`040-2345 6789`) are not detected yet.
+- **PIN codes without a separator** (`Hyderabad 500081`) are not detected, to
+  avoid flagging every 6-digit number.
+- **PAN-shaped product codes** (`XYZTP4567K`) are flagged as PAN. PAN has no checksum.
+- **Devanagari digits** (`९८७६५४३२१०`) are not detected yet.
+
+This set is small and was written by one person, so treat it as an honest
+sanity check, not a definitive accuracy figure. More samples are welcome in
 [issue #6](https://github.com/suri4uall2026/assets/issues/6).

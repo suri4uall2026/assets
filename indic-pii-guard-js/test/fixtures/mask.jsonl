@@ -298,20 +298,62 @@
 {"text": "Passport No: J2181133, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
 {"text": "Passport No: E9949939, expiring next year.", "masked": "Passport No: <PASSPORT_1>, expiring next year."}
 {"text": "PAN CPUPD8714Z, Aadhaar 4786-6385-1330, mobile +91 8537674078, UPI priya.k917@okicici.", "masked": "PAN <PAN_1>, Aadhaar <AADHAAR_1>, mobile <PHONE_1>, UPI <UPI_ID_1>."}
+{"text": "Subject: Refund not received\n\nHi team,\nMy order was paid via UPI (ravi.k21@okhdfcbank) but the refund has not come. Order ID 4823901177. Please call me at +91-98490-12345.\nRegards,\nRavi", "masked": "Subject: Refund not received\n\nHi team,\nMy order was paid via UPI (<UPI_ID_1>) but the refund has not come. Order ID 4823901177. Please call me at <PHONE_1>.\nRegards,\nRavi"}
+{"text": "Dear Support, KYC failed again. Aadhaar: 3814 6843 9596, PAN: EQLFR2518F. Kindly update ASAP.", "masked": "Dear Support, KYC failed again. Aadhaar: <AADHAAR_1>, PAN: <PAN_1>. Kindly update ASAP."}
+{"text": "Please update my bank details. Account No. 419393716297413 IFSC KIXJ03FAG5H. Old account to be closed.", "masked": "Please update my bank details. Account No. <BANK_ACCOUNT_1> IFSC <IFSC_1>. Old account to be closed."}
+{"text": "Invoice #INV-2026-00812 for GSTIN 02EODTF8414O4ZK shows wrong amount (Rs 98,765.43). Ticket ref 5512983340.", "masked": "Invoice #INV-2026-00812 for GSTIN <GSTIN_1> shows wrong amount (Rs 98,765.43). Ticket ref 5512983340."}
+{"text": "Hello, I paid twice. Card used: 4645 3760 9605 5444. Txn ids 202612201130 and 202612201131.", "masked": "Hello, I paid twice. Card used: <CARD_1>. Txn ids 202612201130 and 202612201131."}
+{"text": "My son's passport number is F7287725, please add it to the booking for 12/01/2027.", "masked": "My son's passport number is <PASSPORT_1>, please add it to the booking for 12/01/2027."}
+{"text": "Reply to priya.sharma@example.in please, not my old ID <old.priya@example.com>.", "masked": "Reply to <EMAIL_1> please, not my old ID <<EMAIL_2>>."}
+{"text": "Customer says acc no. 8941 5595 2852 is wrong, please re-verify with branch.", "masked": "Customer says acc no. <BANK_ACCOUNT_1> is wrong, please re-verify with branch."}
+{"text": "bhai mera pan eqlfr2518f hai, form me daal do pls", "masked": "bhai mera pan <PAN_1> hai, form me daal do pls"}
+{"text": "Sir payment kar diya SURESH.G@OKICICI pe, screenshot bhej raha hu", "masked": "Sir payment kar diya <UPI_ID_1> pe, screenshot bhej raha hu"}
+{"text": "ok call me on 9876501234 after 7, or whatsapp 91 9988776655", "masked": "ok call me on <PHONE_1> after 7, or whatsapp <PHONE_2>"}
+{"text": "Aadhaar no 292804327847 hai, OTP nahi aa raha", "masked": "Aadhaar no <AADHAAR_1> hai, OTP nahi aa raha"}
+{"text": "gaadi no pb29je9699 ka challan check karo", "masked": "gaadi no <VEHICLE_REG_1> ka challan check karo"}
+{"text": "Landline pe call karo 040-2345 6789, mobile band hai", "masked": "Landline pe call karo 040-2345 6789, mobile band hai"}
+{"text": "Mera number ९८७६५४३२१० hai", "masked": "Mera number ९८७६५४३२१० hai"}
+{"text": "Haan voter id LTE8393884 hai mere paas, address proof ke liye", "masked": "Haan voter id <VOTER_ID_1> hai mere paas, address proof ke liye"}
+{"text": "APPLICATION FORM\nName: R. KUMAR\nAadhaar No: 5527 0887\n3718\nMobile: (+91) 98765 43210", "masked": "APPLICATION FORM\nName: R. KUMAR\nAadhaar No: <AADHAAR_1>\nMobile: <PHONE_1>"}
+{"text": "PERMANENT ACCOUNT NUMBER\nLSEPX 2330 L\nINCOME TAX DEPARTMENT", "masked": "PERMANENT ACCOUNT NUMBER\n<PAN_1>\nINCOME TAX DEPARTMENT"}
+{"text": "Aadhaar: 2471.3024.0546   DOB: 01/01/1990", "masked": "Aadhaar: <AADHAAR_1>   DOB: 01/01/1990"}
+{"text": "Address: Flat 302, Madhapur, Hyderabad 500081\nPh: +91 9849012345", "masked": "Address: Flat 302, Madhapur, Hyderabad 500081\nPh: <PHONE_1>"}
+{"text": "Pin: 500 072  State: Telangana", "masked": "Pin: <PIN_CODE_1>  State: Telangana"}
+{"text": "Your Aadhaar ends with XXXX XXXX 0366", "masked": "Your Aadhaar ends with XXXX XXXX 0366"}
+{"text": "Agent: Can I have your registered mobile? Customer: yes it's 98480 22334. Agent: and PAN? Customer: EQLFR2518F.", "masked": "Agent: Can I have your registered mobile? Customer: yes it's <PHONE_1>. Agent: and PAN? Customer: <PAN_1>."}
+{"text": "Customer: my aadhaar is 5271-3183-3208, Agent: thank you, verifying now.", "masked": "Customer: my aadhaar is <AADHAAR_1>, Agent: thank you, verifying now."}
+{"text": "2026-12-20T11:30:02Z INFO payment ok user=anil99@ybl amount=4500 card=5169224898149762", "masked": "2026-12-20T11:30:02Z INFO payment ok user=<UPI_ID_1> amount=4500 card=<CARD_1>"}
+{"text": "name,phone,pan\nRavi,9876512345,LSEPX2330L", "masked": "name,phone,pan\nRavi,<PHONE_1>,<PAN_1>"}
+{"text": "TEST_USER = {\"aadhaar\": \"292804327847\", \"mobile\": \"+919812345678\"}", "masked": "TEST_USER = {\"aadhaar\": \"<AADHAAR_1>\", \"mobile\": \"<PHONE_1>\"}"}
+{"text": "export DB_HOST=10.0.0.12 PORT=5432 RETRIES=3", "masked": "export DB_HOST=10.0.0.12 PORT=5432 RETRIES=3"}
+{"text": "Tracking id 763414839607 not updating since 2 days.", "masked": "Tracking id 763414839607 not updating since 2 days."}
+{"text": "SKU XYZTP4567K is out of stock", "masked": "SKU <PAN_1> is out of stock"}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "masked": "Version 2.14.0 released on 12-03-2025 with 300 fixes."}
+{"text": "Order total Rs 1,23,456 paid in 12 EMIs", "masked": "Order total Rs 1,23,456 paid in 12 EMIs"}
+{"text": "Call center hours: 9876 to 1234? No, 9 am to 6 pm.", "masked": "Call center hours: 9876 to 1234? No, 9 am to 6 pm."}
+{"text": "Meeting room 5000 72 seats booked", "masked": "Meeting room 5000 72 seats booked"}
 {"text": "Order 1234 5678 9012 is out for delivery", "masked": "Order 1234 5678 9012 is out for delivery"}
 {"text": "Invoice number 500072 dated today", "masked": "Invoice number 500072 dated today"}
 {"text": "Ticket 5876543210 closed", "masked": "Ticket 5876543210 closed"}
-{"text": "card 5533 3147 8932 8804 block it", "masked": "card <CARD_1> block it"}
-{"text": "A/c no 272386255113, IFSC RYIR04NOMEF", "masked": "A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>"}
-{"text": "Account number: 587981135119", "masked": "Account number: <BANK_ACCOUNT_1>"}
+{"text": "card 5873 3311 3879 8113 block it", "masked": "card <CARD_1> block it"}
+{"text": "A/c no 711971814784, IFSC DLQB0Z7PO4Z", "masked": "A/c no <BANK_ACCOUNT_1>, IFSC <IFSC_1>"}
+{"text": "Account number: 460007056147", "masked": "Account number: <BANK_ACCOUNT_1>"}
 {"text": "write to ravi@example.com.", "masked": "write to <EMAIL_1>."}
 {"text": "send it to ravi@okhdfcbank.", "masked": "send it to <UPI_ID_1>."}
-{"text": "ref 99181478158039", "masked": "ref 99181478158039"}
-{"text": "मेरा आधार 8998 3397 6269 है और फोन 60070 56148", "masked": "मेरा आधार <AADHAAR_1> है और फोन <PHONE_1>"}
+{"text": "ref 99071248107589", "masked": "ref 99071248107589"}
+{"text": "मेरा आधार 8900 7200 3170 है और फोन +91 6671234312", "masked": "मेरा आधार <AADHAAR_1> है और फोन <PHONE_1>"}
 {"text": "PAN: abcpe1234f lowercase", "masked": "PAN: <PAN_1> lowercase"}
 {"text": "22 BH 1234 AA ka challan", "masked": "<VEHICLE_REG_1> ka challan"}
 {"text": "Kukatpally, Hyderabad - 500072", "masked": "Kukatpally, Hyderabad - <PIN_CODE_1>"}
 {"text": "Model XX 09 EA 1234 is not a plate", "masked": "Model XX 09 EA 1234 is not a plate"}
-{"text": "passport no B8124811", "masked": "passport no <PASSPORT_1>"}
+{"text": "passport no E1038697", "masked": "passport no <PASSPORT_1>"}
 {"text": "call +91-98765-43210 or 098765 43210", "masked": "call <PHONE_1> or <PHONE_1>"}
-{"text": "GST 32LYNTA0720W1ZN and PAN HCVFD6712H", "masked": "GST <GSTIN_1> and PAN <PAN_1>"}
+{"text": "GST 32QITPP9648I5ZW and PAN OGATP1002A", "masked": "GST <GSTIN_1> and PAN <PAN_1>"}
+{"text": "6533.3147.8935", "masked": "<AADHAAR_1>"}
+{"text": "Aadhaar No: 6533 3147\n8935", "masked": "Aadhaar No: <AADHAAR_1>"}
+{"text": "PAN ABCPE 1234 F", "masked": "PAN <PAN_1>"}
+{"text": "Mobile: (+91) 98765 43210", "masked": "Mobile: <PHONE_1>"}
+{"text": "gaadi no ts09ea1234 ka challan", "masked": "gaadi no <VEHICLE_REG_1> ka challan"}
+{"text": "upgrade in 12 ab 1234 steps", "masked": "upgrade in 12 ab 1234 steps"}
+{"text": "acc no. 8941 5595 2852 wrong", "masked": "acc no. <BANK_ACCOUNT_1> wrong"}
+{"text": "room 8941 5595 2852 booked", "masked": "room 8941 5595 2852 booked"}

@@ -40,8 +40,8 @@ _NB = r"(?<![\w])"  # no word char before
 _NA = r"(?![\w])"  # no word char after
 # Digit groups: also refuse a neighbouring group, so "4425 0839 5399 9955"
 # is never read as a 12-digit Aadhaar plus a stray "9955".
-_DB = r"(?<![\w+])(?<!\d[ -])"
-_DA = r"(?![\w])(?![ -]\d)"
+_DB = r"(?<![\w+])(?<!\d[ .\-\n])"
+_DA = r"(?![\w])(?![ .\-\n]\d)"
 _STRONG_PRIORITY = 1000
 
 RULES: tuple[Rule, ...] = (
@@ -58,7 +58,7 @@ RULES: tuple[Rule, ...] = (
     ),
     Rule(
         "AADHAAR",
-        re.compile(_DB + r"[2-9]\d{3}[ -]?\d{4}[ -]?\d{4}" + _DA),
+        re.compile(_DB + r"[2-9]\d{3}(?:[ .\-]|\r?\n)?\d{4}(?:[ .\-]|\r?\n)?\d{4}" + _DA),
         90,
         v.is_aadhaar,
     ),
@@ -70,7 +70,7 @@ RULES: tuple[Rule, ...] = (
     ),
     Rule(
         "PAN",
-        re.compile(_NB + r"[A-Z]{3}[ABCFGHJLPT][A-Z]\d{4}[A-Z]" + _NA, re.I),
+        re.compile(_NB + r"[A-Z]{3}[ABCFGHJLPT][A-Z] ?\d{4} ?[A-Z]" + _NA, re.I),
         80,
         v.is_pan,
     ),
@@ -88,14 +88,15 @@ RULES: tuple[Rule, ...] = (
     ),
     Rule(
         "PHONE",
-        re.compile(r"(?<![\w+])(?:\+91[ -]?|91[ -]|0)?[6-9]\d{4}[ -]?\d{5}(?![\w])"),
+        re.compile(r"(?<![\w+(])(?:\(?\+91\)?[ -]?|91[ -]|0)?[6-9]\d{4}[ -]?\d{5}(?![\w])"),
         60,
         v.is_indian_mobile,
     ),
     Rule(
         "VEHICLE_REG",
         re.compile(
-            _NB + r"(?:[A-Z]{2}[ -]?\d{1,2}[ -]?[A-Z]{1,3}[ -]?\d{4}|\d{2}[ -]?BH[ -]?\d{4}[ -]?[A-Z]{1,2})" + _NA
+            _NB + r"(?:[A-Z]{2}[ -]?\d{1,2}[ -]?[A-Z]{1,3}[ -]?\d{4}|\d{2}[ -]?BH[ -]?\d{4}[ -]?[A-Z]{1,2})" + _NA,
+            re.I,
         ),
         50,
         v.is_vehicle_reg,
@@ -113,10 +114,10 @@ RULES: tuple[Rule, ...] = (
     ),
     Rule(
         "BANK_ACCOUNT",
-        re.compile(r"(?<![\w])\d{9,18}(?![\w])"),
+        re.compile(_DB + r"\d(?: ?\d){8,17}" + _DA),
         35,
-        context=re.compile(r"(a/c|acc(?:oun)?t|acct|bank)", re.I),
-        strong_context=re.compile(r"(a/c|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$", re.I),
+        context=re.compile(r"(a/c|\bacc\b|acc(?:oun)?t|acct|bank)", re.I),
+        strong_context=re.compile(r"(a/c|\bacc|acc(?:oun)?t|acct)\.?\s*(no|number|num)?\.?\s*[:#-]?\s*$", re.I),
     ),
     Rule(
         "PIN_CODE",

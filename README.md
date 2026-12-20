@@ -1,5 +1,7 @@
 # assets
 
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/suri4uall2026/assets/badge)](https://scorecard.dev/viewer/?uri=github.com/suri4uall2026/assets) [![CodeQL](https://github.com/suri4uall2026/assets/actions/workflows/codeql.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/codeql.yml)
+
 Public, open-source tools by Suresh Grandhi.
 
 | Project | What it does |

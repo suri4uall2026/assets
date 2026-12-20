@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.2.0 (2026-12-20)
+
+- Same detection improvements as the Python package 0.6.0: Aadhaar with dots or
+  an OCR line break, PAN with OCR spaces, `(+91)` phone numbers, lowercase number
+  plates, space-grouped account numbers. Parity now checked on 1,250+ samples,
+  including the real-world style benchmark.
+
 ## 0.1.1 (2026-12-20)
 
 - README badges. First release published through npm trusted publishing

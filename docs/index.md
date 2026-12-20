@@ -37,6 +37,7 @@ Reply : Done, I noted <PAN_1> ...   ->   Done, I noted ABCPE1234F ...
 | Protect an existing app **without code changes** | [Proxy server](python/proxy.md) |
 | Protect a LangChain or LlamaIndex app | [LangChain](python/langchain.md), [LlamaIndex](python/llamaindex.md) |
 | Also mask names and addresses | [AI layer](python/ai-layer.md) |
+| Stop real IDs being committed to git | [Block PII in commits and CI](python/check.md) |
 
 ## Why checksums matter
 

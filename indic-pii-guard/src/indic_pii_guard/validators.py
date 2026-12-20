@@ -74,7 +74,7 @@ _PAN_RE = re.compile(r"^[A-Z]{3}[ABCFGHJLPT][A-Z][0-9]{4}[A-Z]$")
 
 
 def is_pan(value: str) -> bool:
-    return bool(_PAN_RE.match(value.upper()))
+    return bool(_PAN_RE.match(value.upper().replace(" ", "")))
 
 
 # ---------------------------------------------------------------------------

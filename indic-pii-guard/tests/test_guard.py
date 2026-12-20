@@ -83,6 +83,32 @@ def test_account_context_beats_checksums():
     assert types_in(f"Account number: {a}") == ["BANK_ACCOUNT"]
 
 
+@pytest.mark.parametrize(
+    "fmt,expected",
+    [
+        (lambda a: f"{a[:4]}.{a[4:8]}.{a[8:]}", "AADHAAR"),  # dotted
+        (lambda a: f"Aadhaar No: {a[:4]} {a[4:8]}\n{a[8:]}", "AADHAAR"),  # OCR line break
+    ],
+)
+def test_aadhaar_messy_separators(fmt, expected):
+    a = s.aadhaar(RNG, sep="")
+    assert types_in(fmt(a)) == [expected]
+
+
+def test_ocr_spaced_pan_and_bracketed_phone_and_lowercase_plate():
+    p = s.pan(RNG)
+    assert types_in(f"PAN {p[:5]} {p[5:9]} {p[9]}") == ["PAN"]
+    found = detect("Mobile: (+91) 98765 43210")
+    assert [(e.type, e.text) for e in found] == [("PHONE", "(+91) 98765 43210")]
+    assert types_in("gaadi no ts09ea1234 ka challan") == ["VEHICLE_REG"]
+    assert types_in("upgrade in 12 ab 1234 steps") == []  # 'IN' is not a state code
+
+
+def test_spaced_account_number_needs_context():
+    assert types_in("acc no. 8941 5595 2852 wrong") == ["BANK_ACCOUNT"]
+    assert types_in("room 8941 5595 2852 booked") == []
+
+
 def test_type_filter():
     text = f"PAN {s.pan(RNG)} phone {s.phone(RNG)}"
     assert [e.type for e in PIIGuard(types=["PAN"]).detect(text)] == ["PAN"]
