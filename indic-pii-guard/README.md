@@ -200,8 +200,40 @@ Rule layer on 1200 synthetic samples (exact span and type match):
 this is a regression test, not a real-world accuracy figure. The first run
 scored 0.991 and exposed two real bugs (a card number read as Aadhaar, and
 account numbers that pass checksums); both are fixed and covered by tests.
-A benchmark on messy real-world text (support tickets, chats, OCR) is the
-top item on the roadmap, and contributions are welcome.
+
+### Messy text benchmark (synthetic)
+
+Run the same exact-span scorer separately on support threads, mixed-script
+chats and simulated OCR forms. From `indic-pii-guard/`:
+
+```bash
+out=$(mktemp -d)
+python evals/benchmark.py "$out" --seed 2026 --repeats 20
+for group in tickets chats ocr; do
+  echo "$group"
+  python evals/score.py --data "$out/$group.jsonl" --markdown
+done
+```
+
+Each file has five handwritten templates (one negative-only), repeated with
+fresh synthetic values. The generator writes `text` and `labels` as JSONL;
+`start` is inclusive and `end` exclusive in Python Unicode code points.
+Labels cover the inserted identifiers only, not adjacent script, punctuation,
+order numbers or ticket references. No customer messages or scans are used.
+
+Rule layer with seed 2026 and 20 repeats (100 samples per group):
+
+| Group | Gold spans | Precision | Recall | F1 |
+|---|---:|---:|---:|---:|
+| Tickets | 140 | 1.000 | 1.000 | 1.000 |
+| Chats | 100 | 1.000 | 0.600 | 0.750 |
+| OCR | 140 | 1.000 | 0.714 | 0.833 |
+
+The chat run missed phone numbers touching Telugu text and PIN codes in a
+Tamil exchange. The OCR run missed account and passport numbers with noisy
+field labels. Repeats vary identifiers, not wording. OCR noise affects headings
+and layout, not identifier characters. These are stress tests, not estimates
+of production accuracy. New, independently written contexts are welcome.
 
 ## Privacy and security
 
