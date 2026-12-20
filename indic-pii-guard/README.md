@@ -157,7 +157,7 @@ repos:
         name: Block Indian PII (Aadhaar, PAN, UPI, ...)
         entry: indic-pii-guard check
         language: python
-        additional_dependencies: ["indic-pii-guard==0.6.0"]
+        additional_dependencies: ["indic-pii-guard==0.6.1"]
         types: [text]
 ```
 

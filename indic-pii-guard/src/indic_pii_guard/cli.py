@@ -34,7 +34,7 @@ def main(argv: list[str] | None = None) -> int:
     proxy.add_argument("--host", default="127.0.0.1", help="proxy host (default: 127.0.0.1)")
     proxy.add_argument("--port", type=int, default=8787, help="proxy port (default: 8787)")
     proxy.add_argument("--upstream", help="upstream API base URL (default: OpenAI)")
-    args = parser.parse_args(argv)
+    args = parser.parse_intermixed_args(argv)
 
     types = [t.strip().upper() for t in args.types.split(",")] if args.types else None
 
