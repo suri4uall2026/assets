@@ -2,6 +2,10 @@
 
 **Mask Indian personal data before it reaches an LLM, and restore it after.**
 
+[![PyPI](https://img.shields.io/pypi/v/indic-pii-guard)](https://pypi.org/p/indic-pii-guard) [![CI](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml/badge.svg)](https://github.com/suri4uall2026/assets/actions/workflows/indic-pii-guard.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/LICENSE)
+
+![indic-pii-guard demo](https://raw.githubusercontent.com/suri4uall2026/assets/main/indic-pii-guard/docs/demo.gif)
+
 Global PII tools miss Aadhaar, PAN, GSTIN, UPI IDs and Indian phone formats, and
 they struggle with Hinglish. `indic-pii-guard` catches them with checksum-backed
 rules that run fully offline, then swaps each value for a placeholder like
@@ -22,12 +26,6 @@ Protection (DPDP) Act, 2023.
 ```bash
 pip install indic-pii-guard            # rules only, zero dependencies
 pip install "indic-pii-guard[llm]"     # + optional LLM layer for names/addresses
-```
-
-Until the first PyPI release, install from source:
-
-```bash
-pip install "git+https://github.com/suri4uall2026/assets#subdirectory=indic-pii-guard"
 ```
 
 ## Quick start
@@ -59,6 +57,21 @@ reply, vault, raw = guarded_chat(
 )
 # reply: PII restored for your user. raw: still placeholders, safe to log.
 ```
+
+### Streaming replies
+
+A streamed reply can split a placeholder across chunks (`<PA` + `N_1>`).
+`guarded_chat_stream` buffers just enough to restore it, and never shows
+half a placeholder to your user:
+
+```python
+from indic_pii_guard import guarded_chat_stream
+
+for text in guarded_chat_stream(OpenAI(), PIIGuard(), messages, model="<your model>"):
+    print(text, end="", flush=True)
+```
+
+For other streaming APIs, use `StreamUnmasker(vault).feed(chunk)` directly.
 
 Reuse one `Vault` across a conversation so the same person or number always
 maps to the same placeholder, even when it is written differently
@@ -183,7 +196,7 @@ See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-gu
 - [ ] LLM-layer evals in Hindi, Telugu, Tamil scripts
 - [ ] PHP / Laravel package with the same API
 - [ ] More IDs: ABHA, UAN, driving licence, ration card
-- [ ] Streaming unmask for token-by-token responses
+- [x] Streaming unmask for token-by-token responses (0.2.0)
 - [ ] FastAPI proxy that guards any OpenAI-compatible endpoint
 
 ## Contributing

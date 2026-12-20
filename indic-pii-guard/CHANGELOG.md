@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 (2026-12-20)
+
+- Streaming support: `StreamUnmasker` and `guarded_chat_stream()` restore
+  placeholders that arrive split across chunks, and never emit half a placeholder.
+- README demo GIF and badges.
+
 ## 0.1.0 (2026-12-20)
 
 - Rule layer for 13 entity types: Aadhaar (Verhoeff), PAN, GSTIN (checksum),
