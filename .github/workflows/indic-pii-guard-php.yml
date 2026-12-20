@@ -1,0 +1,38 @@
+name: indic-pii-guard-php
+
+on:
+  push:
+    branches: [main]
+    paths: ["indic-pii-guard-php/**", "indic-pii-guard-js/test/fixtures/**", ".github/workflows/indic-pii-guard-php.yml"]
+  pull_request:
+    paths: ["indic-pii-guard-php/**", "indic-pii-guard-js/test/fixtures/**", ".github/workflows/indic-pii-guard-php.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+defaults:
+  run:
+    working-directory: indic-pii-guard-php
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php-version: ["8.1", "8.2", "8.3", "8.4"]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php-version }}
+          extensions: mbstring
+          coverage: none
+      - name: Fixtures match the JS port (both generated from Python)
+        run: |
+          cmp tests/fixtures/parity.jsonl ../indic-pii-guard-js/test/fixtures/parity.jsonl
+          cmp tests/fixtures/mask.jsonl ../indic-pii-guard-js/test/fixtures/mask.jsonl
+      - run: composer validate --strict
+      - run: composer install --no-interaction --no-progress
+      - run: vendor/bin/phpunit

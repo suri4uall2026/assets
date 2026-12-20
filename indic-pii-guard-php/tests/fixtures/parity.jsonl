@@ -1,0 +1,1417 @@
+{"text": "Our GST no. is 21QQUPH9986Z9ZF.", "entities": [["GSTIN", 15, 30]]}
+{"text": "मेरा मोबाइल नंबर 93091 14170 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Invoice INV37554 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Mera ABHA 91-4556-8151-8844 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Driving licence DN83 20090415057 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "PAN LONPM9871N, Aadhaar 9684-6978-8096, mobile +91 7208196727, UPI ravi642@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 78]]}
+{"text": "Driving licence RJ92 20244211190 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Mera ABHA 91-4887-6634-4002 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "UPI kumar2024984@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "UPI sita.r369@okicici पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 21]]}
+{"text": "Pincode 878768 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "ఆర్డర్ 245717847260 ఇంకా రాలేదు.", "entities": []}
+{"text": "Send the refund to lakshmi273@paytm please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "PAN DGXFE7010O, Aadhaar 3933-1908-4523, mobile +91 6599728379, UPI kumar2024898@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 83]]}
+{"text": "पैन कार्ड JCNCE9486M और पिन कोड 383601 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "ABHA number: 91-1055-0087-5475, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Our GST no. is 32OSTCE9836T6ZV.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Driving licence JH-8719949183076 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Call me on +91 7208073702 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "UPI priya.k165@axl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Vehicle MZ 35 NR 6785 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "UPI sita.r313@okicici pe paise bhej do.", "entities": [["UPI_ID", 4, 21]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Vehicle KA 60 PY 6812 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Order 925877188417 is delayed, ticket 2017568205.", "entities": []}
+{"text": "Account number 698319489394948 hai aur IFSC code EDZI0G1KGDW.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "Vehicle CH 65 KI 9636 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Send the refund to anil_99955@ybl please.", "entities": [["UPI_ID", 19, 33]]}
+{"text": "Account number 5106460013041 hai aur IFSC code DVRS0WU3CZU.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "నా ఫోన్ నంబర్ +91-79761-58464, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Bhai mera number 9045414659 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "मेरा खाता नंबर 680129110285 है, IFSC TUUJ0B1IW0Y।", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 37, 48]]}
+{"text": "ABHA number: 91-3632-2808-8642, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Passport No: A1487646, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Card ending issue: full number 4280 8458 5003 7038, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Bank details: A/c no 7538453557787943, IFSC FUNE05AW70C.", "entities": [["BANK_ACCOUNT", 21, 37], ["IFSC", 44, 55]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 34584210839, IFSC JSBM0Y87K6G.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "UPI priya.k751@paytm pe paise bhej do.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Reference 5440932448 raised by support.", "entities": []}
+{"text": "Order 726309765821 is delayed, ticket 1258220180.", "entities": []}
+{"text": "PAN CLJCR2993E, Aadhaar 7711 6494 1577, mobile 9188357951, UPI ravi828@paytm.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 76]]}
+{"text": "Tracking id 632568855768 not updating since 2 days.", "entities": []}
+{"text": "Vehicle HP 60 HW 5711 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "UAN 109632792645 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Our GST no. is 21IOICR4352R2ZX.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Email a.sharma74@mail.example.in or ring +91 9608565178.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 55]]}
+{"text": "PF UAN number 105506204842 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Reference 5967750031 raised by support.", "entities": []}
+{"text": "ఆర్డర్ 650378495187 ఇంకా రాలేదు.", "entities": []}
+{"text": "मेरा खाता नंबर 12537392419 है, IFSC NWQV09IGBR0।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "Call me on 78837 55559 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "Pincode 854072 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Mera aadhaar 747354864394 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Bhai mera number +91-91884-79188 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "मेरा मोबाइल नंबर 85521 82488 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 230733688283472, IFSC RVKL0Z88MJ9.", "entities": [["BANK_ACCOUNT", 22, 37], ["IFSC", 44, 55]]}
+{"text": "Bank details: A/c no 390044224852, IFSC OFFW0DLJ058.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "Mera aadhaar 585817625280 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Call me on +91 9001594502 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "UPI sita.r680@paytm pe paise bhej do.", "entities": [["UPI_ID", 4, 19]]}
+{"text": "Gaadi number GA 31 HV 8103 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Voter ID LFR6675347 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "आभा नंबर 91-9713-3115-9212 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Voter ID UNG6082445 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Mera ABHA 91-0787-4572-1283 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Driving licence MZ-7819939398493 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Pincode 277588 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "UPI ravi834@ybl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 15]]}
+{"text": "Order 219018791690 is delayed, ticket 5780252016.", "entities": []}
+{"text": "UPI priya.k548@ybl pe paise bhej do.", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Mera aadhaar 3981 5247 3577 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 738560.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "मेरा मोबाइल नंबर 79273 19796 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "UPI ravi511@okicici पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 19]]}
+{"text": "ABHA number: 91-0872-4385-4690, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "నా ఫోన్ నంబర్ 78195 39182, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 25]]}
+{"text": "Mera ABHA 91-1166-0330-4284 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "PAN CIFPG8178V, Aadhaar 7780 3704 1218, mobile +91 8304907418, UPI kumar2024651@oksbi.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 85]]}
+{"text": "నా ఆధార్ నంబర్ 5708-5386-7138.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Call me on +91 6668179223 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "आभा नंबर 91-3856-4271-0512 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "ऑर्डर 572527812069 अभी तक नहीं आया।", "entities": []}
+{"text": "मेरा मोबाइल नंबर 9958519043 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "ABHA number: 91-3499-9248-0052, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Driving licence WB1320057909836 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "నా ఫోన్ నంబర్ +91-91120-98426, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Mera aadhaar 626079113576 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Send the refund to sita.r977@ybl please.", "entities": [["UPI_ID", 19, 32]]}
+{"text": "DL no PB-9420094209642 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "పాన్ NPJHF1980G, పిన్ కోడ్ 446352.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Invoice for GSTIN 15METHU8639R5Z2, contact venkat9989@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 69]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "DL no JK2320225067133 expired last month.", "entities": [["DRIVING_LICENCE", 6, 21]]}
+{"text": "పాన్ GJFFV9276U, పిన్ కోడ్ 809409.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "पैन कार्ड KRJFH8849Q और पिन कोड 656830 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "UAN 108669538965 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Mera aadhaar 5327 9672 6838 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "PAN ARCPD3617T, Aadhaar 363540115277, mobile 9113875921, UPI anil_99243@okicici.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 55], ["UPI_ID", 61, 79]]}
+{"text": "DL no PY1320172196828 expired last month.", "entities": [["DRIVING_LICENCE", 6, 21]]}
+{"text": "Mera aadhaar 9617-7077-5106 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "UAN 102614883615 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Account number 199446135161 hai aur IFSC code SYTI0U1TO7L.", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 46, 57]]}
+{"text": "UPI sita.r260@okhdfcbank पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 24]]}
+{"text": "आभा नंबर 91-9487-4643-9725 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "UPI anil_99976@ybl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Tracking id 393039955158 not updating since 2 days.", "entities": []}
+{"text": "UPI sita.r627@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 19]]}
+{"text": "నా ఫోన్ నంబర్ 9156795965, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "ABHA number: 91-5470-5670-9048, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "मेरा खाता नंबर 15646440330 है, IFSC CHFB0X83G87।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 1216311119602, IFSC ORXA0S0X92M.", "entities": [["BANK_ACCOUNT", 22, 35], ["IFSC", 42, 53]]}
+{"text": "Bhai mera number 94248 29601 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "ऑर्डर 877204126343 अभी तक नहीं आया।", "entities": []}
+{"text": "UPI kumar2024155@okicici पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 24]]}
+{"text": "Invoice INV30870 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Order 213761561059 is delayed, ticket 3833541488.", "entities": []}
+{"text": "Our GST no. is 35CWHFR5222G9ZU.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Pincode 264975 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Gaadi number HP 98 FL 7762 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Send the refund to lakshmi610@okicici please.", "entities": [["UPI_ID", 19, 37]]}
+{"text": "పాన్ JZZTB8534P, పిన్ కోడ్ 142476.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Invoice for GSTIN 14JDIFC7544E1Z7, contact ravi.kumar38@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 71]]}
+{"text": "UPI priya.k670@okicici pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "मेरा खाता नंबर 15305147865 है, IFSC RXTH0CW551D।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 6384885681067, IFSC VBUT0C4J4ZH.", "entities": [["BANK_ACCOUNT", 22, 35], ["IFSC", 42, 53]]}
+{"text": "UPI anil_99981@okhdfcbank కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 25]]}
+{"text": "Pincode 236334 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Voter ID OVA1087526 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "UPI priya.k835@okicici కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "నా ఫోన్ నంబర్ 8246466863, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Mera ABHA 91-6539-8997-4535 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "आभा नंबर 91-1342-1723-3496 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Driving licence PY06 20074868260 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "UPI lakshmi48@ybl pe paise bhej do.", "entities": [["UPI_ID", 4, 17]]}
+{"text": "Driving licence ML90 19946502624 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "पैन कार्ड NXKFC1410Q और पिन कोड 335953 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Pincode 504294 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "मेरा आधार नंबर 981824460265 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "UPI kumar2024380@paytm pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "आभा नंबर 91-0801-0005-2007 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Bhai mera number +91 6917039273 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "Call me on 8703048877 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "UAN 106114635110 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Vehicle AP 32 QH 0638 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Bhai mera number 8030042637 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "PF UAN number 107155293012 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "UAN 107081297705 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "मेरा मोबाइल नंबर 79923 98133 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Bhai mera number 7718615812 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "Order 906755485067 is delayed, ticket 2516768259.", "entities": []}
+{"text": "Driving licence HP-3319952317529 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Our GST no. is 30VVWCM4366Z3ZB.", "entities": [["GSTIN", 15, 30]]}
+{"text": "UPI priya.k587@okhdfcbank पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 25]]}
+{"text": "ఆర్డర్ 408242204263 ఇంకా రాలేదు.", "entities": []}
+{"text": "UPI priya.k968@paytm पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Mera aadhaar 7060-1889-8702 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "Tracking id 351780133252 not updating since 2 days.", "entities": []}
+{"text": "ABHA number: 91-9563-7827-6082, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Invoice for GSTIN 26UDFPG8560O1ZI, contact ravi.kumar22@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 67]]}
+{"text": "Voter ID RMY9695343 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Card ending issue: full number 5801 5431 6103 0225, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "My Aadhaar number is 3520 5114 8294 and PAN is UIDTG4190Q.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "Card ending issue: full number 5695 3971 1009 8976, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "ఆర్డర్ 202822070160 ఇంకా రాలేదు.", "entities": []}
+{"text": "పాన్ QIJCP8206X, పిన్ కోడ్ 344317.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "DL no KL5520144553295 expired last month.", "entities": [["DRIVING_LICENCE", 6, 21]]}
+{"text": "Account number 46777921415 hai aur IFSC code GYJJ02Z2IWL.", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 45, 56]]}
+{"text": "Send the refund to kumar2024943@oksbi please.", "entities": [["UPI_ID", 19, 37]]}
+{"text": "ऑर्डर 233212668693 अभी तक नहीं आया।", "entities": []}
+{"text": "Account number 83831294715 hai aur IFSC code VAVE0XJLD5S.", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 45, 56]]}
+{"text": "Account number 65798371763452 hai aur IFSC code NZBW01QUAEE.", "entities": [["BANK_ACCOUNT", 15, 29], ["IFSC", 48, 59]]}
+{"text": "Order 794609658453 is delayed, ticket 1748514810.", "entities": []}
+{"text": "Our GST no. is 14ZHCHN0408W4ZP.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Driving licence TN94 19945563621 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "పాన్ NCAPB1954I, పిన్ కోడ్ 561515.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "मेरा मोबाइल नंबर 8392102549 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 3188904995314237, IFSC UHGU0Y2UG07.", "entities": [["BANK_ACCOUNT", 22, 38], ["IFSC", 45, 56]]}
+{"text": "Invoice INV47818 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Bank details: A/c no 54480594980655, IFSC QLNX0IUL8RU.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "PF UAN number 101863405613 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "PAN PZLPN9426U, Aadhaar 343317914306, mobile 9477763886, UPI kumar202412@ybl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 55], ["UPI_ID", 61, 76]]}
+{"text": "Email ravi.kumar67@mail.example.in or ring +91-63406-95631.", "entities": [["EMAIL", 6, 34], ["PHONE", 43, 58]]}
+{"text": "Gaadi number WB 88 LI 6606 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Our GST no. is 33BXOHM7817E5ZM.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ABHA number: 91-6412-2028-4852, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "ఆర్డర్ 780257978173 ఇంకా రాలేదు.", "entities": []}
+{"text": "UPI kumar2024506@oksbi पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Pincode 717978 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "UPI anil_99325@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Reference 4605548367 raised by support.", "entities": []}
+{"text": "Bhai mera number 98531 62448 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "Send the refund to sita.r464@ybl please.", "entities": [["UPI_ID", 19, 32]]}
+{"text": "UPI priya.k417@axl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Email ravi.kumar26@example.com or ring +91-61917-22903.", "entities": [["EMAIL", 6, 30], ["PHONE", 39, 54]]}
+{"text": "Driving licence ML0520108909017 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "मेरा आधार नंबर 985457910161 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "నా ఆధార్ నంబర్ 4938-3271-7450.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Our GST no. is 18GKDPK9378O4ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Mera ABHA 91-6747-1473-2312 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Email a.sharma18@test.org or ring +91 9713274404.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 48]]}
+{"text": "Call me on +91 9428243143 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Reference 5183814957 raised by support.", "entities": []}
+{"text": "Order 615866271256 is delayed, ticket 1426511626.", "entities": []}
+{"text": "పాన్ KRHHX9027Z, పిన్ కోడ్ 205286.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "నా ఆధార్ నంబర్ 805518300076.", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Send the refund to anil_99844@paytm please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "Invoice INV57820 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Reference 4223488830 raised by support.", "entities": []}
+{"text": "Account number 35490898233843 hai aur IFSC code AZKZ0A1HIJ2.", "entities": [["BANK_ACCOUNT", 15, 29], ["IFSC", 48, 59]]}
+{"text": "PAN KHKHR3447I, Aadhaar 719955939291, mobile 6703613873, UPI lakshmi253@paytm.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 55], ["UPI_ID", 61, 77]]}
+{"text": "PAN ENQPK7860K, Aadhaar 3837-6125-3988, mobile 7575370730, UPI kumar202450@oksbi.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 80]]}
+{"text": "ABHA number: 91-2773-2644-5274, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Passport No: P9043105, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Invoice for GSTIN 32FMCHV2251K3ZC, contact ravi.kumar51@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 64]]}
+{"text": "Reference 4675260581 raised by support.", "entities": []}
+{"text": "UPI kumar2024759@ybl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "मेरा खाता नंबर 432990770913175 है, IFSC PAMB0HZY4YT।", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 40, 51]]}
+{"text": "Email venkat9977@mail.example.in or ring +91 7768917760.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 55]]}
+{"text": "Order 436596602686 is delayed, ticket 4547415477.", "entities": []}
+{"text": "ఆర్డర్ 533743663045 ఇంకా రాలేదు.", "entities": []}
+{"text": "Mera ABHA 91-1811-8331-7820 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Invoice INV50718 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "My Aadhaar number is 6915-3216-8705 and PAN is OQWHI3173N.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "मेरा आधार नंबर 327255565174 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Tracking id 926001202666 not updating since 2 days.", "entities": []}
+{"text": "DL no PY27 20167495008 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "PF UAN number 106697169731 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "PF UAN number 104891984099 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Voter ID ZXY7974962 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Card ending issue: full number 4434 3817 2168 3995, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "ABHA number: 91-8162-1048-1035, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Vehicle LA 62 QO 6002 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Gaadi number AR 05 LB 2986 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "పాన్ PUXFL7488P, పిన్ కోడ్ 201081.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Call me on 73209 30654 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "मेरा मोबाइल नंबर +91-62376-28720 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 416188.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Invoice for GSTIN 17YYJCG7600C3ZT, contact ravi.kumar24@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 64]]}
+{"text": "Bhai mera number +91 9661205593 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "आभा नंबर 91-2507-0146-5761 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Card ending issue: full number 4955 2111 1687 2854, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Call me on 6567216112 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "Our GST no. is 26RIJHL8419K8ZL.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Bhai mera number +91-74098-39439 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "పాన్ CUDTA7014P, పిన్ కోడ్ 599204.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Mera aadhaar 380535019195 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "ABHA number: 91-5200-3468-4203, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Tracking id 276415249773 not updating since 2 days.", "entities": []}
+{"text": "Reference 2365620011 raised by support.", "entities": []}
+{"text": "Mera aadhaar 9530-7001-5378 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "నా ఫోన్ నంబర్ +91-60172-71722, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Invoice INV86309 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "ऑर्डर 690452931319 अभी तक नहीं आया।", "entities": []}
+{"text": "ऑर्डर 202644081861 अभी तक नहीं आया।", "entities": []}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 40661324965679, IFSC SLUD03R1SPI.", "entities": [["BANK_ACCOUNT", 22, 36], ["IFSC", 43, 54]]}
+{"text": "Our GST no. is 03POEHP5509B1ZH.", "entities": [["GSTIN", 15, 30]]}
+{"text": "आभा नंबर 91-3034-5493-5297 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Reference 1777394405 raised by support.", "entities": []}
+{"text": "Our GST no. is 20XGQPK9641B4ZU.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Email ravi.kumar61@mail.example.in or ring +91 6228085690.", "entities": [["EMAIL", 6, 34], ["PHONE", 43, 57]]}
+{"text": "ABHA number: 91-3454-6268-5721, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Voter ID BLD6167650 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Reference 2651703369 raised by support.", "entities": []}
+{"text": "ఆర్డర్ 853864823763 ఇంకా రాలేదు.", "entities": []}
+{"text": "Reference 5342755603 raised by support.", "entities": []}
+{"text": "Pincode 702372 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "నా ఫోన్ నంబర్ +91-91317-85710, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Account number 518847855228539 hai aur IFSC code KSQT0MLIYNG.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "Bhai mera number +91 8117902775 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "UPI sita.r166@okhdfcbank pe paise bhej do.", "entities": [["UPI_ID", 4, 24]]}
+{"text": "Email a.sharma93@mail.example.in or ring 63439 99959.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 52]]}
+{"text": "Reference 3620554895 raised by support.", "entities": []}
+{"text": "पैन कार्ड NIUCE3861N और पिन कोड 358966 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Tracking id 707135349365 not updating since 2 days.", "entities": []}
+{"text": "Mera ABHA 91-3678-0064-1735 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "ऑर्डर 848526818812 अभी तक नहीं आया।", "entities": []}
+{"text": "Mera aadhaar 619711005243 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "ऑर्डर 207514293094 अभी तक नहीं आया।", "entities": []}
+{"text": "Order 308040574446 is delayed, ticket 4071964678.", "entities": []}
+{"text": "Passport No: D9453146, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Passport No: A3544122, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Invoice for GSTIN 31UYJPL5458S3Z2, contact ravi.kumar37@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 67]]}
+{"text": "Call me on 8687901125 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "Reference 4897948640 raised by support.", "entities": []}
+{"text": "Vehicle NL 61 DR 6818 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "आभा नंबर 91-4168-5969-0307 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Email ravi.kumar77@mail.example.in or ring 81005 46598.", "entities": [["EMAIL", 6, 34], ["PHONE", 43, 54]]}
+{"text": "Reference 5461957348 raised by support.", "entities": []}
+{"text": "Invoice for GSTIN 13EOQHG8129M4ZS, contact a.sharma59@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 69]]}
+{"text": "UPI kumar2024551@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Mera aadhaar 214861241571 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Email priya67@test.org or ring 6327069834.", "entities": [["EMAIL", 6, 22], ["PHONE", 31, 41]]}
+{"text": "పాన్ BHXCP1927F, పిన్ కోడ్ 532989.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Mera ABHA 91-8670-3642-7057 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Invoice INV52507 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Email ravi.kumar69@example.com or ring 8073929239.", "entities": [["EMAIL", 6, 30], ["PHONE", 39, 49]]}
+{"text": "Our GST no. is 14CPBTB5747D7ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ఆర్డర్ 883149850930 ఇంకా రాలేదు.", "entities": []}
+{"text": "Vehicle HR 04 JA 5283 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Tracking id 387359284632 not updating since 2 days.", "entities": []}
+{"text": "Account number 277926270117 hai aur IFSC code PWVY0RQ1XGK.", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 46, 57]]}
+{"text": "Vehicle GA 48 XP 0956 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "UPI ravi474@okicici पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 19]]}
+{"text": "ABHA number: 91-2184-1554-8608, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Mera aadhaar 4223-2456-5050 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "Pincode 444253 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Invoice for GSTIN 12ADWHU1294G3ZJ, contact ravi.kumar99@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 71]]}
+{"text": "Email a.sharma51@mail.example.in or ring +91-73823-28377.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 56]]}
+{"text": "पैन कार्ड LBCCF8222Q और पिन कोड 598073 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Mera aadhaar 852390359085 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Reference 3479084543 raised by support.", "entities": []}
+{"text": "Voter ID RUH9908416 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Tracking id 613207653642 not updating since 2 days.", "entities": []}
+{"text": "Bhai mera number +91-88896-17840 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "UPI kumar2024291@paytm pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Bhai mera number +91 9542681735 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "Invoice for GSTIN 25YDYFK9115B7Z6, contact ravi.kumar22@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 67]]}
+{"text": "Passport No: G2114545, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Invoice INV85636 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "నా ఫోన్ నంబర్ 91816 47330, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 25]]}
+{"text": "పాన్ IGFTW8444M, పిన్ కోడ్ 637050.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "My Aadhaar number is 401391412324 and PAN is ULBPX7832M.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "UPI lakshmi256@okicici కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Mera ABHA 91-8764-8076-1342 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Mera aadhaar 994165572853 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Email venkat9951@test.org or ring 9776344881.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 44]]}
+{"text": "Account number 435186354464433 hai aur IFSC code FSJX0OBPDQT.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "Our GST no. is 32HLPCA7101U4ZA.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ABHA number: 91-2703-0461-8669, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Tracking id 355363549261 not updating since 2 days.", "entities": []}
+{"text": "Call me on +91-92154-77127 after 6pm.", "entities": [["PHONE", 11, 26]]}
+{"text": "Mera ABHA 91-2210-2298-5888 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "ऑर्डर 710882832599 अभी तक नहीं आया।", "entities": []}
+{"text": "मेरा खाता नंबर 4549146525832436 है, IFSC HCRW0T4Y8QK।", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 41, 52]]}
+{"text": "Email ravi.kumar43@test.org or ring 6819063771.", "entities": [["EMAIL", 6, 27], ["PHONE", 36, 46]]}
+{"text": "Driving licence DL-8020092436192 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "ABHA number: 91-4933-5455-6207, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Voter ID GOI5926029 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Passport No: F6838516, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Voter ID IRU2864642 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "आभा नंबर 91-9429-8733-8366 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Account number 129200299781 hai aur IFSC code KJPQ0XDSKFA.", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 46, 57]]}
+{"text": "Gaadi number PY 60 QL 9610 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "मेरा आधार नंबर 4710 0171 5841 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "UAN 108350406187 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Bank details: A/c no 640686303748, IFSC IKGR0FAX6FM.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "Order 370313624939 is delayed, ticket 4960308576.", "entities": []}
+{"text": "Passport No: G8557898, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "My Aadhaar number is 7241 3248 3405 and PAN is UOQCJ2415Y.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "Email venkat9966@example.com or ring +91 9825540537.", "entities": [["EMAIL", 6, 28], ["PHONE", 37, 51]]}
+{"text": "मेरा आधार नंबर 202409440740 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Invoice for GSTIN 06GSPHC5050D8Z7, contact ravi.kumar40@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 67]]}
+{"text": "Driving licence OD-4319921556836 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Pincode 525526 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "పాన్ ZIDFR3708H, పిన్ కోడ్ 748828.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Invoice INV92649 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "DL no GJ-8120128901290 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "मेरा मोबाइल नंबर +91-62654-32451 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "PAN PMBHX9642Y, Aadhaar 9751-5197-4729, mobile +91-97859-32269, UPI ravi679@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 62], ["UPI_ID", 68, 79]]}
+{"text": "मेरा खाता नंबर 4084723873355 है, IFSC HJGD0IWVCLI।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Card ending issue: full number 5397 6998 1191 1279, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "నా ఆధార్ నంబర్ 3531 1305 7176.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "मेरा खाता नंबर 7610066233455 है, IFSC CFVO0KCMBIP।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Card ending issue: full number 4764 1157 7631 1551, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Bank details: A/c no 794653387952, IFSC ESAP0244I96.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "Pincode 306205 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 554711.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Our GST no. is 05FLXFH6073Z6ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Tracking id 412080833323 not updating since 2 days.", "entities": []}
+{"text": "Send the refund to kumar2024787@paytm please.", "entities": [["UPI_ID", 19, 37]]}
+{"text": "मेरा आधार नंबर 9440 1878 5973 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Mera aadhaar 6009 4923 8997 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "पैन कार्ड XOYFO6340N और पिन कोड 116487 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "ఆర్డర్ 487900592568 ఇంకా రాలేదు.", "entities": []}
+{"text": "DL no AP65 20132614209 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Reference 3153741837 raised by support.", "entities": []}
+{"text": "UPI ravi186@okicici pe paise bhej do.", "entities": [["UPI_ID", 4, 19]]}
+{"text": "పాన్ HFAFD1664U, పిన్ కోడ్ 572660.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Gaadi number LA 95 AM 0271 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "मेरा खाता नंबर 1193258275814 है, IFSC PXQH0SJWY32।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "ABHA number: 91-9593-5035-1610, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 958781158560522, IFSC LEOU0CQCJ0Q.", "entities": [["BANK_ACCOUNT", 22, 37], ["IFSC", 44, 55]]}
+{"text": "Pincode 641495 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "My Aadhaar number is 693033032836 and PAN is FNXFW9757T.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "मेरा मोबाइल नंबर 77911 23521 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Call me on 95644 94915 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "నా ఫోన్ నంబర్ +91 6589375678, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Card ending issue: full number 5042 3616 4471 5323, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "UPI priya.k478@oksbi కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Order 944578609465 is delayed, ticket 5721843861.", "entities": []}
+{"text": "PAN BYQFD7214U, Aadhaar 8540-7921-1257, mobile +91 6389001258, UPI anil_99564@oksbi.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 83]]}
+{"text": "Invoice INV18556 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "ఆర్డర్ 285629957026 ఇంకా రాలేదు.", "entities": []}
+{"text": "Send the refund to kumar2024509@axl please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "UPI lakshmi279@oksbi కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "PF UAN number 103555658464 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "UPI ravi189@ybl కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 15]]}
+{"text": "Invoice INV46525 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "पैन कार्ड NSEHE4573F और पिन कोड 247553 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Invoice for GSTIN 15BRSTS8612C2Z9, contact priya81@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 59]]}
+{"text": "Our GST no. is 28DLSFU9981G9Z6.", "entities": [["GSTIN", 15, 30]]}
+{"text": "UAN 109413401640 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "PAN BCCFU5983K, Aadhaar 295025925654, mobile +91-80554-76335, UPI kumar2024565@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 60], ["UPI_ID", 66, 82]]}
+{"text": "Voter ID KDU0555742 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Passport No: G3567105, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Bank details: A/c no 205271743848714, IFSC LPPM0C4OCIH.", "entities": [["BANK_ACCOUNT", 21, 36], ["IFSC", 43, 54]]}
+{"text": "PF UAN number 105268605280 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Bhai mera number +91-74371-44134 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "Email ravi.kumar60@test.org or ring 83293 48992.", "entities": [["EMAIL", 6, 27], ["PHONE", 36, 47]]}
+{"text": "मेरा खाता नंबर 62221049799 है, IFSC XQAL02PYW2B।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "My Aadhaar number is 6710 7250 1118 and PAN is UAXFH1973F.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "Invoice for GSTIN 14YSJHF3754A7ZV, contact ravi.kumar62@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 67]]}
+{"text": "आभा नंबर 91-6170-0497-4595 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Bhai mera number +91 9108181872 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "Bank details: A/c no 7434139365569, IFSC YJGM0X8HQOS.", "entities": [["BANK_ACCOUNT", 21, 34], ["IFSC", 41, 52]]}
+{"text": "ABHA number: 91-1309-6362-7700, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "ऑर्डर 372961781750 अभी तक नहीं आया।", "entities": []}
+{"text": "UPI sita.r55@paytm पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 18]]}
+{"text": "My Aadhaar number is 681499808358 and PAN is FEYHF6536T.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Pincode 117109 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Account number 614251059798043 hai aur IFSC code GTOO0QPL68P.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "Tracking id 922036274079 not updating since 2 days.", "entities": []}
+{"text": "पैन कार्ड WNVFH4624A और पिन कोड 288671 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "ऑर्डर 201672185222 अभी तक नहीं आया।", "entities": []}
+{"text": "Passport No: N8651186, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "पैन कार्ड BYRHI0485A और पिन कोड 244448 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Mera aadhaar 2086 2023 4244 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "Bank details: A/c no 730102575988528, IFSC PPCP02IFEAW.", "entities": [["BANK_ACCOUNT", 21, 36], ["IFSC", 43, 54]]}
+{"text": "Voter ID SAT3019304 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Mera aadhaar 536013925397 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "PAN TZPFG3866D, Aadhaar 967504865217, mobile +91 7650062854, UPI sita.r358@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 59], ["UPI_ID", 65, 85]]}
+{"text": "Email a.sharma98@test.org or ring +91-71296-92863.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 49]]}
+{"text": "Send the refund to kumar2024618@axl please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "Mera ABHA 91-0239-3322-5032 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "मेरा मोबाइल नंबर 6873613592 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "DL no HR-3320172672377 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Vehicle AR 81 UB 3416 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "मेरा आधार नंबर 3490 3108 3244 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "నా ఫోన్ నంబర్ +91-87556-65987, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "My Aadhaar number is 804008793364 and PAN is OHDPX6487I.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "Bhai mera number 7084385225 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "పాన్ GXQCN1034P, పిన్ కోడ్ 222807.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "ఆర్డర్ 274620968384 ఇంకా రాలేదు.", "entities": []}
+{"text": "Email ravi.kumar34@mail.example.in or ring 7536021673.", "entities": [["EMAIL", 6, 34], ["PHONE", 43, 53]]}
+{"text": "నా ఆధార్ నంబర్ 775749068175.", "entities": [["AADHAAR", 15, 27]]}
+{"text": "నా ఫోన్ నంబర్ 8532053911, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Email a.sharma58@mail.example.in or ring 8607954182.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 51]]}
+{"text": "Send the refund to priya.k454@ybl please.", "entities": [["UPI_ID", 19, 33]]}
+{"text": "Passport No: M5416639, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Mera aadhaar 3251-1723-5162 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "मेरा आधार नंबर 893365061321 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Bhai mera number +91-96417-38315 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "UAN 102374676519 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Tracking id 437305882960 not updating since 2 days.", "entities": []}
+{"text": "UAN 106364690704 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "मेरा खाता नंबर 8183508197026 है, IFSC EUOW0K2TXCT।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "UPI lakshmi522@ybl కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "PAN BTNHL9903Y, Aadhaar 7258-4954-2319, mobile 82268 32051, UPI anil_99381@okicici.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 58], ["UPI_ID", 64, 82]]}
+{"text": "Vehicle GA 03 JZ 5882 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Voter ID WME0830412 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "मेरा मोबाइल नंबर 93073 57715 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Mera ABHA 91-2486-3302-2087 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "UPI anil_99883@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Bhai mera number 69793 19960 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "పాన్ IDOHN2506X, పిన్ కోడ్ 611352.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "आभा नंबर 91-8261-8906-4373 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "UAN 102835325017 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "PF UAN number 105723157255 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Card ending issue: full number 5144 3265 8995 5884, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Tracking id 772735793421 not updating since 2 days.", "entities": []}
+{"text": "Tracking id 711879614200 not updating since 2 days.", "entities": []}
+{"text": "UAN 102712443952 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "UPI lakshmi723@okicici pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Driving licence MN-1620026717966 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "UPI ravi192@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 17]]}
+{"text": "ఆర్డర్ 691520546773 ఇంకా రాలేదు.", "entities": []}
+{"text": "मेरा खाता नंबर 63889054811 है, IFSC HGLM0QPK024।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "PF UAN number 103121111992 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "నా ఆధార్ నంబర్ 8079 1193 5464.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "आभा नंबर 91-8034-3638-7848 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Account number 2977121472301 hai aur IFSC code JGFV0S0KJWL.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "PAN NFQHG6717X, Aadhaar 8535 4611 4710, mobile 61683 12728, UPI lakshmi68@ybl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 58], ["UPI_ID", 64, 77]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 2811496235969, IFSC VYBK0WHJGL2.", "entities": [["BANK_ACCOUNT", 22, 35], ["IFSC", 42, 53]]}
+{"text": "నా ఫోన్ నంబర్ +91-76176-10129, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "पैन कार्ड KAHHL1347N और पिन कोड 466831 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Vehicle AN 31 CT 4329 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 54110453125978, IFSC PTUM099HAG0.", "entities": [["BANK_ACCOUNT", 22, 36], ["IFSC", 43, 54]]}
+{"text": "ABHA number: 91-0180-6139-8265, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "पैन कार्ड MNAFB5113V और पिन कोड 349930 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "PF UAN number 104571115789 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Mera ABHA 91-2732-1422-5063 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "పాన్ WPHCO5140G, పిన్ కోడ్ 712329.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "PF UAN number 105339845530 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "आभा नंबर 91-5395-7280-6203 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Gaadi number GA 82 RX 8641 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "PF UAN number 108150050820 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Reference 5517477367 raised by support.", "entities": []}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "UAN 104417028940 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Vehicle TR 46 GX 2994 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Email a.sharma27@example.com or ring +91-63264-21184.", "entities": [["EMAIL", 6, 28], ["PHONE", 37, 52]]}
+{"text": "आभा नंबर 91-9761-0546-5076 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "ABHA number: 91-9778-1584-5459, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Passport No: N4477921, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Mera ABHA 91-4280-3140-0711 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "PAN EJDHN8042L, Aadhaar 3562 0745 3594, mobile 9265524019, UPI lakshmi221@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 84]]}
+{"text": "ABHA number: 91-1626-2124-5529, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "DL no MP82 20117844573 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Gaadi number DL 09 MG 5944 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Pincode 533405 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Reference 1872660231 raised by support.", "entities": []}
+{"text": "आभा नंबर 91-7216-2894-3925 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Card ending issue: full number 4259 7580 8801 8703, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "पैन कार्ड MQQTF1498B और पिन कोड 581074 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 167096054820182, IFSC AEBF0AF4LBW.", "entities": [["BANK_ACCOUNT", 22, 37], ["IFSC", 44, 55]]}
+{"text": "ABHA number: 91-7832-4057-5277, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "PF UAN number 100576694675 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Passport No: H2570336, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "నా ఆధార్ నంబర్ 4770-2814-0982.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "నా ఫోన్ నంబర్ 9803987204, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Call me on +91-69336-55318 after 6pm.", "entities": [["PHONE", 11, 26]]}
+{"text": "ऑर्डर 365861181516 अभी तक नहीं आया।", "entities": []}
+{"text": "ऑर्डर 299470620575 अभी तक नहीं आया।", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 459152.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Mera ABHA 91-9065-6437-1437 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "నా ఫోన్ నంబర్ 6009541727, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Vehicle SK 59 MN 3433 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Invoice for GSTIN 25UAZCV8871G6ZO, contact venkat991@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 61]]}
+{"text": "UPI kumar202478@oksbi पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 21]]}
+{"text": "UPI anil_99852@axl pe paise bhej do.", "entities": [["UPI_ID", 4, 18]]}
+{"text": "मेरा खाता नंबर 217635551419244 है, IFSC NZJY0KYACTX।", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 40, 51]]}
+{"text": "पैन कार्ड YGOHH1333Q और पिन कोड 541948 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Pincode 259888 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Bank details: A/c no 76801123279456, IFSC QNZK07OYGKW.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "Driving licence JK68 20123536407 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Mera ABHA 91-1698-4757-1474 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 57127557905, IFSC WSUU0E3PK0C.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "Invoice for GSTIN 07CXKCC9338T1Z9, contact a.sharma65@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Tracking id 206994674756 not updating since 2 days.", "entities": []}
+{"text": "UAN 102738592751 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "ABHA number: 91-3745-6111-0992, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Tracking id 542624663932 not updating since 2 days.", "entities": []}
+{"text": "My Aadhaar number is 935405186020 and PAN is TQWPL1605A.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "Invoice INV28547 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Order 543028648158 is delayed, ticket 1932519914.", "entities": []}
+{"text": "Call me on 83096 18398 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "పాన్ TPOTN6026W, పిన్ కోడ్ 723875.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Invoice for GSTIN 11XXUCC1742M1ZJ, contact a.sharma6@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 68]]}
+{"text": "Driving licence MN2520037592189 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "Bhai mera number +91 9640256414 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "Pincode 369747 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Pincode 491659 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "आभा नंबर 91-9290-1462-7786 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "పాన్ MMDFN8644L, పిన్ కోడ్ 791279.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "UAN 101183827720 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 5905713860514731, IFSC RGYM0ZW648J.", "entities": [["BANK_ACCOUNT", 22, 38], ["IFSC", 45, 56]]}
+{"text": "My Aadhaar number is 276059672772 and PAN is EPPFL7706J.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "मेरा आधार नंबर 997403287673 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Vehicle AN 24 CS 5916 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "UPI kumar2024328@axl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "UAN 105922495767 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "నా ఫోన్ నంబర్ +91-83833-13144, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Bhai mera number +91 7604098211 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "పాన్ CUCCR7673Z, పిన్ కోడ్ 636623.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "ఆర్డర్ 427402073325 ఇంకా రాలేదు.", "entities": []}
+{"text": "ఆర్డర్ 764510647607 ఇంకా రాలేదు.", "entities": []}
+{"text": "Vehicle JK 26 YU 2816 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "పాన్ HDXPV7396P, పిన్ కోడ్ 239568.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Order 733342042914 is delayed, ticket 1264528363.", "entities": []}
+{"text": "Passport No: G8065619, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "UAN 101398026664 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "मेरा खाता नंबर 53543231744991 है, IFSC EUTV0WXZEZ9।", "entities": [["BANK_ACCOUNT", 15, 29], ["IFSC", 39, 50]]}
+{"text": "Call me on 77943 45091 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "ABHA number: 91-4654-5380-3074, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "UAN 106804538538 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "ఆర్డర్ 973845736049 ఇంకా రాలేదు.", "entities": []}
+{"text": "Reference 2924757317 raised by support.", "entities": []}
+{"text": "Invoice for GSTIN 27ECRTP3919K9ZC, contact a.sharma27@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "आभा नंबर 91-2174-3537-4515 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Reference 1022619509 raised by support.", "entities": []}
+{"text": "పాన్ XNLHZ0219O, పిన్ కోడ్ 121442.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 663306.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "मेरा मोबाइल नंबर +91-86655-47492 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "UPI anil_99653@paytm पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "UPI anil_99227@paytm पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Invoice for GSTIN 25JBITE6061T1ZO, contact venkat9958@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "My Aadhaar number is 5324-7708-6652 and PAN is ETNPC1194D.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "ऑर्डर 504287005374 अभी तक नहीं आया।", "entities": []}
+{"text": "పాన్ XDIFO0015X, పిన్ కోడ్ 323707.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 266165.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 96437155477122, IFSC XYPB00EKU0X.", "entities": [["BANK_ACCOUNT", 22, 36], ["IFSC", 43, 54]]}
+{"text": "Voter ID DVQ5257369 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "నా ఆధార్ నంబర్ 9811-4098-2718.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Bhai mera number 63481 88059 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "Our GST no. is 34XUKCZ5677Z5ZS.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Vehicle SK 21 EF 3775 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Tracking id 607968341345 not updating since 2 days.", "entities": []}
+{"text": "నా ఫోన్ నంబర్ +91-97931-04728, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "UPI ravi892@axl pe paise bhej do.", "entities": [["UPI_ID", 4, 15]]}
+{"text": "Driving licence SK-8920074926933 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "ABHA number: 91-2266-4217-6808, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "PAN UYXTK4941W, Aadhaar 8912-8372-9044, mobile 9989863669, UPI priya.k303@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 77]]}
+{"text": "నా ఫోన్ నంబర్ +91 8440493135, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Driving licence NL-3720100108596 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Voter ID FRY6618488 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "मेरा खाता नंबर 9138110869235 है, IFSC TSUE09KHG8M।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "DL no PY44 20132525142 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "నా ఫోన్ నంబర్ 7514732732, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "నా ఫోన్ నంబర్ +91 9550378156, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "UAN 108991577387 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Account number 1761994674369304 hai aur IFSC code XYRZ0TJKNJD.", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 50, 61]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "పాన్ YFCFK8343B, పిన్ కోడ్ 234775.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Gaadi number AS 05 WE 5005 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "ABHA number: 91-8650-7027-0197, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Voter ID GPY6929540 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Mera aadhaar 921191899536 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Passport No: L5213979, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Email priya44@test.org or ring 8445277907.", "entities": [["EMAIL", 6, 22], ["PHONE", 31, 41]]}
+{"text": "పాన్ IBQCT3187R, పిన్ కోడ్ 453940.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Reference 3122438945 raised by support.", "entities": []}
+{"text": "मेरा मोबाइल नंबर 65872 86404 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Reference 3720876686 raised by support.", "entities": []}
+{"text": "Invoice INV15613 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "PF UAN number 108260068630 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Our GST no. is 13JGZHV4456U8ZY.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Account number 7881703661238391 hai aur IFSC code AMIH0FOLM85.", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 50, 61]]}
+{"text": "Mera aadhaar 599709374967 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Pincode 299593 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "UPI lakshmi999@okhdfcbank pe paise bhej do.", "entities": [["UPI_ID", 4, 25]]}
+{"text": "PF UAN number 104425062758 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Account number 231004678710934 hai aur IFSC code OMRC0BH4BAE.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "UPI lakshmi255@okicici కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Gaadi number BR 42 NG 3166 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "UPI priya.k383@okhdfcbank पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 25]]}
+{"text": "Call me on 6008218348 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "Email a.sharma32@mail.example.in or ring +91 6830401642.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 55]]}
+{"text": "मेरा खाता नंबर 7137767864127 है, IFSC WSTX09BI1J4।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Mera ABHA 91-1104-3589-0704 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Mera ABHA 91-3219-0454-2418 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Passport No: D7414012, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Reference 4484980764 raised by support.", "entities": []}
+{"text": "UAN 108615241874 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "UAN 104939159099 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Reference 4946734239 raised by support.", "entities": []}
+{"text": "मेरा मोबाइल नंबर 7517127308 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "Mera ABHA 91-6927-8900-1444 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "आभा नंबर 91-8128-1360-7470 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Reference 4282074422 raised by support.", "entities": []}
+{"text": "Card ending issue: full number 4853 5825 9229 7508, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Call me on 73611 35231 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "Call me on +91 8362337425 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "पैन कार्ड YBFTD3680Z और पिन कोड 840239 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "ఆర్డర్ 601770660954 ఇంకా రాలేదు.", "entities": []}
+{"text": "Bank details: A/c no 656262834330, IFSC WWPU05P1JWA.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "నా ఆధార్ నంబర్ 6265 7638 6974.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Voter ID UXU8831438 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Bank details: A/c no 43765246221, IFSC JLAC0XMALYB.", "entities": [["BANK_ACCOUNT", 21, 32], ["IFSC", 39, 50]]}
+{"text": "PF UAN number 106120683668 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 1055503203514219, IFSC NLPA0SX4PYF.", "entities": [["BANK_ACCOUNT", 22, 38], ["IFSC", 45, 56]]}
+{"text": "Email priya67@mail.example.in or ring +91-95155-11015.", "entities": [["EMAIL", 6, 29], ["PHONE", 38, 53]]}
+{"text": "Bank details: A/c no 24351406955370, IFSC OJHZ0H3BLR0.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "My Aadhaar number is 2296-0140-1903 and PAN is GBFPL1598L.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "Gaadi number LA 29 GW 1332 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "PF UAN number 101969341496 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Send the refund to ravi818@okicici please.", "entities": [["UPI_ID", 19, 34]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 148291442360031, IFSC FZDD0X1QMJK.", "entities": [["BANK_ACCOUNT", 22, 37], ["IFSC", 44, 55]]}
+{"text": "Mera aadhaar 6238 5897 7567 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "ऑर्डर 904701664881 अभी तक नहीं आया।", "entities": []}
+{"text": "ऑर्डर 597567571617 अभी तक नहीं आया।", "entities": []}
+{"text": "Call me on +91-79707-69430 after 6pm.", "entities": [["PHONE", 11, 26]]}
+{"text": "Invoice for GSTIN 23IFCCE6911P6ZU, contact a.sharma71@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 65]]}
+{"text": "Bank details: A/c no 275832447485, IFSC KIZF0ZC73GV.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "UPI anil_99684@okicici pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "आभा नंबर 91-2762-0475-3205 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Card ending issue: full number 4535 9091 6343 2063, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Mera ABHA 91-3989-5790-7867 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "నా ఫోన్ నంబర్ 7676638348, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "पैन कार्ड ZTICE8420F और पिन कोड 846582 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Invoice INV84620 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Vehicle AS 73 IX 4788 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "पैन कार्ड CAACW8408K और पिन कोड 548039 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "DL no DD51 20025086823 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Bhai mera number +91-89097-02921 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "ऑर्डर 888316918781 अभी तक नहीं आया।", "entities": []}
+{"text": "ABHA number: 91-2464-4937-3425, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "आभा नंबर 91-6012-8371-8719 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Pincode 116886 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "PF UAN number 101674249123 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "मेरा खाता नंबर 1911989034530746 है, IFSC ITCZ0GROJQN।", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 41, 52]]}
+{"text": "Call me on +91 7301872079 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Voter ID QDN2798247 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Invoice for GSTIN 36ZGTPV8593J7Z8, contact priya92@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Mera aadhaar 488666835137 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Passport No: N3162877, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Passport No: S8597855, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Invoice INV76756 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Bhai mera number 8560843285 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "UAN 103816414555 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "DL no UP-0720026233966 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Email venkat9986@mail.example.in or ring +91 9481039722.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 55]]}
+{"text": "Send the refund to kumar2024255@ybl please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "Mera ABHA 91-1524-2833-4109 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Bank details: A/c no 1201373046720, IFSC LYVX070AB0L.", "entities": [["BANK_ACCOUNT", 21, 34], ["IFSC", 41, 52]]}
+{"text": "Send the refund to lakshmi132@paytm please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "ऑर्डर 456459843021 अभी तक नहीं आया।", "entities": []}
+{"text": "Bank details: A/c no 90507563393349, IFSC RZWS0E9MBAZ.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "मेरा खाता नंबर 65915856783151 है, IFSC MXYB0SF4YVN।", "entities": [["BANK_ACCOUNT", 15, 29], ["IFSC", 39, 50]]}
+{"text": "Bhai mera number 94356 83448 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "నా ఫోన్ నంబర్ 70052 63172, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 25]]}
+{"text": "Voter ID TFC9796578 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 76912414354221, IFSC MFCO0DD3C0L.", "entities": [["BANK_ACCOUNT", 22, 36], ["IFSC", 43, 54]]}
+{"text": "ऑर्डर 867950387637 अभी तक नहीं आया।", "entities": []}
+{"text": "Tracking id 217082193437 not updating since 2 days.", "entities": []}
+{"text": "నా ఫోన్ నంబర్ 8043437979, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "आभा नंबर 91-3087-0354-6349 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Reference 3008907221 raised by support.", "entities": []}
+{"text": "నా ఆధార్ నంబర్ 553800332278.", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Email priya77@test.org or ring 7565307183.", "entities": [["EMAIL", 6, 22], ["PHONE", 31, 41]]}
+{"text": "Our GST no. is 25BSTFA2207X7ZH.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Voter ID TFC2702000 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Voter ID XPY5169716 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Bank details: A/c no 575707211571, IFSC NSFR0Y19TGJ.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "PAN EHHPC0361P, Aadhaar 5527 0025 7855, mobile +91 6156140019, UPI lakshmi471@okicici.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 85]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 535023.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Bank details: A/c no 917732306785, IFSC KKFY0N5NXT6.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "मेरा मोबाइल नंबर +91-84688-63967 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "Pincode 821802 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Account number 104793937369798 hai aur IFSC code LMBR0Y8HDZ6.", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 49, 60]]}
+{"text": "पैन कार्ड VWXHG1069Z और पिन कोड 611130 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Driving licence DD9220109083018 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "Invoice INV47886 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "मेरा आधार नंबर 9868-3388-1616 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "UPI priya.k616@oksbi पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Bank details: A/c no 734532278343, IFSC WPZL08PWRTU.", "entities": [["BANK_ACCOUNT", 21, 33], ["IFSC", 40, 51]]}
+{"text": "Card ending issue: full number 4398 6413 9031 0046, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "నా ఫోన్ నంబర్ 71199 22269, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 25]]}
+{"text": "Invoice for GSTIN 29WHIHO0935Y4ZY, contact venkat9959@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Pincode 403425 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Card ending issue: full number 4562 6437 8563 6969, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "मेरा खाता नंबर 9895866499899256 है, IFSC MKZK0ZCERRX।", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 41, 52]]}
+{"text": "Mera aadhaar 902439685177 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "मेरा मोबाइल नंबर 97089 08700 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "मेरा मोबाइल नंबर 8336808192 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "Account number 3838192207546 hai aur IFSC code HAIX0Z95CO0.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "UPI anil_99785@oksbi కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "मेरा खाता नंबर 529667794327396 है, IFSC PNKW0FQS03B।", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 40, 51]]}
+{"text": "आभा नंबर 91-9259-4735-4906 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Invoice INV23547 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 852013.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "PF UAN number 102625960057 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Pincode 264294 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "मेरा मोबाइल नंबर 7426925371 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "Call me on +91 8367284797 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Passport No: C7934143, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 284404.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Send the refund to priya.k469@oksbi please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "Gaadi number DN 35 SQ 6085 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "నా ఆధార్ నంబర్ 337466321724.", "entities": [["AADHAAR", 15, 27]]}
+{"text": "UAN 103678852468 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "ABHA number: 91-7533-4679-0146, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Voter ID NTP9009395 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 97594265539, IFSC PWEA0IH5O4Z.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "Driving licence HP-9320159329021 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "PF UAN number 101048298813 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Bank details: A/c no 23690091681844, IFSC KVLK0GA8DNN.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "Tracking id 584890719311 not updating since 2 days.", "entities": []}
+{"text": "Bhai mera number +91-68369-17403 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "मेरा मोबाइल नंबर +91-83413-78977 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "Card ending issue: full number 4470 9446 1778 1945, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Order 686733796618 is delayed, ticket 3224456651.", "entities": []}
+{"text": "Invoice INV55093 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Vehicle MN 52 HK 4081 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "ऑर्डर 335478863562 अभी तक नहीं आया।", "entities": []}
+{"text": "Driving licence RJ5520065548489 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "Gaadi number TS 24 GM 7042 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Call me on +91 7696374155 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Reference 4525569469 raised by support.", "entities": []}
+{"text": "PAN PSWFC8290F, Aadhaar 8115-9350-4452, mobile +91 6261444301, UPI sita.r700@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 87]]}
+{"text": "Passport No: E5116417, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Call me on +91-83795-94787 after 6pm.", "entities": [["PHONE", 11, 26]]}
+{"text": "Reference 5504294270 raised by support.", "entities": []}
+{"text": "PAN UNUTK3918N, Aadhaar 5304 0864 3033, mobile 9903834899, UPI priya.k239@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 84]]}
+{"text": "PAN AHMCX8121M, Aadhaar 362365460394, mobile 90443 37664, UPI anil_99691@ybl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 56], ["UPI_ID", 62, 76]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 326385.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "DL no SK-9019990785720 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Invoice for GSTIN 08GVYTM8313E5ZM, contact venkat9978@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Order 950091470431 is delayed, ticket 3454574697.", "entities": []}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "मेरा खाता नंबर 5340960674167 है, IFSC IWMU00FNWD7।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "ऑर्डर 572207244328 अभी तक नहीं आया।", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 760220.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Voter ID PCD6079565 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Reference 3264155745 raised by support.", "entities": []}
+{"text": "Tracking id 972838423306 not updating since 2 days.", "entities": []}
+{"text": "Email priya70@example.com or ring +91-91525-49881.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 49]]}
+{"text": "मेरा खाता नंबर 5326144503296399 है, IFSC WVVE0Q7YPPF।", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 41, 52]]}
+{"text": "ABHA number: 91-3994-3333-3577, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "UPI priya.k315@axl pe paise bhej do.", "entities": [["UPI_ID", 4, 18]]}
+{"text": "నా ఫోన్ నంబర్ +91 8821814877, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Send the refund to priya.k430@oksbi please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "నా ఆధార్ నంబర్ 7851-1060-7316.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Tracking id 984108931049 not updating since 2 days.", "entities": []}
+{"text": "Card ending issue: full number 4111 4580 9965 9698, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "ऑर्डर 232592152497 अभी तक नहीं आया।", "entities": []}
+{"text": "నా ఫోన్ నంబర్ +91-82053-30718, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 500353.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Card ending issue: full number 4494 2319 9150 3612, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "DL no DL54 20049069803 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "UPI sita.r977@paytm pe paise bhej do.", "entities": [["UPI_ID", 4, 19]]}
+{"text": "ఆర్డర్ 373914608121 ఇంకా రాలేదు.", "entities": []}
+{"text": "Order 550337994445 is delayed, ticket 3553568955.", "entities": []}
+{"text": "Invoice INV93911 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 48287591087, IFSC ENGW0ZX1C4V.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "UPI ravi908@ybl కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 15]]}
+{"text": "ఆర్డర్ 362642230676 ఇంకా రాలేదు.", "entities": []}
+{"text": "Mera ABHA 91-5617-5629-1591 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Send the refund to kumar202477@paytm please.", "entities": [["UPI_ID", 19, 36]]}
+{"text": "आभा नंबर 91-2306-8933-2387 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "मेरा मोबाइल नंबर 66658 01583 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 28]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 677949.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "PF UAN number 109156453529 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "DL no UP3720029784958 expired last month.", "entities": [["DRIVING_LICENCE", 6, 21]]}
+{"text": "PF UAN number 106469173836 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "నా ఆధార్ నంబర్ 5802 5315 2166.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Pincode 539023 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Mera ABHA 91-6337-6883-2397 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Driving licence PY5920055766927 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "आभा नंबर 91-0338-5901-6042 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Card ending issue: full number 4782 9846 0845 4378, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Vehicle TS 46 OX 9818 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Tracking id 621691146132 not updating since 2 days.", "entities": []}
+{"text": "పాన్ IKLPR3846Q, పిన్ కోడ్ 379047.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Order 827092032890 is delayed, ticket 2750662866.", "entities": []}
+{"text": "Vehicle GA 22 FS 3149 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Invoice INV12978 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "UAN 100642852529 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "నా ఫోన్ నంబర్ +91 6897908726, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Email ravi.kumar56@example.com or ring 8126098818.", "entities": [["EMAIL", 6, 30], ["PHONE", 39, 49]]}
+{"text": "ఆర్డర్ 558047305011 ఇంకా రాలేదు.", "entities": []}
+{"text": "పాన్ MMOPN7661H, పిన్ కోడ్ 726911.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "पैन कार्ड XHACN6780N और पिन कोड 190018 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "ABHA number: 91-5054-4816-5655, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Vehicle AR 41 DI 8787 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 347379.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Our GST no. is 29DVXTQ1058R4ZW.", "entities": [["GSTIN", 15, 30]]}
+{"text": "నా ఆధార్ నంబర్ 956932651327.", "entities": [["AADHAAR", 15, 27]]}
+{"text": "Order 264878058973 is delayed, ticket 2315727692.", "entities": []}
+{"text": "Invoice INV43979 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Our GST no. is 07FHMHU1781N7ZO.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 319358.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "आभा नंबर 91-3770-9081-6035 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 73491336430, IFSC GDCT07HY6FH.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "Vehicle OD 46 EY 9331 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "UAN 107528318084 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Invoice INV23269 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "आभा नंबर 91-7976-4044-2590 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Mera ABHA 91-3639-7818-9659 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Vehicle MP 65 BK 6665 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Call me on 61802 74291 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "Reference 2339373942 raised by support.", "entities": []}
+{"text": "Our GST no. is 06PCKCA1564H2Z7.", "entities": [["GSTIN", 15, 30]]}
+{"text": "DL no MN-5020153919357 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "ऑर्डर 769362959764 अभी तक नहीं आया।", "entities": []}
+{"text": "Mera ABHA 91-2924-2167-4030 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Call me on +91 8768921158 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Our GST no. is 33HQBCY1084J9ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "आभा नंबर 91-8399-6726-5684 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Driving licence KA21 20016300597 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "ऑर्डर 757176267443 अभी तक नहीं आया।", "entities": []}
+{"text": "Tracking id 824087044770 not updating since 2 days.", "entities": []}
+{"text": "ऑर्डर 359998569687 अभी तक नहीं आया।", "entities": []}
+{"text": "Mera ABHA 91-2205-8978-1882 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Driving licence HP2019930873126 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 567924.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Order 702703713654 is delayed, ticket 4748238559.", "entities": []}
+{"text": "Our GST no. is 24JKVHQ0310B6ZN.", "entities": [["GSTIN", 15, 30]]}
+{"text": "UPI sita.r797@okhdfcbank पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 24]]}
+{"text": "Our GST no. is 03MEHPK3640U5ZN.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Bank details: A/c no 3083371533933996, IFSC XCIP02LNQ8S.", "entities": [["BANK_ACCOUNT", 21, 37], ["IFSC", 44, 55]]}
+{"text": "నా ఫోన్ నంబర్ +91-61366-09052, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "UPI kumar2024350@okhdfcbank pe paise bhej do.", "entities": [["UPI_ID", 4, 27]]}
+{"text": "పాన్ IFYTJ3612G, పిన్ కోడ్ 340257.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "मेरा मोबाइल नंबर 9795510531 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 27]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 62210891293, IFSC KBXT0C5IHPT.", "entities": [["BANK_ACCOUNT", 22, 33], ["IFSC", 40, 51]]}
+{"text": "Bhai mera number +91 6939163566 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 31]]}
+{"text": "My Aadhaar number is 5073 9414 5932 and PAN is CWVHS6880Q.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "पैन कार्ड FOLCF2469C और पिन कोड 209944 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Invoice INV48503 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Gaadi number BR 96 ZO 0041 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Reference 4773945097 raised by support.", "entities": []}
+{"text": "Vehicle LA 92 OC 0177 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Bhai mera number 76933 91841 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "PAN NQVHV2647D, Aadhaar 323069924327, mobile 72552 42066, UPI ravi229@ybl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 56], ["UPI_ID", 62, 73]]}
+{"text": "Order 676088497302 is delayed, ticket 3462134077.", "entities": []}
+{"text": "ऑर्डर 333161109127 अभी तक नहीं आया।", "entities": []}
+{"text": "Our GST no. is 08KGVHE7840O1ZQ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Driving licence CG8320228558882 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 31]]}
+{"text": "आभा नंबर 91-1521-5790-0376 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "నా ఫోన్ నంబర్ +91-65669-61044, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "My Aadhaar number is 5297-4842-2218 and PAN is NKOCP0219P.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "Invoice INV81624 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Our GST no. is 08LXHPU0145B5ZA.", "entities": [["GSTIN", 15, 30]]}
+{"text": "आभा नंबर 91-7670-9255-3978 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "నా ఫోన్ నంబర్ 6247699522, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "मेरा खाता नंबर 65181289048 है, IFSC ZUKW0QCDMC4।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "ఆర్డర్ 878053101986 ఇంకా రాలేదు.", "entities": []}
+{"text": "Bhai mera number 91253 92462 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "मेरा खाता नंबर 261572234702 है, IFSC WEWG04PLASJ।", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 37, 48]]}
+{"text": "ऑर्डर 904099038298 अभी तक नहीं आया।", "entities": []}
+{"text": "Order 982490234648 is delayed, ticket 3649572687.", "entities": []}
+{"text": "ऑर्डर 619235172793 अभी तक नहीं आया।", "entities": []}
+{"text": "ఆర్డర్ 366895610732 ఇంకా రాలేదు.", "entities": []}
+{"text": "Email venkat9953@example.com or ring 60364 35449.", "entities": [["EMAIL", 6, 28], ["PHONE", 37, 48]]}
+{"text": "पैन कार्ड FYGHW5563W और पिन कोड 345046 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Bank details: A/c no 3021446785509394, IFSC CMCR07G2QN8.", "entities": [["BANK_ACCOUNT", 21, 37], ["IFSC", 44, 55]]}
+{"text": "ऑर्डर 789715205078 अभी तक नहीं आया।", "entities": []}
+{"text": "UPI kumar2024388@oksbi కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Order 836496072064 is delayed, ticket 5773850272.", "entities": []}
+{"text": "PAN LRKPU4673J, Aadhaar 475952705516, mobile +91 9310057414, UPI ravi700@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 59], ["UPI_ID", 65, 83]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 120256596914762, IFSC LGDP0ZH5EYY.", "entities": [["BANK_ACCOUNT", 22, 37], ["IFSC", 44, 55]]}
+{"text": "Bhai mera number 9198744698 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 27]]}
+{"text": "Mera aadhaar 7888-2376-4895 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "PAN GAOCF5849D, Aadhaar 869717020215, mobile +91 8117656053, UPI ravi428@axl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 36], ["PHONE", 45, 59], ["UPI_ID", 65, 76]]}
+{"text": "मेरा मोबाइल नंबर +91-95554-03920 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "ऑर्डर 408425114972 अभी तक नहीं आया।", "entities": []}
+{"text": "Mera aadhaar 700458864845 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "UAN 106643920512 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "నా ఫోన్ నంబర్ +91 6680813350, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "पैन कार्ड OVVPE9160S और पिन कोड 523552 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Email priya88@mail.example.in or ring 98521 98127.", "entities": [["EMAIL", 6, 29], ["PHONE", 38, 49]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 9392139035824342, IFSC JPBH05Z4MVI.", "entities": [["BANK_ACCOUNT", 22, 38], ["IFSC", 45, 56]]}
+{"text": "UAN 102894215283 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "ABHA number: 91-3719-2484-2571, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "UAN 101829855555 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Driving licence CH-4220227754785 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Pincode 453753 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "UPI kumar2024357@oksbi కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Our GST no. is 08DRKCC3702A5Z1.", "entities": [["GSTIN", 15, 30]]}
+{"text": "आभा नंबर 91-5750-8474-6864 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Invoice for GSTIN 12TXXPF4176C7ZT, contact venkat9914@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 69]]}
+{"text": "मेरा आधार नंबर 727555329126 है।", "entities": [["AADHAAR", 15, 27]]}
+{"text": "My Aadhaar number is 9945-6524-6626 and PAN is GSLPG0576D.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "ऑर्डर 776457334958 अभी तक नहीं आया।", "entities": []}
+{"text": "Voter ID OYE1765824 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Account number 5514617799673 hai aur IFSC code HTFG05KHEUB.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "Call me on +91-89496-75838 after 6pm.", "entities": [["PHONE", 11, 26]]}
+{"text": "Our GST no. is 34YNDPN3388I5ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ఆర్డర్ 444432140306 ఇంకా రాలేదు.", "entities": []}
+{"text": "आभा नंबर 91-4626-7511-9923 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Invoice for GSTIN 28FOUFT7680G1ZD, contact venkat9997@test.org.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Invoice INV97532 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Mera ABHA 91-0436-4080-8867 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "ABHA number: 91-1265-0171-9386, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Tracking id 378209522238 not updating since 2 days.", "entities": []}
+{"text": "పాన్ ORPHM8722D, పిన్ కోడ్ 701040.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Invoice for GSTIN 33FCDCG1068O9Z0, contact priya50@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Driving licence UP18 20031885283 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Our GST no. is 30OKFCW2836L2Z9.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Bank details: A/c no 8513014631217, IFSC HNBW0L9QYKH.", "entities": [["BANK_ACCOUNT", 21, 34], ["IFSC", 41, 52]]}
+{"text": "Send the refund to sita.r129@ybl please.", "entities": [["UPI_ID", 19, 32]]}
+{"text": "Invoice INV22457 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Card ending issue: full number 4667 0012 0871 0743, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "పాన్ KJOCA0333A, పిన్ కోడ్ 447768.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Bank details: A/c no 5615531936390, IFSC HPYT0F8BVYP.", "entities": [["BANK_ACCOUNT", 21, 34], ["IFSC", 41, 52]]}
+{"text": "Send the refund to anil_99408@paytm please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "Send the refund to priya.k367@okicici please.", "entities": [["UPI_ID", 19, 37]]}
+{"text": "ABHA number: 91-2583-9684-5396, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "आभा नंबर 91-7522-8917-6230 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Reference 4456847665 raised by support.", "entities": []}
+{"text": "Order 464458230297 is delayed, ticket 2305462508.", "entities": []}
+{"text": "Email a.sharma36@test.org or ring 6738131373.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 44]]}
+{"text": "నా ఫోన్ నంబర్ 9331761041, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 24]]}
+{"text": "Invoice for GSTIN 28MIDCT2075O3ZZ, contact priya21@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "DL no RJ-1519911029659 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "Bhai mera number +91-80910-67513 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 32]]}
+{"text": "Driving licence OR38 20244765857 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Invoice for GSTIN 26YUNPC2447H1Z0, contact venkat9960@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 69]]}
+{"text": "Gaadi number TS 36 SN 1279 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "PAN VJTFT9456K, Aadhaar 2893-3323-0878, mobile 6197277618, UPI sita.r506@okhdfcbank.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 57], ["UPI_ID", 63, 83]]}
+{"text": "पैन कार्ड GTZFN8316M और पिन कोड 684616 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Pincode 695450 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Bank details: A/c no 66518229640186, IFSC WUKJ07WKI3N.", "entities": [["BANK_ACCOUNT", 21, 35], ["IFSC", 42, 53]]}
+{"text": "Gaadi number SK 35 VV 1036 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "मेरा आधार नंबर 5703-7647-8350 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "Card ending issue: full number 5603 0969 8905 9181, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "ఆర్డర్ 710117732823 ఇంకా రాలేదు.", "entities": []}
+{"text": "Our GST no. is 36UFECT4351H2ZH.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ఆర్డర్ 584905230508 ఇంకా రాలేదు.", "entities": []}
+{"text": "मेरा खाता नंबर 4480279456654 है, IFSC RTCO0HJWFCF।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Gaadi number CG 30 JE 7332 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "ఆర్డర్ 434675913468 ఇంకా రాలేదు.", "entities": []}
+{"text": "DL no TN-2820119744148 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "పాన్ RCNPR3153G, పిన్ కోడ్ 855566.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Our GST no. is 04IVZPN0631Z6Z1.", "entities": [["GSTIN", 15, 30]]}
+{"text": "ABHA number: 91-9209-2538-8854, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Pincode 777317 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Send the refund to ravi875@paytm please.", "entities": [["UPI_ID", 19, 32]]}
+{"text": "Invoice for GSTIN 21VPTHZ5029E6ZC, contact priya18@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 62]]}
+{"text": "Gaadi number AN 28 AU 6878 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "ABHA number: 91-6716-0221-2990, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Card ending issue: full number 5738 9957 0350 8670, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Account number 15657350358 hai aur IFSC code DEMD0TU8IMT.", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 45, 56]]}
+{"text": "UAN 104042564850 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "ABHA number: 91-2045-4149-9196, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Order 945344522296 is delayed, ticket 5829866166.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 556787.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Card ending issue: full number 5539 1616 3826 8010, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Invoice for GSTIN 19CJWPM8481K2ZY, contact ravi.kumar6@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 66]]}
+{"text": "आभा नंबर 91-7309-7043-3522 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Email a.sharma65@example.com or ring 9741434618.", "entities": [["EMAIL", 6, 28], ["PHONE", 37, 47]]}
+{"text": "Email priya75@example.com or ring +91 8465781576.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 48]]}
+{"text": "ఆర్డర్ 607337707511 ఇంకా రాలేదు.", "entities": []}
+{"text": "DL no HP-9619991246360 expired last month.", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "ABHA number: 91-1919-8983-1563, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "UPI ravi556@oksbi पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 17]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 678150.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Invoice INV40547 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "PAN KBKCI1416M, Aadhaar 9884 5393 9135, mobile +91 8969552905, UPI kumar2024738@ybl.", "entities": [["PAN", 4, 14], ["AADHAAR", 24, 38], ["PHONE", 47, 61], ["UPI_ID", 67, 83]]}
+{"text": "Invoice INV85548 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "मेरा खाता नंबर 679821033190 है, IFSC KSRT0QX0X3Y।", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 37, 48]]}
+{"text": "Tracking id 550624060385 not updating since 2 days.", "entities": []}
+{"text": "Account number 2185424429128235 hai aur IFSC code QNXV0JCB697.", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 50, 61]]}
+{"text": "Account number 16751071772 hai aur IFSC code ZZNT059RN87.", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 45, 56]]}
+{"text": "ఆర్డర్ 487133222066 ఇంకా రాలేదు.", "entities": []}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 2261401065083019, IFSC DYSK0PC7KNW.", "entities": [["BANK_ACCOUNT", 22, 38], ["IFSC", 45, 56]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Card ending issue: full number 4744 4114 1352 0950, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "పాన్ JUAFV3399R, పిన్ కోడ్ 447150.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Call me on 8996061201 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "Email priya67@example.com or ring 9540113137.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 44]]}
+{"text": "Voter ID XDM4057852 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Account number 3695562713043 hai aur IFSC code JGHY0BQ8KC5.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "Pincode 181767 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Driving licence CH06 19907100408 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "UPI kumar20249@paytm కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Reference 4112893232 raised by support.", "entities": []}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Invoice for GSTIN 15AVSPS8702B6Z9, contact venkat9913@example.com.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 65]]}
+{"text": "My Aadhaar number is 273172010463 and PAN is PLPPK6916W.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "Reference 4853460123 raised by support.", "entities": []}
+{"text": "Tracking id 307039073453 not updating since 2 days.", "entities": []}
+{"text": "मेरा खाता नंबर 3459879767751 है, IFSC RYZV0ZC6VCO।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "ఆర్డర్ 425885568583 ఇంకా రాలేదు.", "entities": []}
+{"text": "UAN 109623997045 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Bank details: A/c no 4392248321432, IFSC KYQX097KTMI.", "entities": [["BANK_ACCOUNT", 21, 34], ["IFSC", 41, 52]]}
+{"text": "Pincode 292348 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "मेरा खाता नंबर 78887304869 है, IFSC SDSY0DTYD76।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "ఆర్డర్ 432642073849 ఇంకా రాలేదు.", "entities": []}
+{"text": "Call me on 61344 40949 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "UPI priya.k494@okhdfcbank पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 25]]}
+{"text": "Invoice INV84807 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Card ending issue: full number 4582 6041 2648 4846, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "ऑर्डर 231130957392 अभी तक नहीं आया।", "entities": []}
+{"text": "आभा नंबर 91-0969-1790-2364 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Our GST no. is 21AVGTW8603I8ZZ.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Mera ABHA 91-0340-5010-8919 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Gaadi number AP 71 VJ 3961 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "UPI lakshmi669@okhdfcbank కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 25]]}
+{"text": "PF UAN number 107209687809 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Driving licence GJ01 19962861059 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "Mera aadhaar 3240-9713-0747 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "आभा नंबर 91-3888-8642-8621 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Email priya37@test.org or ring +91-83909-30328.", "entities": [["EMAIL", 6, 22], ["PHONE", 31, 46]]}
+{"text": "Send the refund to sita.r68@okhdfcbank please.", "entities": [["UPI_ID", 19, 38]]}
+{"text": "My Aadhaar number is 2695 8656 4430 and PAN is KNJTZ2322V.", "entities": [["AADHAAR", 21, 35], ["PAN", 47, 57]]}
+{"text": "UPI anil_99667@axl pe paise bhej do.", "entities": [["UPI_ID", 4, 18]]}
+{"text": "मेरा खाता नंबर 67032714508 है, IFSC NRNY0JCVT6J।", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 36, 47]]}
+{"text": "Mera aadhaar 4512-4430-2203 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 27]]}
+{"text": "आभा नंबर 91-9008-6043-8176 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Vehicle DN 95 GR 4061 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "నా ఫోన్ నంబర్ +91 9511378384, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Passport No: J6747676, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Vehicle TS 28 YX 2878 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Gaadi number BR 65 QC 3784 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Our GST no. is 12VKBFI8846M6ZS.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Voter ID MEL0698736 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "पैन कार्ड KCAHZ7125W और पिन कोड 388405 है।", "entities": [["PAN", 10, 20], ["PIN_CODE", 32, 38]]}
+{"text": "Account number 6795228241592440 hai aur IFSC code JIAQ03OARLW.", "entities": [["BANK_ACCOUNT", 15, 31], ["IFSC", 50, 61]]}
+{"text": "Call me on +91 7953999955 after 6pm.", "entities": [["PHONE", 11, 25]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 881050.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "आभा नंबर 91-8662-7041-2390 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "UPI kumar2024369@ybl కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 20]]}
+{"text": "Vehicle TN 40 IQ 1284 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Pincode 605270 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "आभा नंबर 91-5974-3994-2730 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Order 731410079292 is delayed, ticket 4057976137.", "entities": []}
+{"text": "Call me on 7484115956 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "Passport No: H4854581, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Card ending issue: full number 5482 3087 0863 2263, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Tracking id 479378526407 not updating since 2 days.", "entities": []}
+{"text": "Bank details: A/c no 120516130277863, IFSC XAYI0N3P3SS.", "entities": [["BANK_ACCOUNT", 21, 36], ["IFSC", 43, 54]]}
+{"text": "పాన్ KJBHE8966K, పిన్ కోడ్ 241184.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Passport No: M4882209, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Driving licence UK-7720157377713 renewal ke liye apply kiya.", "entities": [["DRIVING_LICENCE", 16, 32]]}
+{"text": "ABHA number: 91-0105-3151-0132, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Invoice INV38980 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "నా ఫోన్ నంబర్ +91 6831222505, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 28]]}
+{"text": "Order 977550868043 is delayed, ticket 5581315341.", "entities": []}
+{"text": "Mera aadhaar 289585853091 hai, please KYC update kar do.", "entities": [["AADHAAR", 13, 25]]}
+{"text": "Passport No: G1759318, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Voter ID QQL6654359 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Tracking id 234606278076 not updating since 2 days.", "entities": []}
+{"text": "Passport No: L5834214, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "ऑर्डर 329894681046 अभी तक नहीं आया।", "entities": []}
+{"text": "Vehicle ML 29 ZI 8141 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "UPI sita.r645@ybl pe paise bhej do.", "entities": [["UPI_ID", 4, 17]]}
+{"text": "Voter ID KRF5189665 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "నా ఫోన్ నంబర్ +91-88711-30206, సాయంత్రం కాల్ చేయండి.", "entities": [["PHONE", 14, 29]]}
+{"text": "Send the refund to anil_99560@oksbi please.", "entities": [["UPI_ID", 19, 35]]}
+{"text": "పాన్ FBZPA6803K, పిన్ కోడ్ 181924.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Vehicle JK 44 AZ 5866 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "मेरा खाता नंबर 20968229229952 है, IFSC BCVA0WO6SXH।", "entities": [["BANK_ACCOUNT", 15, 29], ["IFSC", 39, 50]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Flat 302, Madhapur, Hyderabad - 176161.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "ऑर्डर 723805928218 अभी तक नहीं आया।", "entities": []}
+{"text": "ऑर्डर 222982056809 अभी तक नहीं आया।", "entities": []}
+{"text": "मेरा खाता नंबर 337474358876289 है, IFSC RNQH0G6OA2R।", "entities": [["BANK_ACCOUNT", 15, 30], ["IFSC", 40, 51]]}
+{"text": "Account number 38259714694 hai aur IFSC code UHZS0R1CSLJ.", "entities": [["BANK_ACCOUNT", 15, 26], ["IFSC", 45, 56]]}
+{"text": "आभा नंबर 91-8941-5932-9414 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "నా ఆధార్ నంబర్ 6399-1385-6491.", "entities": [["AADHAAR", 15, 29]]}
+{"text": "UPI kumar2024755@paytm पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 22]]}
+{"text": "Passport No: V3329391, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "मेरा खाता नंबर 9685303135207 है, IFSC MDCY0HE9Y8K।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Call me on 94856 66098 after 6pm.", "entities": [["PHONE", 11, 22]]}
+{"text": "मेरा मोबाइल नंबर +91 6892444003 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 31]]}
+{"text": "Pincode 844021 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Card ending issue: full number 4614 6644 4110 7599, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "आभा नंबर 91-9494-8077-4427 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "Vehicle TN 77 YR 6155 was parked outside.", "entities": [["VEHICLE_REG", 8, 21]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 585329.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Mera ABHA 91-6070-0223-6234 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Invoice for GSTIN 14WYZHK4605M1ZP, contact a.sharma54@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 69]]}
+{"text": "Invoice for GSTIN 23CPLTW3764P7ZJ, contact ravi.kumar33@mail.example.in.", "entities": [["GSTIN", 18, 33], ["EMAIL", 43, 71]]}
+{"text": "పాన్ HNHFO5173Q, పిన్ కోడ్ 869064.", "entities": [["PAN", 5, 15], ["PIN_CODE", 27, 33]]}
+{"text": "Our GST no. is 03HLNHN1730X1ZO.", "entities": [["GSTIN", 15, 30]]}
+{"text": "मेरा खाता नंबर 7520477512600 है, IFSC BBTY001B7P5।", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 38, 49]]}
+{"text": "Bank details: A/c no 36413533878, IFSC GCTY07AO2II.", "entities": [["BANK_ACCOUNT", 21, 32], ["IFSC", 39, 50]]}
+{"text": "Pincode 369065 me delivery hoti hai kya?", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "Call me on 8886911868 after 6pm.", "entities": [["PHONE", 11, 21]]}
+{"text": "UPI lakshmi657@okhdfcbank కి డబ్బులు పంపండి.", "entities": [["UPI_ID", 4, 25]]}
+{"text": "Email venkat9931@mail.example.in or ring 97021 12307.", "entities": [["EMAIL", 6, 32], ["PHONE", 41, 52]]}
+{"text": "ABHA number: 91-7095-2705-1884, please link it to the hospital record.", "entities": [["ABHA", 13, 30]]}
+{"text": "Gaadi number GJ 81 WX 1857 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Bhai mera number 72115 44368 hai, wahan whatsapp karo.", "entities": [["PHONE", 17, 28]]}
+{"text": "Gaadi number CH 85 FR 9811 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Email venkat9993@example.com or ring +91 7849961209.", "entities": [["EMAIL", 6, 28], ["PHONE", 37, 51]]}
+{"text": "मेरा आधार नंबर 8696-3385-8138 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "UPI priya.k356@axl पर पैसे भेज दो।", "entities": [["UPI_ID", 4, 18]]}
+{"text": "Flat 302, Madhapur, Hyderabad - 158590.", "entities": [["PIN_CODE", 32, 38]]}
+{"text": "Our GST no. is 35PLXFC7342H9ZR.", "entities": [["GSTIN", 15, 30]]}
+{"text": "DL no GA6420020036214 expired last month.", "entities": [["DRIVING_LICENCE", 6, 21]]}
+{"text": "Account number 6664252910795 hai aur IFSC code JORN0CGAJUA.", "entities": [["BANK_ACCOUNT", 15, 28], ["IFSC", 47, 58]]}
+{"text": "Mera ABHA 91-3258-3377-0556 hai, report upload kar do.", "entities": [["ABHA", 10, 27]]}
+{"text": "Version 2.14.0 released on 12-03-2025 with 300 fixes.", "entities": []}
+{"text": "Tracking id 550567449092 not updating since 2 days.", "entities": []}
+{"text": "मेरा आधार नंबर 3278-0788-1643 है।", "entities": [["AADHAAR", 15, 29]]}
+{"text": "मेरा मोबाइल नंबर +91-74747-75712 है, शाम को कॉल करें।", "entities": [["PHONE", 17, 32]]}
+{"text": "Passport No: F9289026, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Email priya64@example.com or ring +91-64185-34025.", "entities": [["EMAIL", 6, 25], ["PHONE", 34, 49]]}
+{"text": "Gaadi number JK 15 TR 6439 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "My Aadhaar number is 851286204928 and PAN is ZUIPF5602H.", "entities": [["AADHAAR", 21, 33], ["PAN", 45, 55]]}
+{"text": "Card ending issue: full number 5587 6004 4133 3397, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "आभा नंबर 91-7304-9641-0091 अस्पताल में जमा करें।", "entities": [["ABHA", 9, 26]]}
+{"text": "PF UAN number 105538251020 KYC pending hai.", "entities": [["UAN", 14, 26]]}
+{"text": "Voter ID UMI1465498 attached for address proof.", "entities": [["VOTER_ID", 9, 19]]}
+{"text": "Gaadi number SK 04 RV 1027 ka challan aaya.", "entities": [["VEHICLE_REG", 13, 26]]}
+{"text": "Our GST no. is 02GGFHK5259X7ZR.", "entities": [["GSTIN", 15, 30]]}
+{"text": "Passport No: P1766008, expiring next year.", "entities": [["PASSPORT", 13, 21]]}
+{"text": "Card ending issue: full number 5032 9932 3376 8354, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Card ending issue: full number 4499 1654 5459 4863, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "UPI ravi593@okhdfcbank pe paise bhej do.", "entities": [["UPI_ID", 4, 22]]}
+{"text": "ఆర్డర్ 305138242383 ఇంకా రాలేదు.", "entities": []}
+{"text": "UAN 106407596248 for PF withdrawal is not activated.", "entities": [["UAN", 4, 16]]}
+{"text": "Invoice INV92903 amount Rs 4,500 for 12 items.", "entities": []}
+{"text": "Account number 941544252276 hai aur IFSC code MJRK0UI1CFB.", "entities": [["BANK_ACCOUNT", 15, 27], ["IFSC", 46, 57]]}
+{"text": "Card ending issue: full number 5192 1287 7773 5511, please block it.", "entities": [["CARD", 31, 50]]}
+{"text": "Subject: Refund not received\n\nHi team,\nMy order was paid via UPI (ravi.k21@okhdfcbank) but the refund has not come. Order ID 4823901177. Please call me at +91-98490-12345.\nRegards,\nRavi", "entities": [["UPI_ID", 66, 85], ["PHONE", 155, 170]]}
+{"text": "Dear Support, KYC failed again. Aadhaar: 3814 6843 9596, PAN: EQLFR2518F. Kindly update ASAP.", "entities": [["AADHAAR", 41, 55], ["PAN", 62, 72]]}
+{"text": "Please update my bank details. Account No. 419393716297413 IFSC KIXJ03FAG5H. Old account to be closed.", "entities": [["BANK_ACCOUNT", 43, 58], ["IFSC", 64, 75]]}
+{"text": "Invoice #INV-2026-00812 for GSTIN 02EODTF8414O4ZK shows wrong amount (Rs 98,765.43). Ticket ref 5512983340.", "entities": [["GSTIN", 34, 49]]}
+{"text": "Hello, I paid twice. Card used: 4645 3760 9605 5444. Txn ids 202612201130 and 202612201131.", "entities": [["CARD", 32, 51]]}
+{"text": "My son's passport number is F7287725, please add it to the booking for 12/01/2027.", "entities": [["PASSPORT", 28, 36]]}
+{"text": "Reply to priya.sharma@example.in please, not my old ID <old.priya@example.com>.", "entities": [["EMAIL", 9, 32], ["EMAIL", 56, 77]]}
+{"text": "Customer says acc no. 8941 5595 2852 is wrong, please re-verify with branch.", "entities": [["BANK_ACCOUNT", 22, 36]]}
+{"text": "bhai mera pan eqlfr2518f hai, form me daal do pls", "entities": [["PAN", 14, 24]]}
+{"text": "Sir payment kar diya SURESH.G@OKICICI pe, screenshot bhej raha hu", "entities": [["UPI_ID", 21, 37]]}
+{"text": "ok call me on 9876501234 after 7, or whatsapp 91 9988776655", "entities": [["PHONE", 14, 24], ["PHONE", 46, 59]]}
+{"text": "Aadhaar no 292804327847 hai, OTP nahi aa raha", "entities": [["AADHAAR", 11, 23]]}
+{"text": "gaadi no pb29je9699 ka challan check karo", "entities": [["VEHICLE_REG", 9, 19]]}
+{"text": "Landline pe call karo 040-2345 6789, mobile band hai", "entities": []}
+{"text": "Mera number ९८७६५४३२१० hai", "entities": []}
+{"text": "Haan voter id LTE8393884 hai mere paas, address proof ke liye", "entities": [["VOTER_ID", 14, 24]]}
+{"text": "APPLICATION FORM\nName: R. KUMAR\nAadhaar No: 5527 0887\n3718\nMobile: (+91) 98765 43210", "entities": [["AADHAAR", 44, 58], ["PHONE", 67, 84]]}
+{"text": "PERMANENT ACCOUNT NUMBER\nLSEPX 2330 L\nINCOME TAX DEPARTMENT", "entities": [["PAN", 25, 37]]}
+{"text": "Aadhaar: 2471.3024.0546   DOB: 01/01/1990", "entities": [["AADHAAR", 9, 23]]}
+{"text": "Address: Flat 302, Madhapur, Hyderabad 500081\nPh: +91 9849012345", "entities": [["PHONE", 50, 64]]}
+{"text": "Pin: 500 072  State: Telangana", "entities": [["PIN_CODE", 5, 12]]}
+{"text": "Your Aadhaar ends with XXXX XXXX 0366", "entities": []}
+{"text": "Agent: Can I have your registered mobile? Customer: yes it's 98480 22334. Agent: and PAN? Customer: EQLFR2518F.", "entities": [["PHONE", 61, 72], ["PAN", 100, 110]]}
+{"text": "Customer: my aadhaar is 5271-3183-3208, Agent: thank you, verifying now.", "entities": [["AADHAAR", 24, 38]]}
+{"text": "2026-12-20T11:30:02Z INFO payment ok user=anil99@ybl amount=4500 card=5169224898149762", "entities": [["UPI_ID", 42, 52], ["CARD", 70, 86]]}
+{"text": "name,phone,pan\nRavi,9876512345,LSEPX2330L", "entities": [["PHONE", 20, 30], ["PAN", 31, 41]]}
+{"text": "TEST_USER = {\"aadhaar\": \"292804327847\", \"mobile\": \"+919812345678\"}", "entities": [["AADHAAR", 25, 37], ["PHONE", 51, 64]]}
+{"text": "export DB_HOST=10.0.0.12 PORT=5432 RETRIES=3", "entities": []}
+{"text": "Tracking id 763414839607 not updating since 2 days.", "entities": []}
+{"text": "SKU XYZTP4567K is out of stock", "entities": [["PAN", 4, 14]]}
+{"text": "Order total Rs 1,23,456 paid in 12 EMIs", "entities": []}
+{"text": "Call center hours: 9876 to 1234? No, 9 am to 6 pm.", "entities": []}
+{"text": "Meeting room 5000 72 seats booked", "entities": []}
+{"text": "Order 1234 5678 9012 is out for delivery", "entities": []}
+{"text": "Invoice number 500072 dated today", "entities": []}
+{"text": "Ticket 5876543210 closed", "entities": []}
+{"text": "card 5873 3311 3879 8113 block it", "entities": [["CARD", 5, 24]]}
+{"text": "A/c no 711971814784, IFSC DLQB0Z7PO4Z", "entities": [["BANK_ACCOUNT", 7, 19], ["IFSC", 26, 37]]}
+{"text": "Account number: 460007056147", "entities": [["BANK_ACCOUNT", 16, 28]]}
+{"text": "write to ravi@example.com.", "entities": [["EMAIL", 9, 25]]}
+{"text": "send it to ravi@okhdfcbank.", "entities": [["UPI_ID", 11, 26]]}
+{"text": "ref 99071248107589", "entities": []}
+{"text": "मेरा आधार 8900 7200 3170 है और फोन +91 6671234312", "entities": [["AADHAAR", 10, 24], ["PHONE", 35, 49]]}
+{"text": "PAN: abcpe1234f lowercase", "entities": [["PAN", 5, 15]]}
+{"text": "22 BH 1234 AA ka challan", "entities": [["VEHICLE_REG", 0, 13]]}
+{"text": "Kukatpally, Hyderabad - 500072", "entities": [["PIN_CODE", 24, 30]]}
+{"text": "Model XX 09 EA 1234 is not a plate", "entities": []}
+{"text": "passport no E1038697", "entities": [["PASSPORT", 12, 20]]}
+{"text": "call +91-98765-43210 or 098765 43210", "entities": [["PHONE", 5, 20], ["PHONE", 24, 36]]}
+{"text": "GST 32QITPP9648I5ZW and PAN OGATP1002A", "entities": [["GSTIN", 4, 19], ["PAN", 28, 38]]}
+{"text": "6533.3147.8935", "entities": [["AADHAAR", 0, 14]]}
+{"text": "Aadhaar No: 6533 3147\n8935", "entities": [["AADHAAR", 12, 26]]}
+{"text": "PAN ABCPE 1234 F", "entities": [["PAN", 4, 16]]}
+{"text": "Mobile: (+91) 98765 43210", "entities": [["PHONE", 8, 25]]}
+{"text": "gaadi no ts09ea1234 ka challan", "entities": [["VEHICLE_REG", 9, 19]]}
+{"text": "upgrade in 12 ab 1234 steps", "entities": []}
+{"text": "acc no. 8941 5595 2852 wrong", "entities": [["BANK_ACCOUNT", 8, 22]]}
+{"text": "room 8941 5595 2852 booked", "entities": []}
+{"text": "[7:04 pm] అక్క: +91 9165172862కి కాల్ చేయి", "entities": [["PHONE", 16, 30]]}
+{"text": "फोन+91 7573537207 पर कॉल करो", "entities": [["PHONE", 3, 17]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 863087 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 482142 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 510504 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n581346533597146\t| I F S C\nOLPT0R4VADJ\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 40], ["IFSC", 51, 62]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | OUW1340523\nPassp0rt No.:E9555474 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876562302 ref", "entities": []}
+{"text": "Aadhaar 3334 4650 8928\n22/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91 6318626596కి కాల్ చేయి", "entities": [["PHONE", 16, 30]]}
+{"text": "फोन6079389209 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 721469 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 288614 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 626021 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n46953287390\t| I F S C\nBLNF0HW7NCF\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 36], ["IFSC", 47, 58]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | HQS5707022\nPassp0rt No.:D8441032 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876573597 ref", "entities": []}
+{"text": "Aadhaar 5885 1195 8574\n13/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 93224 72991కి కాల్ చేయి", "entities": [["PHONE", 16, 27]]}
+{"text": "फोन+91 6330609829 पर कॉल करो", "entities": [["PHONE", 3, 17]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 574189 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 894116 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 216592 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n77188201161\t| I F S C\nPBPI0BDNLHF\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 36], ["IFSC", 47, 58]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | CHA3037567\nPassp0rt No.:F5368097 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876529657 ref", "entities": []}
+{"text": "Aadhaar 2149 5608 6509\n24/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91-98537-78760కి కాల్ చేయి", "entities": [["PHONE", 16, 31]]}
+{"text": "फोन6787814598 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 488053 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 126508 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 460462 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n56334732299420\t| I F S C\nMGXK02XJ961\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 39], ["IFSC", 50, 61]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | MDG0628483\nPassp0rt No.:C8665693 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876582272 ref", "entities": []}
+{"text": "Aadhaar 2870 0523 6861\n71/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91-91988-33502కి కాల్ చేయి", "entities": [["PHONE", 16, 31]]}
+{"text": "फोन+91-68302-02218 पर कॉल करो", "entities": [["PHONE", 3, 18]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 740161 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 804803 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 164702 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n87672372272207\t| I F S C\nEYRL09BUJT2\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 39], ["IFSC", 50, 61]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | UMX7637691\nPassp0rt No.:R8634327 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876557026 ref", "entities": []}
+{"text": "Aadhaar 9801 3411 1684\n73/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 9686945827కి కాల్ చేయి", "entities": [["PHONE", 16, 26]]}
+{"text": "फोन8530904057 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 531417 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 496580 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 544697 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n85849105964859\t| I F S C\nGTOR0JC7A3B\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 39], ["IFSC", 50, 61]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | BGE7137735\nPassp0rt No.:F4246758 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876579674 ref", "entities": []}
+{"text": "Aadhaar 2668 3175 5383\n36/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91-80370-39503కి కాల్ చేయి", "entities": [["PHONE", 16, 31]]}
+{"text": "फोन7916040404 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 144119 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 707675 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 661869 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n3748986139186322\t| I F S C\nLCWA0F6D64V\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 41], ["IFSC", 52, 63]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | SLE3061077\nPassp0rt No.:R2560357 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876571094 ref", "entities": []}
+{"text": "Aadhaar 4067 9399 1972\n23/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 6924238038కి కాల్ చేయి", "entities": [["PHONE", 16, 26]]}
+{"text": "फोन9949006331 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 146443 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 159513 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 109717 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n7640646230877\t| I F S C\nTZFZ04MHPEX\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 38], ["IFSC", 49, 60]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | KLA2824963\nPassp0rt No.:U5140326 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876589855 ref", "entities": []}
+{"text": "Aadhaar 5508 1776 5738\n84/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 9511029195కి కాల్ చేయి", "entities": [["PHONE", 16, 26]]}
+{"text": "फोन+91 8437280321 पर कॉल करो", "entities": [["PHONE", 3, 17]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 751123 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 633177 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 552757 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n6659565088372403\t| I F S C\nPIKO0553O8C\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 41], ["IFSC", 52, 63]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | WXD1874012\nPassp0rt No.:B9276539 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876548011 ref", "entities": []}
+{"text": "Aadhaar 3225 3610 5826\n11/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91-70718-72833కి కాల్ చేయి", "entities": [["PHONE", 16, 31]]}
+{"text": "फोन+91-60339-17281 पर कॉल करो", "entities": [["PHONE", 3, 18]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 808295 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 327360 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 377444 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n45550784532285\t| I F S C\nWKZX0EAP21T\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 39], ["IFSC", 50, 61]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | GGR4188542\nPassp0rt No.:N9064573 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876530211 ref", "entities": []}
+{"text": "Aadhaar 4659 9633 4547\n18/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 7816662263కి కాల్ చేయి", "entities": [["PHONE", 16, 26]]}
+{"text": "फोन8492679581 पर कॉल करो", "entities": [["PHONE", 3, 13]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 522820 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 461001 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 199904 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n413494383525\t| I F S C\nUCVP04YCXLE\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 37], ["IFSC", 48, 59]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | THX7401069\nPassp0rt No.:T2533018 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876567901 ref", "entities": []}
+{"text": "Aadhaar 7041 8021 9884\n82/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91 8406276784కి కాల్ చేయి", "entities": [["PHONE", 16, 30]]}
+{"text": "फोन+91-67469-15316 पर कॉल करो", "entities": [["PHONE", 3, 18]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 807280 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 588214 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 834727 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n263442187602\t| I F S C\nFLEE0JXJCMR\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 37], ["IFSC", 48, 59]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | QIS3404713\nPassp0rt No.:G5222775 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876569076 ref", "entities": []}
+{"text": "Aadhaar 7257 0711 1921\n44/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91 8226390546కి కాల్ చేయి", "entities": [["PHONE", 16, 30]]}
+{"text": "फोन77606 71793 पर कॉल करो", "entities": [["PHONE", 3, 14]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 852396 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 378431 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 304180 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n425330289388858\t| I F S C\nQRMU0GW7JXD\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 40], ["IFSC", 51, 62]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | WFA3323010\nPassp0rt No.:J5885909 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876562500 ref", "entities": []}
+{"text": "Aadhaar 3196 4565 2477\n30/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: +91-94299-06063కి కాల్ చేయి", "entities": [["PHONE", 16, 31]]}
+{"text": "फोन+91 6519751344 पर कॉल करो", "entities": [["PHONE", 3, 17]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 755312 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 716167 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 314549 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n44885778154\t| I F S C\nINPZ041ESTK\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 36], ["IFSC", 47, 58]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | KIE5038626\nPassp0rt No.:U2298542 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876548156 ref", "entities": []}
+{"text": "Aadhaar 5354 1884 0337\n65/01/2027", "entities": []}
+{"text": "[7:04 pm] అక్క: 63406 69927కి కాల్ చేయి", "entities": [["PHONE", 16, 27]]}
+{"text": "फोन+91 8697103923 पर कॉल करो", "entities": [["PHONE", 3, 17]]}
+{"text": "10:12 A: பின் கோடு?\n10:13 B: 685883 தான்.. delivery உண்டா?", "entities": [["PIN_CODE", 29, 35]]}
+{"text": "पिन कोड 330477 है", "entities": [["PIN_CODE", 8, 14]]}
+{"text": "பின் 686105 வந்தது", "entities": []}
+{"text": "REFUND RE0UEST\nA / C  N0\n929371388311761\t| I F S C\nPGBS02NBSEZ\n--- fold here ---", "entities": [["BANK_ACCOUNT", 25, 40], ["IFSC", 51, 62]]}
+{"text": "[scan 02] पता प्रमाण / ID PR00F\nEPIC | SEL0217084\nPassp0rt No.:A6802851 | exp: __/__/____", "entities": [["VOTER_ID", 39, 49], ["PASSPORT", 63, 71]]}
+{"text": "ID9876531997 ref", "entities": []}
+{"text": "Aadhaar 8353 1091 0412\n99/01/2027", "entities": []}
+{"text": "ABHA number: 91-2345-6789-0123", "entities": [["ABHA", 13, 30]]}
+{"text": "id 91-2345-6789-0123 attached", "entities": [["ABHA", 3, 20]]}
+{"text": "my health id 12 3456 7890 1234", "entities": [["ABHA", 13, 30]]}
+{"text": "ref 12 3456 7890 1234", "entities": []}
+{"text": "आभा नंबर 12 3456 7890 1234", "entities": [["ABHA", 9, 26]]}
+{"text": "ఆభా నంబర్ 12-3456-7890-1234", "entities": [["ABHA", 10, 27]]}
+{"text": "UAN: 101234567890", "entities": [["UAN", 5, 17]]}
+{"text": "Universal Account Number: 234567890124", "entities": [["UAN", 26, 38]]}
+{"text": "PF no 2345 6789 0123", "entities": [["UAN", 6, 20]]}
+{"text": "order 101234567890 shipped", "entities": []}
+{"text": "मेरा UAN 101234567890 है", "entities": [["UAN", 9, 21]]}
+{"text": "aadhaar 2345 6789 0124 and PF", "entities": [["AADHAAR", 8, 22]]}
+{"text": "DL no MH-1420110062821", "entities": [["DRIVING_LICENCE", 6, 22]]}
+{"text": "licence TS09 20150012345 valid", "entities": [["DRIVING_LICENCE", 8, 24]]}
+{"text": "MH1420110062821", "entities": [["DRIVING_LICENCE", 0, 15]]}
+{"text": "XX1420110062821", "entities": []}
+{"text": "MH1418990062821", "entities": []}
+{"text": "MH1420990062821", "entities": []}
+{"text": "ka 05 2019 1234567", "entities": [["DRIVING_LICENCE", 0, 18]]}
+{"text": "TS09-2015-0012345", "entities": [["DRIVING_LICENCE", 0, 17]]}
+{"text": "मेरा खाता नंबर 012345678901 है", "entities": [["BANK_ACCOUNT", 15, 27]]}
+{"text": "నా బ్యాంక్ ఖాతా నంబర్ 123456789012", "entities": [["BANK_ACCOUNT", 22, 34]]}
+{"text": "universal account number 12345678901", "entities": [["BANK_ACCOUNT", 25, 36]]}
+{"text": "A/c no 91-2345-6789-0123", "entities": [["ABHA", 7, 24]]}

@@ -46,6 +46,7 @@ nav:
       - Block PII in commits and CI: python/check.md
       - Command line: python/cli.md
   - JavaScript / TypeScript: javascript.md
+  - PHP / Laravel: php.md
   - What it detects: detectors.md
   - Evaluation: evaluation.md
   - Privacy and security: security.md

@@ -1,0 +1,42 @@
+{
+    "name": "suri4uall/indic-pii-guard",
+    "description": "Mask Indian PII (Aadhaar, PAN, GSTIN, UPI, phone, ABHA, UAN...) before prompts reach an LLM, and restore it after. Checksum-validated, offline, with Laravel support.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": ["pii", "llm", "privacy", "aadhaar", "pan", "gstin", "upi", "india", "dpdp", "redaction", "laravel", "openai"],
+    "homepage": "https://suri4uall2026.github.io/assets/",
+    "support": {
+        "issues": "https://github.com/suri4uall2026/assets/issues",
+        "source": "https://github.com/suri4uall2026/assets/tree/main/indic-pii-guard-php",
+        "docs": "https://suri4uall2026.github.io/assets/"
+    },
+    "authors": [
+        {"name": "Suresh Grandhi", "email": "suri4uall@gmail.com"}
+    ],
+    "require": {
+        "php": ">=8.1",
+        "ext-mbstring": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^10.5 || ^11.0"
+    },
+    "autoload": {
+        "psr-4": {"IndicPiiGuard\\": "src/"}
+    },
+    "autoload-dev": {
+        "psr-4": {"IndicPiiGuard\\Tests\\": "tests/"}
+    },
+    "extra": {
+        "laravel": {
+            "providers": ["IndicPiiGuard\\Laravel\\PIIGuardServiceProvider"],
+            "aliases": {"PII": "IndicPiiGuard\\Laravel\\PII"}
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    },
+    "config": {
+        "sort-packages": true
+    },
+    "minimum-stability": "stable"
+}

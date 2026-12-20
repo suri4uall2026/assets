@@ -11,8 +11,8 @@ Look for issues tagged
 - Tamil and Kannada script templates for the eval set; Devanagari digits
 - Hard negatives: real-world look-alikes the detectors wrongly flag
 
-Bigger items: the [PHP/Laravel port](https://github.com/suri4uall2026/assets/issues/5)
-and the [real-world benchmark](https://github.com/suri4uall2026/assets/issues/6).
+Bigger items: the AI layer (names and addresses) for the JS and PHP ports, and
+more real-world benchmark samples.
 
 ## Setup
 
