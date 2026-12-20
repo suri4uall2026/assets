@@ -1,8 +1,8 @@
 """Use a local model (Ollama) for the name/address layer, so nothing leaves your machine.
 
-    ollama pull llama3.1
-    pip install "indic-pii-guard[llm]"
-    python examples/local_llm_names.py
+ollama pull llama3.1
+pip install "indic-pii-guard[llm]"
+python examples/local_llm_names.py
 """
 
 from openai import OpenAI

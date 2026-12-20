@@ -23,7 +23,7 @@ dependencies = []
 
 [project.optional-dependencies]
 llm = ["openai>=1.40"]
-dev = ["pytest>=8", "ruff>=0.5"]
+dev = ["pytest>=8", "ruff==0.16.9"]
 
 [project.scripts]
 indic-pii-guard = "indic_pii_guard.cli:main"

@@ -52,7 +52,8 @@ from openai import OpenAI
 from indic_pii_guard import PIIGuard, guarded_chat
 
 reply, vault, raw = guarded_chat(
-    OpenAI(), PIIGuard(),
+    OpenAI(),
+    PIIGuard(),
     [{"role": "user", "content": "My PAN is ABCPE1234F, draft a note to my CA."}],
     model="<your model>",
 )

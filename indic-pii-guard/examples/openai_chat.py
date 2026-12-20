@@ -1,9 +1,9 @@
 """Mask PII, call OpenAI, unmask the reply.
 
-    pip install "indic-pii-guard[llm]"
-    export OPENAI_API_KEY=...            # never commit this
-    export INDIC_PII_GUARD_MODEL=<model name>
-    python examples/openai_chat.py
+pip install "indic-pii-guard[llm]"
+export OPENAI_API_KEY=...            # never commit this
+export INDIC_PII_GUARD_MODEL=<model name>
+python examples/openai_chat.py
 """
 
 import os
