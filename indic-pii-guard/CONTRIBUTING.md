@@ -33,6 +33,15 @@ ruff check . && ruff format --check .
 4. Re-run `python evals/score.py --markdown` and update the README table if
    numbers change.
 
+## Releasing (maintainers)
+
+1. Bump `version` in `pyproject.toml` and `__version__` in `src/indic_pii_guard/__init__.py`.
+2. Move the CHANGELOG entry out of "unreleased".
+3. Tag and push: `git tag indic-pii-guard-v0.1.1 && git push origin indic-pii-guard-v0.1.1`
+
+The `indic-pii-guard release` workflow tests, builds and publishes to PyPI
+through Trusted Publishing. No PyPI token is stored in the repo.
+
 ## Code of conduct
 
 Be respectful and constructive. This project follows the

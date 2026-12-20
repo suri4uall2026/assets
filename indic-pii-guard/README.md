@@ -126,7 +126,7 @@ guard.mask("Ramesh Reddy, H.No 8-2-293, Banjara Hills. Aadhaar 4914 1777 6311.")
 ```
 
 The prompt handles English, Hindi, Telugu, Tamil and romanised mixes. It is
-in [`llm.py`](src/indic_pii_guard/llm.py).
+in [`llm.py`](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/src/indic_pii_guard/llm.py).
 
 ## Evaluation
 
@@ -166,15 +166,15 @@ top item on the roadmap, and contributions are welcome.
 ## Privacy and security
 
 - **No credentials in this repo.** Keys go in a local `.env` (see
-  [`.env.example`](.env.example)); CI runs a gitleaks secret scan.
+  [`.env.example`](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/.env.example)); CI runs a gitleaks secret scan.
 - **No real personal data.** Every identifier in tests and evals comes from
-  [`synthetic.py`](src/indic_pii_guard/synthetic.py), which generates random
+  [`synthetic.py`](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/src/indic_pii_guard/synthetic.py), which generates random
   values with valid checksums.
 - The `Vault` holds original values in memory. Don't log or persist it.
 - This library reduces exposure. It is not legal advice and does not make an
   application DPDP-compliant by itself.
 
-See [SECURITY.md](SECURITY.md) to report a bypass privately.
+See [SECURITY.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/SECURITY.md) to report a bypass privately.
 
 ## Roadmap
 
@@ -187,7 +187,7 @@ See [SECURITY.md](SECURITY.md) to report a bypass privately.
 
 ## Contributing
 
-See [CONTRIBUTING.md](CONTRIBUTING.md). Good first issues: new identifiers,
+See [CONTRIBUTING.md](https://github.com/suri4uall2026/assets/blob/main/indic-pii-guard/CONTRIBUTING.md). Good first issues: new identifiers,
 hard negatives, and templates in more languages.
 
 ## License
