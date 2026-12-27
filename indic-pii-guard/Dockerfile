@@ -1,7 +1,7 @@
 # Drop-in masking proxy for OpenAI-compatible APIs.
 #   docker run --rm -p 8787:8787 ghcr.io/suri4uall2026/indic-pii-guard
 #   client = OpenAI(base_url="http://localhost:8787/v1")
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 ARG VERSION
 LABEL org.opencontainers.image.title="indic-pii-guard" \
